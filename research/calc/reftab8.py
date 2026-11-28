@@ -179,13 +179,27 @@ def levels8(tau, chi, p, sig, cs):
 _SYS = None
 
 
-def _system():
+def _system(levels=8):
+    """運動論の系。levels = 8 は表の基準(8 準位)。levels = 10 は 311・522 を加え、その過程を残らず入れた 10 準位
+    (e24_outside.system10full。522 が χ を変える帯を作り直すため、2026-11-21 のユーザー決定「Rebuild with 10 levels」)。"""
     global _SYS
+    if levels == 10:
+        import e24_outside
+        return e24_outside.system10full()
+    if levels != 8:
+        raise ValueError(f"levels は 8 か 10: {levels}")
     if _SYS is None:
         import kinn
         import relcorr
         _SYS = kinn.System(kinn.LEVELS8, kinn.process_table(), corr=relcorr.Corr(relcorr.load()))
     return _SYS
+
+
+def code_hashes(levels=8):
+    """節を解くコードの sha256(先頭 16 字)。結果のファイルに残し、束ねた表の出どころに集める。"""
+    import hashlib
+    files = ["kinn.py", "reftab8.py", "reftab.py", "relcorr.py", "sr.py", "si.py", "fp3.py"] + (["e24_outside.py"] if levels == 10 else [])
+    return {f: hashlib.sha256(open(os.path.join(HERE, f), "rb").read()).hexdigest()[:16] for f in files}
 
 
 def node_params(p, ia, js, kf, il):
@@ -196,19 +210,21 @@ def node_params(p, ia, js, kf, il):
 
 
 def solve_node(args):
-    """一つの節: (p, ia, js, kf, il, max_nfev)。返り値は準位と確かめの量。"""
+    """一つの節: (p, ia, js, kf, il, max_nfev[, levels])。levels は運動論の準位の数(既定 8、10 は _system を見よ)。
+    返り値は準位と確かめの量。"""
     warnings.simplefilter("ignore")
     import kinn
-    p, ia, js, kf, il, cap = args
+    p, ia, js, kf, il, cap = args[:6]
+    levels = int(args[6]) if len(args) > 6 else 8
     a, sig, f, M, cs, chi0 = node_params(p, ia, js, kf, il)
     mu = a / sr.alpha_of(M, 1.0)
     t0 = time.time()
-    b = kinn.evolveN_checked(_system(), M, chi0, mu, f, TAU_MAX / mu, TAU_GRID / mu, max_nfev=cap)
+    b = kinn.evolveN_checked(_system(levels), M, chi0, mu, f, TAU_MAX / mu, TAU_GRID / mu, max_nfev=cap)
     nv = b.n_valid
     LT, RZ, env = levels8(TAU_GRID[:nv], kinn.chi_of(b)[:nv], p, sig, cs)
     return dict(key=(p, ia, js, kf, il), LT=LT.astype(np.float32), RZ=RZ.astype(np.float32), env=env,
                 status=0 if nv == N_TAU else 1, tau_valid=float(TAU_GRID[nv - 1]) if nv else 0.0, reason=b.reason,
-                runs=b.runs, chi0=chi0, secs=time.time() - t0)
+                runs=b.runs, chi0=chi0, secs=time.time() - t0, levels=levels)
 
 
 def solve_node_safe(args):
@@ -220,7 +236,7 @@ def solve_node_safe(args):
     except Exception as e:                       # noqa: BLE001(どの例外でも、その節だけ失敗にする)
         return dict(key=tuple(args[:5]), LT=np.full(len(P8), np.nan, np.float32), RZ=np.full(len(G_LT), np.nan, np.float32),
                     env=0.0, status=2, tau_valid=0.0, reason=("error: " + repr(e))[:200], runs=[], chi0=float("nan"),
-                    secs=time.time() - t0)
+                    secs=time.time() - t0, levels=int(args[6]) if len(args) > 6 else 8)
 
 
 # ---------- 引き方 ----------
@@ -435,10 +451,11 @@ BUILD_SEED = 7
 PIECE_TAG = {1: "p1", 0: "p0", -1: "m1", -2: "m2"}       # 保存するときの区分の名前
 
 
-def _pack(res, cap):
-    """節の結果のリストを保存用の配列に。"""
+def _pack(res, cap, levels=8):
+    """節の結果のリストを保存用の配列に(準位の数 levels と、解いたコードの sha256 も)。"""
     import platform
-    return dict(key=np.array([r["key"] for r in res], int).reshape(-1, 5), LT=np.array([r["LT"] for r in res], np.float32),
+    return dict(levels_node=np.array([r.get("levels", 8) for r in res], np.int8), levels=levels,
+                code=json.dumps(code_hashes(levels)), key=np.array([r["key"] for r in res], int).reshape(-1, 5), LT=np.array([r["LT"] for r in res], np.float32),
                 RZ=np.array([r["RZ"] for r in res], np.float32), env=np.array([r["env"] for r in res]),
                 status=np.array([r["status"] for r in res], np.int8), tau_valid=np.array([r["tau_valid"] for r in res]),
                 secs=np.array([r["secs"] for r in res]),
@@ -461,13 +478,15 @@ def _unpack(path):
     """保存した結果を {節: 結果の dict} に。"""
     z = _read_npz(path)
     nbh = z.get("nbh", np.zeros_like(z["nfev"]))       # BH の収支の確かめで退けた歩み(2026-11-21 から。前の結果は 0)
+    lev = z.get("levels_node", np.full(len(z["key"]), 8, np.int8))   # 運動論の準位の数(2026-11-21 から。前の結果は 8)
     out = {}
     for i, k in enumerate(z["key"]):
         out[tuple(int(x) for x in k)] = dict(key=tuple(int(x) for x in k), LT=z["LT"][i], RZ=z["RZ"][i], env=float(z["env"][i]),
                                              status=int(z["status"][i]), tau_valid=float(z["tau_valid"][i]), secs=float(z["secs"][i]),
                                              runs=[dict(nfev=int(n), njump=int(j), nbh=int(b)) for n, j, b in
                                                    zip(z["nfev"][i], z["njump"][i], nbh[i]) if n > 0],
-                                             reason=str(z["reason"][i]), chi0=float(z["chi0"][i]), cap=int(z["cap"]))
+                                             reason=str(z["reason"][i]), chi0=float(z["chi0"][i]), cap=int(z["cap"]),
+                                             levels=int(lev[i]))
     return out
 
 
@@ -493,24 +512,27 @@ def plan_build(out, skip_dirs=()):
     return todo
 
 
-def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0):
+def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0, levels=8):
     """本番の 1 本: build8_nodes.npy のうち番号 tid(1 から)の受け持ちを nproc 並列で解き、out/build8_<tid>.npz に every 節か
     every_s 秒ごとに保存し直す。保存したものがあれば、その続きから解く(時間の上限で切られても投げ直せば続く)。
     終了の合図(SIGTERM。Slurm が時間の上限の前に送る)を受けたら、その場で保存してやめる。
     投げ直すときは本数 ntask を変えない(受け持ちが本数で決まる。変えても束ねるときに重複は除かれ、壊れはしない)。
-    節が例外を出したら、その節だけ失敗(status 2)として記録して先へ進む(solve_node_safe)。"""
+    節が例外を出したら、その節だけ失敗(status 2)として記録して先へ進む(solve_node_safe)。
+    levels: 運動論の準位の数(8 か 10。保存したものと違う準位では続きを解かない)。"""
     import signal
     from multiprocessing import Pool
     nodes = [tuple(int(x) for x in k) for k in np.load(os.path.join(out, "build8_nodes.npy"))[tid - 1::ntask]]
     path = os.path.join(out, f"build8_{tid:05d}.npz")
     have = _unpack(path) if os.path.exists(path) else {}
+    if any(r.get("levels", 8) != levels for r in have.values()):
+        raise ValueError(f"{path} には準位の数が {levels} でない結果がある(場所を分ける)")
     todo = [k for k in nodes if k not in have]
-    print(f"task {tid}/{ntask}: {len(nodes)} nodes, {len(have)} already saved, {len(todo)} to solve, {nproc} workers, cap {cap}",
-          flush=True)
+    print(f"task {tid}/{ntask}: {len(nodes)} nodes, {len(have)} already saved, {len(todo)} to solve, {nproc} workers, cap {cap}, "
+          f"{levels} levels", flush=True)
 
     def save():
         tmp = path + ".tmp.npz"
-        np.savez(tmp, **_pack(list(have.values()), cap))
+        np.savez(tmp, **_pack(list(have.values()), cap, levels))
         os.replace(tmp, path)
 
     # 終了の合図は印を立てるだけにし、結果を 5 秒ずつ区切って待って印を見る(結果を待つあいだ親は止まっていて、
@@ -521,7 +543,7 @@ def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0):
         import multiprocessing as mp
         last, n0, ndone = time.time(), len(have), 0
         pool = Pool(nproc, initializer=signal.signal, initargs=(signal.SIGTERM, signal.SIG_DFL))
-        it = pool.imap_unordered(solve_node_safe, [k + (cap,) for k in todo], chunksize=1)
+        it = pool.imap_unordered(solve_node_safe, [k + (cap, levels) for k in todo], chunksize=1)
         while ndone < len(todo) and not term:
             try:
                 r = it.next(timeout=5.0)
@@ -545,15 +567,30 @@ def merge_build(dirs, out_path):
     """結果(cost8_*.npz と build8_*.npz)を区分ごとの配列に束ね、曲がり KI と折れ KS(reftab の関数)を足して out_path に保存する。
     配列: LT_<区分>[alpha, sigma, f, M, 準位](float32、NaN は届かない)、RZ_<区分>、status_<区分>(-1 は解いていない節)、
     tau_valid_<区分>、KI_<区分>、KS_<区分>。区分の名前は PIECE_TAG(p1、p0、m1、m2)。status は 0(全年齢)、1(途中まで)、
-    2(例外で失敗)、-1(解いていない)。全節の一覧にない結果は数えて飛ばす。出どころ(provenance)も保存する。"""
+    2(例外で失敗)、-1(解いていない)。全節の一覧にない結果は数えて飛ばす。出どころ(provenance)も保存する。
+    場所は渡した順に読み、同じ節は後の場所の結果で上書きする(作り直した節を後に渡す。2026-11-21 から。前は全部の場所の
+    ファイルの名前の順だった)。levels_<区分> は節ごとの運動論の準位の数(8・10、解いていない節は 0)、sources は場所ごとの
+    結果の数・準位の数・解いたコードの sha256。"""
     res = {}
+    lev = {}
     caps = set()
-    for f in _result_files(dirs):
-        z = _read_npz(f)
-        caps.add(int(z["cap"]))
-        for i, k in enumerate(z["key"]):
-            res[tuple(int(x) for x in k)] = (z["LT"][i], z["RZ"][i], int(z["status"][i]), float(z["tau_valid"][i]),
-                                             float(z["secs"][i]), int(z["nfev"][i].sum()))
+    sources = []
+    for d in dirs:
+        n_d, levs, codes = 0, set(), set()
+        for f in _result_files([d]):
+            z = _read_npz(f)
+            caps.add(int(z["cap"]))
+            L = z.get("levels_node", np.full(len(z["key"]), 8, np.int8))
+            levs.update(int(x) for x in np.unique(L))
+            if "code" in z:
+                codes.add(str(z["code"]))
+            for i, k in enumerate(z["key"]):
+                kk = tuple(int(x) for x in k)
+                res[kk] = (z["LT"][i], z["RZ"][i], int(z["status"][i]), float(z["tau_valid"][i]), float(z["secs"][i]),
+                           int(z["nfev"][i].sum()))
+                lev[kk] = int(L[i])
+            n_d += len(z["key"])
+        sources.append(dict(dir=os.path.basename(os.path.normpath(d)), results=n_d, levels=sorted(levs), code=sorted(codes)))
     want = all_nodes()
     wset = set(want)
     extra = [k for k in res if k not in wset]          # 全節の一覧にない結果(数えて飛ばす)
@@ -564,7 +601,8 @@ def merge_build(dirs, out_path):
     arrs = dict(A_NODES=A_NODES, LF_NODES=LF_NODES, M_NODES=M_NODES, P8=P8, G_LT=G_LT, TAU_MAX=TAU_MAX,
                 caps=np.array(sorted(caps)), n_nodes=len(want), n_missing=len(missing), n_failed=nfail, n_extra=len(extra))
     z = np.load(CRIT_PATH)
-    arrs.update(crit_alpha=z["alpha"], crit_c=z["c"], provenance=json.dumps(provenance(), ensure_ascii=False))
+    arrs.update(crit_alpha=z["alpha"], crit_c=z["c"], provenance=json.dumps(provenance(), ensure_ascii=False),
+                sources=json.dumps(sources, ensure_ascii=False))
     for p in PIECES:
         tg = PIECE_TAG[p]
         shp = (len(A_NODES), len(S_NODES[p]), len(LF_NODES), len(M_NODES))
@@ -574,13 +612,14 @@ def merge_build(dirs, out_path):
         tv = np.zeros(shp, np.float32)
         secs = np.zeros(shp, np.float32)
         nfev = np.zeros(shp, np.int64)
+        nlev = np.zeros(shp, np.int8)
         for k, (lt, rz, s_, t_, sc, nf) in res.items():
             if k[0] != p:
                 continue
             idx = k[1:]
-            LT[idx], RZ[idx], st[idx], tv[idx], secs[idx], nfev[idx] = lt, rz, s_, t_, sc, nf
+            LT[idx], RZ[idx], st[idx], tv[idx], secs[idx], nfev[idx], nlev[idx] = lt, rz, s_, t_, sc, nf, lev[k]
         arrs.update({f"S_NODES_{tg}": S_NODES[p], f"LT_{tg}": LT, f"RZ_{tg}": RZ, f"status_{tg}": st, f"tau_valid_{tg}": tv,
-                     f"secs_{tg}": secs, f"nfev_{tg}": nfev,
+                     f"secs_{tg}": secs, f"nfev_{tg}": nfev, f"levels_{tg}": nlev,
                      f"KI_{tg}": R.compute_ki(LT, (np.log(A_NODES), np.log(S_NODES[p]), LF_NODES)),
                      f"KS_{tg}": R.compute_ks(LT, np.log(A_NODES))})
     tmp = out_path + ".tmp.npz"
@@ -610,7 +649,9 @@ def provenance():
     except Exception:                            # noqa: BLE001
         commit, dirty = "unknown", None
     inputs = [os.path.join(OUT, f) for f in ["relcorr.npz", "kinn_procs.json", "reftab8_crit.npz"]
-              + [f"rates_mp_{n}{l}{m}.npz" for (n, l, m) in kinn.LEVELS8]]
+              + [f"rates_mp_{n}{l}{m}.npz" for (n, l, m) in kinn.LEVELS8]
+              + ["rates_mp_311.npz", "rates_mp_522.npz", "e24_procs.json", "e24_procsxx.json", "e24_corr_311.npz",
+                 "e24_corr_522.npz", "e24_corr_xx.npz"]]           # 後ろの 7 つは 10 準位の節の入力
     sig = {k: v.default for k, v in inspect.signature(kinn.evolveN_checked).parameters.items() if v.default is not inspect._empty}
     siga = {k: v.default for k, v in inspect.signature(kinn.evolveN_avg).parameters.items() if v.default is not inspect._empty}
     import scipy

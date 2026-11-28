@@ -43,7 +43,8 @@ def main():
     if task == "build8":                            # 新しい表の本番(reftab8.build_task。上限は環境変数 SRLVK_CAP)
         import reftab8
         reftab8.build_task(tid, ntask, out, cap=int(os.environ.get("SRLVK_CAP", "20000000")),
-                           nproc=int(os.environ.get("SLURM_CPUS_PER_TASK", "1")))
+                           nproc=int(os.environ.get("SLURM_CPUS_PER_TASK", "1")),
+                           levels=int(os.environ.get("SRLVK_LEVELS", "8")))   # 10 は 311・522 を加えた運動論(2026-11-21)
         return
     path = os.path.join(out, f"{task}_{tid:05d}.json")
     if os.path.exists(path):

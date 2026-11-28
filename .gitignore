@@ -33,7 +33,7 @@ research/calc/out/MOVED.txt
 research/calc/out/e24_runs*/
 research/calc/out/e25_refs8_eval.npz
 research/calc/out/reftab_partial.npz
-# D18 の新しい表(Hoffman2 の本番 build8 を束ねたもの、reftab8.py merge で作り直せる。結果の元は out/work/h2_build8・h2_cost8)
+# D18 の新しい表(Hoffman2 の結果を束ねたもの、reftab8.py merge で作り直せる。結果の元は out/work/ の h2_build8・h2_cost8・h2_buildm1・h2_build10・h2_resolve10、この順)
 research/calc/out/reftab8.npz
 research/calc/out/e18_refs_*.npz
 research/calc/out/e19_refs_*.npz

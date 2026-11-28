@@ -10,7 +10,8 @@
   7. 値の表の診断: 解けなかった節の割合、曲がりの指標 KI の最大、戻りの最大
 表の値の読み方(log10 tau の符号の戻し方)は share/chi_sr/chi_sr.py の ChiSR をそのまま使う。
 出力: out/chi_sr_tables_heatmaps.pdf
-実行: cd research && ~/miniforge3/envs/python313/bin/python calc/plot_chisr_tables.py   (約 20 秒)
+実行: cd research && ~/miniforge3/envs/python313/bin/python calc/plot_chisr_tables.py   (約 20 秒、MacBook)
+      Mac Studio: cd research && PHYSREV_MPLSTYLE=<physrev.mplstyle の写し> ~/miniforge3/bin/python3 calc/plot_chisr_tables.py
 """
 import os
 import subprocess
@@ -29,7 +30,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
 TAB = os.path.join(ROOT, "share", "chi_sr", "chi_sr_tables.npz")
 OUT = os.path.join(HERE, "out", "chi_sr_tables_heatmaps.pdf")
-STYLE = os.path.expanduser("~/Dropbox/GraduateResearch/physrev_mplstyle-main/physrev.mplstyle")
+# 体裁のファイル。環境変数 PHYSREV_MPLSTYLE で場所を替えられる(Mac Studio からは Dropbox のフォルダが読めないので、
+# ほかのプロジェクトにある同じ中身の写しを渡す。2026-11-21)
+STYLE = os.environ.get("PHYSREV_MPLSTYLE") or os.path.expanduser("~/Dropbox/GraduateResearch/physrev_mplstyle-main/physrev.mplstyle")
 sys.path.insert(0, os.path.join(ROOT, "share", "chi_sr"))
 from chi_sr import ChiSR  # noqa: E402
 

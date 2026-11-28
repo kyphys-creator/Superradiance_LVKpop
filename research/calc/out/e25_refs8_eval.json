@@ -11,11 +11,11 @@
   "1": 0,
   "2": 0
  },
- "ages_compared": 9549431,
+ "ages_compared": 9550255,
  "ages_above_tol": 1203,
  "points_above_tol": 25,
  "max_err": 0.21373306214809418,
- "median_point_max": 3.602380838074737e-09,
+ "median_point_max": 3.6045788576188897e-09,
  "by_piece": {
   "0": {
    "points": 1869,
@@ -31,13 +31,13 @@
   "-1": {
    "points": 927,
    "points_compared": 645,
-   "ages": 1407614,
+   "ages": 1408438,
    "ages_above_tol": 97,
    "points_above_tol": 3,
    "max_err": 0.04899779334664345,
-   "p999": 0.0037773107178509235,
+   "p999": 0.0037768178153783083,
    "ref_ages_in_range": 2110981,
-   "table_coverage": 0.6668056225991612
+   "table_coverage": 0.667195962445896
   },
   "-2": {
    "points": 333,
