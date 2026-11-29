@@ -24,6 +24,7 @@ research/research_note.tex   研究ノート本体(日付つきエントリ entr
 research/entries/            エントリ(過去のエントリは書き換えず、訂正は新しいエントリで)
 research/calc/               計算。エントリ N は calc/e0N_*.py、共通部品は calc/*.py、出力は calc/out/
 research/calc/h2/            Hoffman2(UCLA の計算機クラスタ、Slurm)で計算を流すジョブ配列のスクリプト(env.sh・submit.sh・array.sh・run.py・compare.py)
+research/calc/e25_diag/      新しい値の表(D18)の束ね直しの確かめと、表が使えない範囲の調べのスクリプト(E25。research/calc から実行。入力の一部は git に入れない calc/out/work/)
 research/figs/               pgfplots の図(データは figs/data/、calc が生成)
 data/                        公開データ(本体は git に入れない。出どころ・取得手順・サイズは data/README.md)
 Refs/notes/                  論文の本文からの抜き書き(式番号つき): population_papers、theory_rates、astro_inputs、window_consistency
