@@ -9,7 +9,8 @@ e27_window_scan.py の走査・曲線・一つの f の当てはめを、その�
   表の外: alpha < 0.008 は年齢のうちに何も起きない(211 の e-fold の時間が 4e8 年以上)ので chi0 のまま有効とする。
          alpha > 0.5 は値なし(印 3、上の端も下の端も chi0。単体版の走査と同じ扱い)。初期スピンが 544 の臨界より下は chi0 のまま有効。
 出力は out/e27new/(単体版の走査の出力 out/e27*.json・npz は変えない)。
-実行: cd research && ~/miniforge3/bin/python3 calc/e27_newtable.py [check|scan|summary|curves|match] [並列数]
+実行: cd research && ~/miniforge3/bin/python3 calc/e27_newtable.py [check|scan|summary|curves|match|match_ends|compare|plot] [並列数]
+図(plot): out/e27new/e27_window.pdf・.png(2026-11-29。e27_curves.json・e27_match.json・e27_match_ends.json と、直接の解 out/e27_direct*.json から描く)
 """
 import os
 import sys
@@ -262,11 +263,129 @@ def match_ends():
     return res
 
 
+def plot_new(path=None, keep_key="peak_0.78", T=6e9):
+    """まとめの図(e27_window_scan.plot_main と同じ組み立て)を、新しい表の出力(out/e27new/)で描く(2026-11-29)。
+    違い: (a)(b) 有効な値のない質量は、線を点線(有効な最後の年齢の値 = 上の端)にし、上の端と下の端(544 の臨界)のあいだを
+    灰色で塗る。丸は運動論で直接解いた値(out/e27_direct*.json。単体版の図と同じ点)。(c) 主の場合(星団の目安・0.78・6 Gyr)は、
+    有効でない質量を下の端まで許した D_opt から上の端で数えた D までの幅も塗る(e27_match_ends.json)。"""
+    import json
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
+    from matplotlib.patches import Patch
+    INK, INK2, MUTED, GRID, NOTEST = E27.INK, E27.INK2, E27.MUTED, E27.GRID, E27.NOTEST
+    path = path or os.path.join(OUT_NEW, "e27_window.pdf")
+    cv = json.load(open(os.path.join(OUT_NEW, "e27_curves.json")))
+    mt = json.load(open(os.path.join(OUT_NEW, "e27_match.json")))
+    me = json.load(open(os.path.join(OUT_NEW, "e27_match_ends.json")))
+    direct = {}
+    for mu, fn in ((0.75e-12, "e27_direct.json"), (0.40e-12, "e27_direct_half.json")):
+        dp = os.path.join(HERE, "out", fn)
+        direct[f"{mu:.2e}"] = json.load(open(dp))["points"] if os.path.exists(dp) else []
+    plt.rcParams.update({"font.size": 8.5, "axes.edgecolor": "#c3c2b7", "axes.labelcolor": INK2, "xtick.color": MUTED,
+                         "ytick.color": MUTED, "xtick.labelcolor": INK2, "ytick.labelcolor": INK2, "pdf.fonttype": 42})
+    fig, axs = plt.subplots(1, 3, figsize=(13.2, 4.75), constrained_layout=True, gridspec_kw=dict(width_ratios=[1, 1, 1.02]))
+    M = np.array(cv["M"])
+    ramp = {12.0: "#86b6ef", 12.5: "#3987e5", 13.0: "#0d366b"}                     # 一つの色相の濃淡(f が大きいほど濃い)
+    obs = cv["observed"][f"T{T:.1e}"]
+    assert not (np.array(obs["flag"]) == 3).any()                                  # 観測の曲線(自由場)は、新しい表ではどの質量も有効
+    titles = {"7.50e-13": r"(a) boson mass $0.75\times10^{-12}$ eV", "4.00e-13": r"(b) boson mass $0.40\times10^{-12}$ eV (about half)"}
+    band_label = {"7.50e-13": (28.8, 0.47), "4.00e-13": (54.5, 0.24)}
+    for ax, (mk, d) in zip(axs[:2], cv["by_mu"].items()):
+        ax.axhline(E27.CHI1G, color=MUTED, lw=0.7, ls=(0, (1, 2)))
+        ax.text(5.3, E27.CHI1G + 0.012, "natal spin 0.7", fontsize=7.5, color=INK2)
+        low = np.minimum(E27.CHI1G, NewTable.chic(np.minimum(np.array(d["alpha"]), 0.5), 4))    # 下の端: 544 の臨界
+        nov, up, hs = np.zeros(len(M), bool), np.full(len(M), np.nan), []
+        for lf in E27.LF_C:
+            c = d["curves"][f"T{T:.1e}_lf{lf}"]
+            chi, bad = np.array(c["chi"]), np.array(c["flag"]) == 3
+            near = bad.copy()                                                      # 点線は、両隣の有効な点までつなぐ
+            near[1:] |= bad[:-1]
+            near[:-1] |= bad[1:]
+            ax.plot(M, np.where(~bad, chi, np.nan), color=ramp[lf], lw=2.0, zorder=4)
+            ax.plot(M, np.where(near, chi, np.nan), color=ramp[lf], lw=1.1, ls=(0, (1, 1.5)), zorder=4)
+            up = np.fmax(up, np.where(bad, chi, np.nan))
+            nov |= bad
+            e = int(np.floor(lf))
+            lab = (r"$f=10^{%d}$ GeV" % e) if lf == e else (r"$f=10^{%.1f}$ GeV" % lf)
+            hs.append(Line2D([], [], color=ramp[lf], lw=2.0, label="%s:  GW241011 keeps %.0f%%" % (lab, 100 * d["keep"][keep_key][str(lf)])))
+            for q in direct[mk]:                                                   # 直接解いた値(有効な年齢が T に届く点だけ)
+                if q["gen"] == "1G" and q["log10_f"] == lf and q["n_valid"] and q["valid_to_yr"] >= 0.999 * T:
+                    k = int(np.argmin(np.abs(np.array(q["ages_yr"]) - T)))
+                    ax.plot([q["M"]], [q["chi"][k]], marker="o", ms=6.0, mfc=ramp[lf], mec="#fcfcfb", mew=1.1, ls="none", zorder=6)
+        if nov.any():
+            ax.fill_between(M, low, up, where=nov, color=NOTEST, lw=0, zorder=1)
+            ax.text(*band_label[mk], "no valid\ntable value", fontsize=7, color=INK2, ha="center", va="center", zorder=5)
+            hs.append(Patch(facecolor=NOTEST, edgecolor="none", label="no valid table value: spin is inside the grey band\n"
+                                                                    "(dotted: value at the last valid age; lower edge: 544 critical spin)"))
+        ax.plot(M, obs["chi"], color=INK, lw=1.3, ls=(0, (5, 3)), zorder=3)
+        ax.set_xscale("log")
+        ax.set_xticks([5, 10, 20, 30, 50, 80], ["5", "10", "20", "30", "50", "80"])
+        ax.minorticks_off()
+        ax.set_xlim(5, 80)
+        ax.set_ylim(0, 0.82)
+        ax.set_xlabel(r"first-generation BH mass [$M_\odot$]")
+        ax.grid(axis="y", color=GRID, lw=0.5)
+        ax.set_axisbelow(True)
+        for sp in ("top", "right"):
+            ax.spines[sp].set_visible(False)
+        ax.legend(handles=hs, loc="upper center", bbox_to_anchor=(0.5, -0.15), frameon=False, fontsize=7.5, handlelength=2.4, ncols=1)
+        ax.set_title(titles[mk], fontsize=8.8, color=INK, loc="left")
+    axs[0].set_ylabel("spin after %.0f Gyr (born at 0.7)" % (T / 1e9))
+    axs[0].text(5.3, 0.105, "observed pile-up: free field\nat $0.75\\times10^{-12}$ eV (dashed)", fontsize=7.5, color=INK, va="top")
+    axs[1].text(5.3, 0.105, "dots: solved directly with the\n8- or 10-level kinetics", fontsize=7.5, color=INK2, va="top")
+    # (c) 一つの f で、20--43 Msun の全部が観測の曲線にどこまで近づけるか
+    bx = axs[2]
+    mus = np.array(mt["mu_eV"]) / 1e-12
+    arr = lambda v: np.array([np.nan if x is None else x for x in v], float)        # noqa: E731
+    bx.axhspan(0, 0.05, color="#dfe6ee", lw=0, zorder=0)
+    bx.axhspan(0.05, 0.15, color="#eef2f6", lw=0, zorder=0)
+    bx.text(0.103, 0.025, "within 0.05", fontsize=7.5, color=INK2, va="center")
+    bx.text(0.103, 0.10, "within 0.15", fontsize=7.5, color=INK2, va="center")
+    lines = [("T6.0e+09|heavy_20_43|peak_0.78", "#0d366b", "-", 2.0, "GW241011 about 50 Myr old, born at 0.78; BHs 6 Gyr old"),
+             ("T1.5e+09|heavy_20_43|peak_0.72", "#3987e5", (0, (5, 2)), 2.0, "GW241011 about 50 Myr old, born at 0.72; BHs 1.5 Gyr old"),
+             ("T6.0e+09|heavy_20_43|wide_0.72", "#86b6ef", (0, (1.2, 1.6)), 2.2, "GW241011 of any age (log-uniform), born at 0.72; BHs 6 Gyr old"),
+             ("T6.0e+09|all_10_43|peak_0.78", INK2, (0, (6, 2, 1.2, 2)), 1.2, "first case, but counting BHs from 10 $M_\\odot$")]
+    hc = []
+    for key, col, ls, lw, lab in lines:
+        bx.plot(mus, arr(mt["cases"][key]["dev"]), color=col, ls=ls, lw=lw, zorder=4)
+        hc.append(Line2D([], [], color=col, ls=ls, lw=lw, label=lab))
+    ends = me["cases"][lines[0][0] + "|keep_pes"]
+    d_up, d_opt = arr(ends["D_up"]["per_mu"]), arr(ends["D_opt"]["per_mu"])
+    assert np.nanmax(np.abs(d_up - arr(mt["cases"][lines[0][0]]["dev"]))) < 1e-9     # 上の端で数えた D は run_match の値と同じ
+    bx.fill_between(mus, d_opt, d_up, color="#86b6ef", alpha=0.45, lw=0, zorder=3)
+    hc.append(Patch(facecolor="#86b6ef", alpha=0.45, edgecolor="none", label="first case: range allowed by the masses with no valid table value"))
+    for v, lab in ((0.75, "(a)"), (0.40, "(b)")):
+        bx.axvline(v, color=MUTED, lw=0.7, ls=(0, (1, 2)))
+        bx.text(v * 1.03, 0.485, lab, fontsize=7.5, color=INK2, va="top")
+    bx.set_xscale("log")
+    bx.set_xticks([0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1.0], ["0.1", "0.2", "0.3", "0.4", "0.5", "0.75", "1"])
+    bx.minorticks_off()
+    bx.set_xlim(0.1, 1.0)
+    bx.set_ylim(0, 0.5)
+    bx.set_xlabel(r"boson mass [$10^{-12}$ eV]")
+    bx.set_ylabel("largest distance from the pile-up, 20-43 $M_\\odot$")
+    bx.grid(axis="y", color=GRID, lw=0.5)
+    bx.set_axisbelow(True)
+    for sp in ("top", "right"):
+        bx.spines[sp].set_visible(False)
+    bx.set_title("(c) one f for all: best f that keeps GW241011 (50%)", fontsize=8.8, color=INK, loc="left")
+    bx.legend(handles=hc, loc="upper center", bbox_to_anchor=(0.5, -0.15), frameon=False, fontsize=7.2, handlelength=3.2, ncols=1)
+    fig.suptitle("Window scan with the rebuilt table (8 levels; 10 levels for alpha = 0.119-0.203)", fontsize=9.5, color=INK, x=0.008, ha="left")
+    fig.savefig(path)
+    fig.savefig(os.path.splitext(path)[0] + ".png", dpi=170)
+    return path
+
+
 def main():
     part = sys.argv[1] if len(sys.argv) > 1 else "check"
     nproc = int(sys.argv[2]) if len(sys.argv) > 2 else 4
     if part == "check":
         check()
+        return
+    if part == "plot":                                             # 図だけ(表は読まない。出力のファイルから描く)
+        print(plot_new())
         return
     install()
     if part == "one":                                              # 一つの mu だけ(時間とメモリの見積もり)
