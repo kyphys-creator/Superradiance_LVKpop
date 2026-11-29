@@ -1,0 +1,39 @@
+compared 1900 nodes (new 1900, old 1900)
+  piece 1: 667 nodes; check fired 131 (19.6%); unfired identical 437/536 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 0, max 0.001; spin-up>1e-3 old 0 new 0; tau_valid shrank (new < old/2) 2; core-h new 56.8 old 53.7
+  piece 0: 711 nodes; check fired 57 (8.0%); unfired identical 612/654 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 0, max 0.001; spin-up>1e-3 old 0 new 0; tau_valid shrank (new < old/2) 1; core-h new 9.9 old 15.1
+  piece -1: 319 nodes; check fired 75 (23.5%); unfired identical 224/244 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 1, max 0.391; spin-up>1e-3 old 1 new 0; tau_valid shrank (new < old/2) 14; core-h new 254.9 old 216.4
+  piece -2: 203 nodes; check fired 12 (5.9%); unfired identical 186/191 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 0, max 0.001; spin-up>1e-3 old 0 new 0; tau_valid shrank (new < old/2) 0; core-h new 29.1 old 26.2
+  piece -1, alpha>=0.18, lf<=14.5: 83 nodes; check fired 44 (53.0%); unfired identical 33/39 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 1, max 0.391; spin-up>1e-3 old 1 new 0; tau_valid shrank (new < old/2) 9; core-h new 223.0 old 185.0
+  piece -1 other: 236 nodes; check fired 31 (13.1%); unfired identical 191/205 (max dchi among unfired 0.0000); fired: dchi > 0.03 in 0, max 0.002; spin-up>1e-3 old 0 new 0; tau_valid shrank (new < old/2) 5; core-h new 31.9 old 31.3
+largest changes:
+  (-1, 40, 11, 16, 0) alpha 0.292 lf 12.00 M 1: dchi 0.391 fired True nbh [1, 1] up old 0.000 new 0.000 status (1, 0) tau_valid 0.0402/1.3 reason ('cap', '') secs 8859/2
+  (-1, 41, 3, 19, 1) alpha 0.319 lf 12.75 M 300: dchi 0.004 fired True nbh [5, 4] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 9408/3
+  (-1, 41, 22, 29, 0) alpha 0.319 lf 15.25 M 1: dchi 0.002 fired True nbh [38, 20] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 7203/8815
+  (-1, 46, 13, 33, 1) alpha 0.500 lf 16.25 M 300: dchi 0.001 fired True nbh [637, 419] up old 0.000 new 0.000 status (1, 1) tau_valid 0.493/0.452 reason ('cap', 'disagree') secs 15949/5545
+  (1, 45, 9, 35, 0) alpha 0.457 lf 16.75 M 1: dchi 0.001 fired True nbh [10, 134] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 1770/2104
+  (0, 45, 18, 35, 0) alpha 0.457 lf 16.75 M 1: dchi 0.001 fired True nbh [26, 231] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 4718/6320
+  (0, 43, 17, 37, 1) alpha 0.382 lf 17.25 M 300: dchi 0.001 fired True nbh [19, 42] up old 0.000 new 0.000 status (1, 1) tau_valid 1.2/1.28 reason ('disagree', 'disagree') secs 2550/2247
+  (0, 42, 21, 35, 1) alpha 0.349 lf 16.75 M 300: dchi 0.001 fired True nbh [0, 1] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 30/168
+  (-2, 46, 16, 34, 1) alpha 0.500 lf 16.50 M 300: dchi 0.001 fired True nbh [5, 9] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 5047/5642
+  (-1, 39, 5, 25, 1) alpha 0.266 lf 14.25 M 300: dchi 0.000 fired True nbh [9, 6] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 1854/5663
+  (0, 6, 4, 44, 1) alpha 0.014 lf 19.00 M 300: dchi 0.000 fired False nbh [0] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 1/0
+  (0, 22, 0, 35, 0) alpha 0.058 lf 16.75 M 1: dchi 0.000 fired False nbh [0] up old 0.000 new 0.000 status (0, 0) tau_valid 1.3/1.3 reason ('', '') secs 1/0
+tau_valid shrank:
+  (-1, 45, 19, 22, 1) alpha 0.457 lf 13.50 M 300: tau_valid 1.51e-05 (old 3.04e-05) status (1, 1) reason ('cap', 'cap') nbh [9, 14] up old 0.000
+  (-1, 46, 1, 22, 1) alpha 0.500 lf 13.50 M 300: tau_valid 0.0173 (old 1.3) status (1, 0) reason ('cap', '') nbh [6, 1] up old 0.000
+  (-1, 45, 7, 24, 1) alpha 0.457 lf 14.00 M 300: tau_valid 2.62e-05 (old 0.28) status (1, 1) reason ('fail', 'cap') nbh [7, 6] up old 0.000
+  (1, 32, 17, 30, 1) alpha 0.142 lf 15.50 M 300: tau_valid 0.000116 (old 1.3) status (1, 0) reason ('disagree', '') nbh [29, 14] up old 0.000
+  (-1, 43, 10, 28, 1) alpha 0.382 lf 15.00 M 300: tau_valid 0.0474 (old 1.3) status (1, 0) reason ('cap', '') nbh [15, 3] up old 0.000
+  (-1, 41, 7, 10, 0) alpha 0.319 lf 10.50 M 1: tau_valid 0.012 (old 0.0348) status (1, 1) reason ('cap', 'cap') nbh [0, 0] up old 0.000
+  (-1, 36, 20, 28, 0) alpha 0.203 lf 15.00 M 1: tau_valid 0.165 (old 0.356) status (1, 1) reason ('cap', 'cap') nbh [3, 11] up old 0.000
+  (-1, 45, 14, 23, 1) alpha 0.457 lf 13.75 M 300: tau_valid 0.000105 (old 0.000296) status (1, 1) reason ('fail', 'cap') nbh [29, 26] up old 0.000
+  (-1, 40, 11, 16, 0) alpha 0.292 lf 12.00 M 1: tau_valid 0.0402 (old 1.3) status (1, 0) reason ('cap', '') nbh [1, 1] up old 0.000
+  (-1, 36, 15, 31, 1) alpha 0.203 lf 15.75 M 300: tau_valid 0.295 (old 1.3) status (1, 0) reason ('fail', '') nbh [10, 8] up old 0.000
+  (-1, 44, 3, 16, 0) alpha 0.418 lf 12.00 M 1: tau_valid 0.000751 (old 1.1) status (1, 1) reason ('cap', 'cap') nbh [6, 1] up old 0.000
+  (-1, 46, 23, 30, 1) alpha 0.500 lf 15.50 M 300: tau_valid 0.00451 (old 0.0166) status (1, 1) reason ('fail', 'fail') nbh [7, 5] up old 0.000
+  (0, 44, 10, 25, 1) alpha 0.418 lf 14.25 M 300: tau_valid 0.507 (old 1.11) status (1, 1) reason ('fail', 'cap') nbh [1, 1] up old 0.000
+  (-1, 40, 17, 24, 1) alpha 0.292 lf 14.00 M 300: tau_valid 0.0133 (old 0.0485) status (1, 1) reason ('fail', 'cap') nbh [44, 9] up old 0.000
+  (1, 35, 9, 20, 1) alpha 0.186 lf 13.00 M 300: tau_valid 0.00763 (old 0.293) status (1, 1) reason ('cap', 'cap') nbh [30, 0] up old 0.000
+  (-1, 39, 14, 24, 0) alpha 0.266 lf 14.00 M 1: tau_valid 0.0878 (old 0.227) status (1, 1) reason ('cap', 'cap') nbh [13, 13] up old 0.000
+  (-1, 42, 14, 28, 0) alpha 0.349 lf 15.00 M 1: tau_valid 0.00509 (old 0.174) status (1, 1) reason ('cap', 'fail') nbh [23, 14] up old 0.000
+fired per lf decade (decade, fired, nodes): [(8, 6, 167), (9, 4, 135), (10, 2, 151), (11, 2, 127), (12, 13, 151), (13, 17, 142), (14, 19, 137), (15, 19, 161), (16, 20, 167), (17, 38, 151), (18, 53, 158), (19, 46, 154), (20, 36, 99)]
