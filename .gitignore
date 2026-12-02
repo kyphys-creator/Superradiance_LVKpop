@@ -41,3 +41,6 @@ research/figs/png/
 
 # ダウンロードした論文(arXiv のソース・PDF。抜き書きは Refs/notes/ に残す)
 Refs/arxiv/
+
+# ダウンロードした他者の公開コード(比べるためだけに使う。ライセンスの表示がないものもあるので、git に入れない)
+Refs/code/

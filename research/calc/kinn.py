@@ -295,10 +295,40 @@ def _hann_fit(t, Y):
     return tc, mean, slope
 
 
+def radau_tools(fr, N, depth=7.0, s=0.5):
+    """Radau IIA(A 安定で L 安定な陰的 Runge-Kutta)で解くための、右辺とヤコビアン(研究ノート E32、2026-11-29)。
+    右辺: ln n が床 c = ln n_q - depth より下へ行かない形(なめらかな max、幅 s)に直した状態で fr を評価し、床より下では減る
+    向きの率を 0 へなめらかに絞る。fr は、量子 1 個より下の準位を自然放出の項(1 + n_q/n)と減衰の項 g (1 - 0.01 n_q/n) で
+    n_q/100 のあたりに保つ。Radau は大きな歩みで減衰する準位を床のはるか下へ運ぶことがあり、そこでは戻す力が
+    exp(床からの深さ)で大きくなってニュートン法が収束しない。直した右辺は、n > n_q e^-5 ではもとと同じ(差 0.01 未満)。
+    ヤコビアン: 中心差分。scipy の既定(前進差分、刻みを自動で変える)では、211 が育ちきって 322・422 が 1 個の量子から
+    一気に育つ所でニュートン法が収束せず、歩みが 0 まで縮む。"""
+    c_floor = np.log(1.0 / sr.N0) - depth
+
+    def f(t, y):
+        ys = y.copy()
+        ys[:N] = y[:N] + s * np.logaddexp(0.0, (c_floor - y[:N]) / s)
+        out = fr(t, ys)
+        w = 1.0 / (1.0 + np.exp(np.clip((c_floor - y[:N]) / s, -50.0, 50.0)))
+        out[:N] = w * out[:N] + (1.0 - w) * np.maximum(out[:N], 0.0)
+        return out
+
+    def jac(t, y):
+        Jm = np.zeros((N + 2, N + 2))
+        for c in range(N + 2):
+            h = 1e-7 * max(abs(y[c]), 1.0)
+            yp, ym = y.copy(), y.copy()
+            yp[c] += h
+            ym[c] -= h
+            Jm[:, c] = (f(t, yp) - f(t, ym)) / (2 * h)
+        return Jm
+    return f, jac
+
+
 def evolveN_avg(sysN, M0, chi0, mu_eV, f_gev, T_yr, t_eval_yr, rtol=1e-8, atol=1e-12, gw=True,
                 stall_steps=3000, stall_dlnt=0.05, burst_calls=5000, burst_max=160000, relax=0.25,
                 dchi=1e-3, dlnM=5e-4, dln=0.25, dln_small=5.0, jump_frac=0.25, max_nfev=50000000, burst_rtol=1e-6, trace=None,
-                bh_check=True, bh_floor=1e-7):
+                bh_check=True, bh_floor=1e-7, solver="lsoda"):
     """evolveN と同じ運動論を、雲が速く振動する(バースト)区間は平均して解く(DESIGN.md D20)。
     8 準位の雲は、自己相互作用の準平衡の近くで大きく振動する(少ない準位で数十 e 倍、周期 0.02 年から 5e4 年)ことがあり、
     1e10 年までそのまま解くと最大 1e15 歩かかる。BH にはほとんど効かない(J の振れ 1e-8 から 2e-2)ので、振動を平均する。
@@ -330,10 +360,20 @@ def evolveN_avg(sysN, M0, chi0, mu_eV, f_gev, T_yr, t_eval_yr, rtol=1e-8, atol=1
     5e-5 以上)の 500 分の 1。床を上げても、確かめが働かなかった解は変わらない。
     出力の年齢: ふつうの区間は解そのもの。平均の区間は当てはめた直線(雲の振動を平均した値)。
     返り値: evolveN と同じ y、t、status に、avg(年齢ごとの印: 0 ふつう、1 平均、2 平均で M・J の傾きが前半と後半で
-    合わないまま)、chi_amp(平均した区間の chi の振れの半分)、njump、nrej(やり直した跳び)、nfev を加える。"""
+    合わないまま)、chi_amp(平均した区間の chi の振れの半分)、njump、nrej(やり直した跳び)、nfev を加える。
+    solver: "lsoda"(既定。上に書いた順)か "radau"。"radau" は、ふつうの区間もバーストも Radau IIA で解く(右辺とヤコビアンは
+    radau_tools。nfev はヤコビアンの中の呼び出しを数えない)。766・988 の過程を入れた系は、なめらかで安定な解のまわりに、弱く
+    しか減衰しない速い振動をもつ。LSODA の BDF(次数 3 以上は虚軸の近くが安定でない)はそれを一つずつ追って上限に達する。
+    Radau は大きな歩みのまま振動を減衰させて進む。振幅の大きい本当の振動が続く所では Radau も歩みが縮み、同じ規則で平均の
+    区間に入る(研究ノート E32)。"""
     from scipy.integrate import BDF, LSODA, Radau
     fr = make_rhs(sysN, M0, mu_eV, f_gev, gw=gw)
     N = sysN.nl
+    jac_r = None
+    if solver == "radau":
+        fr, jac_r = radau_tools(fr, N)
+    elif solver != "lsoda":
+        raise ValueError(f"solver は lsoda か radau: {solver}")
     nq = 1.0 / sr.N0
     lnq = np.log(nq)
     T_end = T_yr * sr.YR
@@ -350,6 +390,9 @@ def evolveN_avg(sysN, M0, chi0, mu_eV, f_gev, T_yr, t_eval_yr, rtol=1e-8, atol=1
     def new_solver(t0, y0, attempt, rt=rtol):
         """失敗したら次の方法でやり直す(evolveN の _continue と同じ考え): LSODA、小さい初めの歩の LSODA、Radau、BDF。"""
         m = attempt % 4
+        if jac_r is not None:                              # solver = "radau": やり直しは小さい初めの歩で
+            kw = {} if m % 2 == 0 else dict(first_step=max(1e-9 * t0, 1.0))
+            return Radau(fr, t0, y0, T_end, rtol=rt, atol=atol, jac=jac_r, **kw)
         if m == 0:
             return LSODA(fr, t0, y0, T_end, rtol=rt, atol=atol)
         if m == 1:

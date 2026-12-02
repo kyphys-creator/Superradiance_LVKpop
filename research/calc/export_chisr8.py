@@ -136,7 +136,8 @@ def check_packing(model):
     return rep
 
 
-def check_refs8(model):
+def check_refs8(model, check=True):
+    """check=False: 約束を越えても止めず、点ごとの最大の誤差 worst も返す(作り直した表の候補を調べる e32_rebuild.py 用)。"""
     path = os.path.join(HERE, "out", "work", "refs8_merged.npz")
     if not os.path.exists(path):
         return "skipped (no reference curves on this machine)"
@@ -189,12 +190,14 @@ def check_refs8(model):
     rep["known_wrong_references_not_replaced"] = sorted(allowed)
     rep["max_err_without_known_wrong_references"] = float(worst[~known].max())
     rep["q999_point_max"] = float(np.quantile(worst[(worst >= 0) & ~known], 0.999))
+    if not check:
+        return rep, worst
     assert all(b["pid"] in allowed for b in rep["points_above_tol"]), rep["points_above_tol"]
     assert rep["max_err_without_known_wrong_references"] <= TOL
     return rep
 
 
-def check_direct(model):
+def check_direct(model, check=True):
     rows = []
     for mu, fn in ((0.75e-12, "e27_direct.json"), (0.40e-12, "e27_direct_half.json")):
         for q in json.load(open(os.path.join(HERE, "out", fn)))["points"]:
@@ -212,7 +215,7 @@ def check_direct(model):
     d5 = [x["max_diff_5"] for x in rows if x["max_diff_5"] is not None]
     rep = dict(points=len(rows), ages=sum(x["ages"] for x in rows), ages_01=sum(x["ages_01"] for x in rows), ages_3=sum(x["ages_3"] for x in rows),
                ages_5=sum(x["ages_5"] for x in rows), max_diff_01=max(d01), max_diff_5=max(d5) if d5 else None, rows=rows)
-    assert rep["max_diff_01"] <= 0.03, rep["max_diff_01"]
+    assert not check or rep["max_diff_01"] <= 0.03, rep["max_diff_01"]
     return rep
 
 

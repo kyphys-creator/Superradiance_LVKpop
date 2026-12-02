@@ -152,29 +152,61 @@ def grid(K, r_max):
     return np.linspace(np.log(DELTA0 * K.rp), np.log(r_max - K.rp), NX)
 
 
+KR_START = 330.0       # 減衰の解を始める所の kappa r の上限(下の solve_up)
+
+
 def solve_up(K, omega, l, m, xg):
-    """無限遠で減衰する解(内向きに積分)。R ~ r^(nu - 1) e^{-kappa r}、nu = (2 omega^2 - mu^2)/kappa(omega は複素でもよい)。"""
+    """無限遠で減衰する解(内向きに積分)。R ~ r^(nu - 1) e^{-kappa r}、nu = (2 omega^2 - mu^2)/kappa(omega は複素でもよい)。
+    格子の外の端で kappa r が KR_START を越えるときは、kappa r <= KR_START の所から始め、その外は漸近形で埋める
+    (2026-11-29、E32)。内向きに積分すると解は e^{kappa (r1 - r)} で育つので、kappa r1 > 709 では倍精度が溢れる。雲の大きい
+    準位(766・988)に合わせて共通の格子を外へ広げると、減衰の速い 211(kappa = alpha^2/2)がこれに当たる(988 つきで
+    kappa r1 = 810)。始める所より外の値は、雲の山の e^-300 倍より小さい。KR_START = 330 は、規格化の積分(|R|^2 が
+    e^{2 kappa r} で育つ)が溢れない上限 354 より下で、8 準位の表(relcorr.npz)を作ったときの格子での最大(束縛状態で 250、
+    強制振動の解で 310)より上にとった。だから 8 準位の表の計算は、この分かれ目を通らない。"""
     kap = kappa_decay(K, omega)
     if kap.real < 0:
         kap = -kap
     nu = (2 * omega * omega - K.mu ** 2) / kap
-    r1 = r_of_x(K, xg[-1])
+    j1 = len(xg) - 1
+    rg = r_of_x(K, xg)
+    if kap.real * rg[-1] > KR_START:
+        j1 = int(np.flatnonzero(kap.real * rg <= KR_START)[-1])
+    r1 = rg[j1]
     R1 = 1.0 + 0j
     D1 = (r1 - K.rp) * (r1 - K.rm)
     P1 = D1 * R1 * (-kap + (nu - 1) / r1)
-    sol = _ivp(rhs(K, omega, l, m), (xg[-1], xg[0]), [R1.real, R1.imag, P1.real, P1.imag], t_eval=xg[::-1])
+    sol = _ivp(rhs(K, omega, l, m), (xg[j1], xg[0]), [R1.real, R1.imag, P1.real, P1.imag], t_eval=xg[:j1 + 1][::-1])
     y = sol.y[:, ::-1]
-    return y[0] + 1j * y[1], y[2] + 1j * y[3]
+    R, P = y[0] + 1j * y[1], y[2] + 1j * y[3]
+    if j1 < len(xg) - 1:
+        ro = rg[j1 + 1:]
+        Ro = np.exp((nu - 1) * np.log(ro / r1) - kap * (ro - r1))
+        Po = (ro - K.rp) * (ro - K.rm) * Ro * (-kap + (nu - 1) / ro)
+        R, P = np.concatenate([R, Ro]), np.concatenate([P, Po])
+    return R, P
 
 
 def solve_in(K, omega, l, m, xg):
-    """地平線で内向きの解(外向きに積分)。R -> (r - r+)^{-i sigma}。"""
+    """地平線で内向きの解(外向きに積分)。R -> (r - r+)^{-i sigma}。
+    束縛の振動数(omega < mu)では、この解は遠くで e^{kappa r} で育つ。格子の外の端で kappa r が KR_START を越えるときは、
+    kappa r <= KR_START の所で積分を止め、その外は 0 で埋める(2026-11-29、E32。solve_up と同じ理由: 766・988 に合わせて
+    格子を外へ広げると、倍精度が溢れる)。外の値は使われない: 束縛状態は雲の山より内側だけでこの解を使い、強制振動の解では
+    この解に掛かる積分(源の外側の分)が e^{-(kappa_X + 三つの準位の kappa の和) r} で消える。8 準位の表を作ったときの格子では
+    この分かれ目は通らない。"""
     sig = 2 * K.rp * (omega - m * K.OmH) / (K.rp - K.rm)
     d0 = np.exp(xg[0])
     R0 = np.exp(-1j * sig * xg[0])
     P0 = (d0 + K.rp - K.rm) * (-1j * sig) * R0
-    sol = _ivp(rhs(K, omega, l, m), (xg[0], xg[-1]), [R0.real, R0.imag, P0.real, P0.imag], t_eval=xg)
-    return sol.y[0] + 1j * sol.y[1], sol.y[2] + 1j * sol.y[3]
+    j1 = len(xg) - 1
+    kap = kappa_decay(K, omega)
+    if abs(kap.real) * r_of_x(K, xg[-1]) > KR_START:
+        j1 = int(np.flatnonzero(abs(kap.real) * r_of_x(K, xg) <= KR_START)[-1])
+    sol = _ivp(rhs(K, omega, l, m), (xg[0], xg[j1]), [R0.real, R0.imag, P0.real, P0.imag], t_eval=xg[:j1 + 1])
+    R, P = sol.y[0] + 1j * sol.y[1], sol.y[2] + 1j * sol.y[3]
+    if j1 < len(xg) - 1:
+        z = np.zeros(len(xg) - 1 - j1, complex)
+        R, P = np.concatenate([R, z]), np.concatenate([P, z])
+    return R, P
 
 
 def bound_omega(K, n, l, m):
@@ -244,8 +276,10 @@ def _spread(v, ref, scale=None):
     相対誤差 1e-11 が |R||P|/|ref| 倍に増える)は除く。無限遠への流れは格子の外の端の値を使うので、そこが一定なら足りる。"""
     sel = slice(NX // 10, 9 * NX // 10)
     dv = np.abs(v[sel] / ref - 1)
+    keep = v[sel] != 0                      # solve_in が 0 で埋めた外側(kappa r > KR_START)は数えない
     if scale is not None:
-        dv = dv[scale[sel] < 1e3 * abs(ref)]
+        keep = keep & (scale[sel] < 1e3 * abs(ref))
+    dv = dv[keep]
     return float(dv.max()) if dv.size else np.nan
 
 

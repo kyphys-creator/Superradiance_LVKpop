@@ -1,7 +1,7 @@
 {
  "tables": "unchanged",
  "table_file_MB": 13.69,
- "load_secs": 1.23,
+ "load_secs": 0.87,
  "equal": {
   "broad": {
    "n": 200000,
@@ -12,7 +12,7 @@
     "3": 0.3028,
     "5": 0.0216
    },
-   "secs_both": 12.5
+   "secs_both": 8.6
   },
   "population": {
    "n": 200000,
@@ -23,9 +23,9 @@
     "3": 0.2025,
     "5": 0.0409
    },
-   "secs_both": 15.6
+   "secs_both": 10.8
   },
-  "secs_per_1e6_population": 24.1
+  "secs_per_1e6_population": 16.2
  },
  "packing": {
   "n": 273668,
@@ -797,18 +797,14 @@
  "refs8": {
   "points": 4619,
   "points_compared": 4531,
-  "replaced_references": [],
-  "ages_compared": 10515093,
-  "ages_above_tol": 95,
-  "points_above_tol": [
-   {
-    "pid": 3769,
-    "piece": -1,
-    "alpha": 0.2496,
-    "max_err": 0.049
-   }
+  "replaced_references": [
+   3769,
+   4408
   ],
-  "max_err": 0.04899779433695084,
+  "ages_compared": 10515093,
+  "ages_above_tol": 0,
+  "points_above_tol": [],
+  "max_err": 0.017895860207849945,
   "regime_share_of_reference_ages": {
    "0": 0.4266,
    "1": 0.5376,
@@ -818,12 +814,9 @@
   "flag5_ages": 138028,
   "flag5_above_tol": 1108,
   "flag5_max_err": 0.21373340974109745,
-  "known_wrong_references_not_replaced": [
-   3769,
-   4408
-  ],
+  "known_wrong_references_not_replaced": [],
   "max_err_without_known_wrong_references": 0.017895860207849945,
-  "q999_point_max": 0.01484153996896937
+  "q999_point_max": 0.014840922472439679
  },
  "selftest": {
   "n": 5000,
@@ -835,5 +828,5 @@
   },
   "file": "unchanged"
  },
- "secs": 196.4
+ "secs": 156.4
 }

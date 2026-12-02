@@ -23,12 +23,13 @@ LIGO–Virgo–KAGRA(LVK)の GWTC-5 の BH スピンの集団で、自己相互�
 research/research_note.tex   研究ノート本体(日付つきエントリ entries/e0N_*.tex を \input)
 research/entries/            エントリ(過去のエントリは書き換えず、訂正は新しいエントリで)
 research/calc/               計算。エントリ N は calc/e0N_*.py、共通部品は calc/*.py、出力は calc/out/
-research/calc/h2/            Hoffman2(UCLA の計算機クラスタ、Slurm)で計算を流すジョブ配列のスクリプト(env.sh・submit.sh・array.sh・run.py・compare.py)
+research/calc/h2/            Hoffman2(UCLA の計算機クラスタ、Slurm)で計算を流すジョブ配列のスクリプト(env.sh・submit.sh・array.sh・run.py・compare.py。重力波の表づくりは julia_env.sh・gwkerr_*)
 research/calc/e25_diag/      新しい値の表(D18)の束ね直しの確かめと、表が使えない範囲の調べのスクリプト(E25。research/calc から実行。入力の一部は git に入れない calc/out/work/)
 research/figs/               pgfplots の図(データは figs/data/、calc が生成)
 data/                        公開データ(本体は git に入れない。出どころ・取得手順・サイズは data/README.md)
 Refs/notes/                  論文の本文からの抜き書き(式番号つき): population_papers、theory_rates、astro_inputs、window_consistency
 Refs/arxiv/                  ダウンロードした論文のソース・PDF(git に入れない)
+Refs/code/                   ダウンロードした他者の公開コードと、その実行の結果(git に入れない。E30–E33: Witte & Mummery の Axion_SR、Julia の環境 wm_env、実行の結果 wm_runs・wm_ratepts・wm_runs_diag・wm_runs_nodes・wm_runs_nodes7(E32 の見本の節)・wm_runs_nodes8・wm_runs_nodes8k12・wm_runs_nodes8k10(E33: N_max = 8 と、準位を絞った実行)、E31 の切り分け用に 1 行だけ変えた写し wm_noturnoff。E35–E40: 照合の点 60 点の実行 wm_runs_pts、表の節の見本の実行 wm_runs_e36、重力波の率の Teukolsky の表(付いてきた表の写しと作り足した表)gw_kerr_ext、作り足しの手順の確かめ gw_kerr_ext_test。E41–E46: 解き直しに使う表のフォルダ gw_kerr_n8・gw_kerr_all・gw_kerr_annF_*、超放射の表の外れた行を直した写し wm_zerofix、Hoffman2 で作った表 gw_kerr_h2pilot・gw_kerr_h2pilot2・gw_kerr_prod、比べるために入れた SuperRad の superrad_dl・superrad_pkg)
 DESIGN.md                    決めた設計とその理由
 paper/outline.md             論文の構成案と、データ解析の前に残る理論の作業
 share/chi_sr/                集団解析用の χ_SR の単体版(共同研究者に渡す。表は research/calc/export_chisr.py が作る)

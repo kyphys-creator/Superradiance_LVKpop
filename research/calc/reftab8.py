@@ -179,15 +179,23 @@ def levels8(tau, chi, p, sig, cs):
 _SYS = None
 
 
+TR_KIND = {108: "8t", 110: "10t"}      # 766・988 を足した運動論の印(準位の数に 100 を足したもの。e32_trunc.system)
+
+
 def _system(levels=8):
     """運動論の系。levels = 8 は表の基準(8 準位)。levels = 10 は 311・522 を加え、その過程を残らず入れた 10 準位
-    (e24_outside.system10full。522 が χ を変える帯を作り直すため、2026-11-21 のユーザー決定「Rebuild with 10 levels」)。"""
+    (e24_outside.system10full。522 が χ を変える帯を作り直すため、2026-11-21 のユーザー決定「Rebuild with 10 levels」)。
+    levels = 108・110 は、それぞれに打ち切りの準位 766・988 とその過程を足したもの(e32_trunc.system の "8t"・"10t"。
+    止まった節を作り直すため、2026-11-29 のユーザー決定「準位 766 と 988 を運動論に正式に足して、止まった節を作り直す」)。"""
     global _SYS
+    if levels in TR_KIND:
+        import e32_trunc
+        return e32_trunc.system(TR_KIND[levels])
     if levels == 10:
         import e24_outside
         return e24_outside.system10full()
     if levels != 8:
-        raise ValueError(f"levels は 8 か 10: {levels}")
+        raise ValueError(f"levels は 8・10・108・110: {levels}")
     if _SYS is None:
         import kinn
         import relcorr
@@ -198,7 +206,8 @@ def _system(levels=8):
 def code_hashes(levels=8):
     """節を解くコードの sha256(先頭 16 字)。結果のファイルに残し、束ねた表の出どころに集める。"""
     import hashlib
-    files = ["kinn.py", "reftab8.py", "reftab.py", "relcorr.py", "sr.py", "si.py", "fp3.py"] + (["e24_outside.py"] if levels == 10 else [])
+    files = (["kinn.py", "reftab8.py", "reftab.py", "relcorr.py", "sr.py", "si.py", "fp3.py"] + (["e24_outside.py"] if levels in (10, 110) else [])
+             + (["e32_trunc.py", "relrates.py"] if levels in TR_KIND else []))
     return {f: hashlib.sha256(open(os.path.join(HERE, f), "rb").read()).hexdigest()[:16] for f in files}
 
 
@@ -207,6 +216,16 @@ def node_params(p, ia, js, kf, il):
     sig = float(S_NODES[p][js])
     cs = tuple(float(x) for x in crit(a))
     return a, sig, 10.0 ** LF_NODES[kf], float(M_NODES[il]), cs, float(chi_of_w(p + sig, cs))
+
+
+def evolve_checked(levels, M, chi0, mu, f, cap):
+    """節の解。印 8・10 は kinn.evolveN_checked(LSODA と平均)。印 108・110(766・988 つき)は e32_trunc.evolve_radau_checked
+    (A 安定な Radau。766・988 の過程を入れた系は、弱くしか減衰しない速い振動をもち、LSODA では上限に達する。研究ノート E32)。"""
+    import kinn
+    if levels in TR_KIND:
+        import e32_trunc
+        return e32_trunc.evolve_radau_checked(_system(levels), M, chi0, mu, f, TAU_MAX / mu, TAU_GRID / mu, max_nfev=cap)
+    return kinn.evolveN_checked(_system(levels), M, chi0, mu, f, TAU_MAX / mu, TAU_GRID / mu, max_nfev=cap)
 
 
 def solve_node(args):
@@ -219,7 +238,7 @@ def solve_node(args):
     a, sig, f, M, cs, chi0 = node_params(p, ia, js, kf, il)
     mu = a / sr.alpha_of(M, 1.0)
     t0 = time.time()
-    b = kinn.evolveN_checked(_system(levels), M, chi0, mu, f, TAU_MAX / mu, TAU_GRID / mu, max_nfev=cap)
+    b = evolve_checked(levels, M, chi0, mu, f, cap)
     nv = b.n_valid
     LT, RZ, env = levels8(TAU_GRID[:nv], kinn.chi_of(b)[:nv], p, sig, cs)
     return dict(key=(p, ia, js, kf, il), LT=LT.astype(np.float32), RZ=RZ.astype(np.float32), env=env,
@@ -417,6 +436,30 @@ def all_nodes():
     return out
 
 
+def stalled_nodes(tabpath=None):
+    """束ねた表で、上限で止まった節(status 1)の一覧を、作り直す運動論ごとに返す: {108: [...], 110: [...]}。
+    10 準位で作った節(区分 1・0 の alpha 0.119--0.203)は 110(10 準位 + 766・988)、ほかは 108(8 準位 + 766・988)。"""
+    z = np.load(tabpath or os.path.join(HERE, "out", "reftab8.npz"))
+    out = {108: [], 110: []}
+    for p, tg in zip(PIECES, ("p1", "p0", "m1", "m2")):
+        st, lv = z["status_" + tg], z["levels_" + tg]
+        for ia, js, kf, il in zip(*np.nonzero(st == 1)):
+            out[110 if lv[ia, js, kf, il] == 10 else 108].append((int(p), int(ia), int(js), int(kf), int(il)))
+    return out
+
+
+def plan_stalled(out108, out110, tabpath=None):
+    """止まった節の作り直しの一覧を、運動論ごとの場所に build8_nodes.npy として置く(build_task がそのまま読む)。"""
+    d = stalled_nodes(tabpath)
+    for lev, out in ((108, out108), (110, out110)):
+        os.makedirs(out, exist_ok=True)
+        todo = np.array(d[lev], int).reshape(-1, 5)
+        np.random.default_rng(BUILD_SEED).shuffle(todo)
+        np.save(os.path.join(out, "build8_nodes.npy"), todo)
+        print(f"levels {lev}: {len(todo)} stalled nodes -> {os.path.join(out, 'build8_nodes.npy')}")
+    return d
+
+
 def sample_nodes(n, seed=2026):
     """全節から n 個を無作為に(重複なし)。"""
     allv = all_nodes()
@@ -447,6 +490,38 @@ def cost_task(tid, ntask, out, n=2000, cap=20000000, seed=2026):
 
 
 # ---------- 本番の作り直し(Hoffman2 のジョブ配列。1 本に複数のコア、節ごとに保存し直す) ----------
+REGION_A_MIN, REGION_LF_MIN = 0.2, 15.0      # 766・988 で値が変わる範囲(alpha >= 0.2、log10 f >= 15。研究ノート E32)
+
+
+def region_nodes(tabpath=None):
+    """値が変わる範囲(alpha >= REGION_A_MIN、log10 f >= REGION_LF_MIN)の、全年齢まで解けている節(status 0)の一覧を、作り直す
+    運動論ごとに返す: {108: [...], 110: [...]}(分け方は stalled_nodes と同じ)。"""
+    z = np.load(tabpath or os.path.join(HERE, "out", "reftab8.npz"))
+    out = {108: [], 110: []}
+    for p, tg in zip(PIECES, ("p1", "p0", "m1", "m2")):
+        st, lv = z["status_" + tg], z["levels_" + tg]
+        reg = (A_NODES[:, None, None, None] >= REGION_A_MIN) & (LF_NODES[None, None, :, None] >= REGION_LF_MIN) & (st == 0)
+        for ia, js, kf, il in zip(*np.nonzero(reg)):
+            out[110 if lv[ia, js, kf, il] == 10 else 108].append((int(p), int(ia), int(js), int(kf), int(il)))
+    return out
+
+
+def plan_rebuild(out108, out110, tabpath=None):
+    """766・988 つきの運動論で作り直す節の一覧(止まった節と、値が変わる範囲の止まっていない節)を、運動論ごとの場所に
+    build8_nodes.npy として置く(build_task がそのまま読む。2026-11-29 のユーザー決定「作り直す」)。"""
+    st, rg = stalled_nodes(tabpath), region_nodes(tabpath)
+    n = {}
+    for lev, out in ((108, out108), (110, out110)):
+        os.makedirs(out, exist_ok=True)
+        todo = np.array(st[lev] + rg[lev], int).reshape(-1, 5)
+        assert len({tuple(k) for k in todo}) == len(todo)
+        np.random.default_rng(BUILD_SEED).shuffle(todo)
+        np.save(os.path.join(out, "build8_nodes.npy"), todo)
+        n[lev] = dict(stalled=len(st[lev]), region=len(rg[lev]), total=len(todo))
+        print(f"levels {lev}: {len(st[lev])} stalled + {len(rg[lev])} in the region = {len(todo)} nodes -> {os.path.join(out, 'build8_nodes.npy')}")
+    return n
+
+
 BUILD_SEED = 7
 PIECE_TAG = {1: "p1", 0: "p0", -1: "m1", -2: "m2"}       # 保存するときの区分の名前
 
@@ -512,13 +587,34 @@ def plan_build(out, skip_dirs=()):
     return todo
 
 
+def _peak_rss():
+    """この本のメモリの最大(親と、終わった子のうち最大のもの。Linux は kB、macOS はバイトで返るのを GB にそろえる)。"""
+    import resource
+    u = 1024.0 ** 3 if sys.platform == "darwin" else 1024.0 ** 2
+    return "peak RSS parent %.2f GB, largest worker %.2f GB" % (resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / u,
+                                                                 resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / u)
+
+
+def _rss_now():
+    """いまのメモリ(親と、動いている子の合計、GB)。Linux だけ(/proc を読む)。ほかの OS では None。"""
+    import multiprocessing as mp
+    tot = 0.0
+    for pid in [os.getpid()] + [c.pid for c in mp.active_children()]:
+        try:
+            with open(f"/proc/{pid}/status") as fh:
+                tot += next(float(ln.split()[1]) for ln in fh if ln.startswith("VmRSS:")) / 1024.0 ** 2
+        except (OSError, StopIteration):
+            return None
+    return tot
+
+
 def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0, levels=8):
     """本番の 1 本: build8_nodes.npy のうち番号 tid(1 から)の受け持ちを nproc 並列で解き、out/build8_<tid>.npz に every 節か
     every_s 秒ごとに保存し直す。保存したものがあれば、その続きから解く(時間の上限で切られても投げ直せば続く)。
     終了の合図(SIGTERM。Slurm が時間の上限の前に送る)を受けたら、その場で保存してやめる。
     投げ直すときは本数 ntask を変えない(受け持ちが本数で決まる。変えても束ねるときに重複は除かれ、壊れはしない)。
     節が例外を出したら、その節だけ失敗(status 2)として記録して先へ進む(solve_node_safe)。
-    levels: 運動論の準位の数(8 か 10。保存したものと違う準位では続きを解かない)。"""
+    levels: 運動論の印(8・10、766・988 つきは 108・110。_system を見よ。保存したものと違う印では続きを解かない)。"""
     import signal
     from multiprocessing import Pool
     nodes = [tuple(int(x) for x in k) for k in np.load(os.path.join(out, "build8_nodes.npy"))[tid - 1::ntask]]
@@ -542,6 +638,7 @@ def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0, levels=8)
     if todo:
         import multiprocessing as mp
         last, n0, ndone = time.time(), len(have), 0
+        t_start = last
         pool = Pool(nproc, initializer=signal.signal, initargs=(signal.SIGTERM, signal.SIG_DFL))
         it = pool.imap_unordered(solve_node_safe, [k + (cap, levels) for k in todo], chunksize=1)
         while ndone < len(todo) and not term:
@@ -554,29 +651,39 @@ def build_task(tid, ntask, out, cap, nproc=1, every=50, every_s=900.0, levels=8)
             if (len(have) - n0) % every == 0 or time.time() - last > every_s:
                 save()
                 last = time.time()
+                rss = _rss_now()
+                print(f"task {tid}: {len(have)}/{len(nodes)} nodes saved after {last - t_start:.0f} s"
+                      + ("" if rss is None else f", RSS now {rss:.2f} GB (parent + workers)"), flush=True)
         save()
         pool.terminate()
         pool.join()
         if term:
-            print(f"task {tid}: SIGTERM, saved {len(have)}/{len(nodes)} nodes", flush=True)
+            print(f"task {tid}: SIGTERM, saved {len(have)}/{len(nodes)} nodes, {_peak_rss()}", flush=True)
             return
-    print(f"task {tid}: {len(have)}/{len(nodes)} nodes saved", flush=True)
+    print(f"task {tid}: {len(have)}/{len(nodes)} nodes saved, {_peak_rss()}", flush=True)
 
 
-def merge_build(dirs, out_path):
+def merge_build(dirs, out_path, longer_from=()):
     """結果(cost8_*.npz と build8_*.npz)を区分ごとの配列に束ね、曲がり KI と折れ KS(reftab の関数)を足して out_path に保存する。
     配列: LT_<区分>[alpha, sigma, f, M, 準位](float32、NaN は届かない)、RZ_<区分>、status_<区分>(-1 は解いていない節)、
     tau_valid_<区分>、KI_<区分>、KS_<区分>。区分の名前は PIECE_TAG(p1、p0、m1、m2)。status は 0(全年齢)、1(途中まで)、
     2(例外で失敗)、-1(解いていない)。全節の一覧にない結果は数えて飛ばす。出どころ(provenance)も保存する。
     場所は渡した順に読み、同じ節は後の場所の結果で上書きする(作り直した節を後に渡す。2026-11-21 から。前は全部の場所の
     ファイルの名前の順だった)。levels_<区分> は節ごとの運動論の準位の数(8・10、解いていない節は 0)、sources は場所ごとの
-    結果の数・準位の数・解いたコードの sha256。"""
+    結果の数・準位の数・解いたコードの sha256。
+    longer_from: この中の場所の結果は、前の結果より短いときは使わない。上書きするのは、新しい結果が全年齢まで解けたとき
+    (前が全年齢でも上書きする。値が変わる範囲の節)か、前が途中までで、新しい結果の有効な年齢 tau_valid が前より長いとき。
+    766・988 つきの運動論と Radau で作り直した結果に使う(自己相互作用の強い節には、前の解き手の方が先まで解ける節がある。
+    研究ノート E32)。sources に、上書きした数 replaced と見送った数 kept_old(うち前が全年齢だった数 kept_old_full)を残す。"""
     res = {}
     lev = {}
     caps = set()
     sources = []
+    longer_from = {os.path.normpath(x) for x in longer_from}
     for d in dirs:
         n_d, levs, codes = 0, set(), set()
+        only_longer = os.path.normpath(d) in longer_from
+        n_rep, n_keep, n_keep_full = 0, 0, 0
         for f in _result_files([d]):
             z = _read_npz(f)
             caps.add(int(z["cap"]))
@@ -586,11 +693,22 @@ def merge_build(dirs, out_path):
                 codes.add(str(z["code"]))
             for i, k in enumerate(z["key"]):
                 kk = tuple(int(x) for x in k)
+                if only_longer and kk in res:
+                    st_new, tv_new = int(z["status"][i]), float(z["tau_valid"][i])
+                    st_old, tv_old = res[kk][2], res[kk][3]
+                    if not (st_new == 0 or (st_old != 0 and st_new == 1 and tv_new > tv_old)):
+                        n_keep += 1
+                        n_keep_full += st_old == 0
+                        continue
+                    n_rep += 1
                 res[kk] = (z["LT"][i], z["RZ"][i], int(z["status"][i]), float(z["tau_valid"][i]), float(z["secs"][i]),
                            int(z["nfev"][i].sum()))
                 lev[kk] = int(L[i])
             n_d += len(z["key"])
-        sources.append(dict(dir=os.path.basename(os.path.normpath(d)), results=n_d, levels=sorted(levs), code=sorted(codes)))
+        src = dict(dir=os.path.basename(os.path.normpath(d)), results=n_d, levels=sorted(levs), code=sorted(codes))
+        if only_longer:
+            src.update(replaced=n_rep, kept_old=n_keep, kept_old_full=int(n_keep_full))
+        sources.append(src)
     want = all_nodes()
     wset = set(want)
     extra = [k for k in res if k not in wset]          # 全節の一覧にない結果(数えて飛ばす)
@@ -651,7 +769,8 @@ def provenance():
     inputs = [os.path.join(OUT, f) for f in ["relcorr.npz", "kinn_procs.json", "reftab8_crit.npz"]
               + [f"rates_mp_{n}{l}{m}.npz" for (n, l, m) in kinn.LEVELS8]
               + ["rates_mp_311.npz", "rates_mp_522.npz", "e24_procs.json", "e24_procsxx.json", "e24_corr_311.npz",
-                 "e24_corr_522.npz", "e24_corr_xx.npz"]]           # 後ろの 7 つは 10 準位の節の入力
+                 "e24_corr_522.npz", "e24_corr_xx.npz",            # この行までの 7 つは 10 準位の節の入力
+                 "e32_procs.json", "e32_corr_tr.npz"]]             # 766・988 つきの節(印 108・110)の入力
     sig = {k: v.default for k, v in inspect.signature(kinn.evolveN_checked).parameters.items() if v.default is not inspect._empty}
     siga = {k: v.default for k, v in inspect.signature(kinn.evolveN_avg).parameters.items() if v.default is not inspect._empty}
     import scipy
@@ -793,8 +912,12 @@ if __name__ == "__main__":
         print(f"{len(CRIT_ALPHAS)} alpha, {time.time() - t0:.0f}s")
     elif what == "plan":                 # reftab8.py plan <出力の場所> [解いた結果の場所 ...]
         plan_build(sys.argv[2], sys.argv[3:])
+    elif what == "plan_rebuild":         # reftab8.py plan_rebuild <印 108 の場所> <印 110 の場所>
+        plan_rebuild(sys.argv[2], sys.argv[3])
     elif what == "merge":                # reftab8.py merge <結果の場所> [...] <出力のファイル>
-        merge_build(sys.argv[2:-1], sys.argv[-1])
+        # 場所の名前の頭に "+" をつけると、その結果は前の結果より短いときは使わない(merge_build の longer_from)
+        dirs = [d.lstrip("+") for d in sys.argv[2:-1]]
+        merge_build(dirs, sys.argv[-1], longer_from=[d.lstrip("+") for d in sys.argv[2:-1] if d.startswith("+")])
     elif what in ("trial", "trial_eval", "trial2", "trial2_eval"):
         which = 2 if what.startswith("trial2") else 1
         s = trial(nproc, which=which) if not what.endswith("eval") else trial_eval(which=which)
