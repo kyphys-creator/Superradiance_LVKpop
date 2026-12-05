@@ -2,6 +2,8 @@
 準位の取り違えを避けるため、小さい alpha から順に、前の点の答えを手がかりにして進む(alpha の方向は最初のスピンで、スピンの方向は行ごとに)。
   build <nproc> check : n = 8 の l = m の準位(811–877)を、配られている表と同じ格子で作る(確かめ用) -> out/work/e49/tab_check/
   build <nproc> new   : n = 9 の l = m の準位(911–977)を作る -> Refs/code/sr_tables_n9_v1/(git に入れない)
+  build <nproc> lm6   : l = m = 6 の列の n = 10–15 の準位を作る(E52。格子は new と同じ) -> Refs/code/sr_tables_lm6/(git に入れない)
+  build <nproc> lm6b  : l = m = 6 の列の n = 16–20 の準位を作る(E54。格子は new と同じ) -> Refs/code/sr_tables_lm6b/(git に入れない)
   bands               : n = 8 の準位ごとに、配布分と合う alpha の帯と合わない帯 -> out/e49_bands.json
   compare             : 確かめ用の表を配られている表と全点で比べる。新しい表のまとめも -> out/e49_tables.json
 格子(new): alpha は 0.1 から min(0.61 m, 1.2) まで対数で 50 点(0.1 より下は連分数の項が足りず、1.2 より上は節の数が合わない行がある)、スピンは 0.01 から 0.998 まで等間隔で 40 点(811・822・833 の表と同じ形)。
@@ -23,14 +25,15 @@ import sr
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 SVE = os.path.join(HERE, "..", "..", "Refs", "code", "wm_zerofix", "src", "rate_sve")
-DIRS = dict(check=os.path.join(OUT, "work", "e49", "tab_check"), new=os.path.join(HERE, "..", "..", "Refs", "code", "sr_tables_n9_v1"))
-LEVELS = dict(check=[(8, k, k) for k in range(1, 8)], new=[(9, k, k) for k in range(1, 8)])
+DIRS = dict(check=os.path.join(OUT, "work", "e49", "tab_check"), new=os.path.join(HERE, "..", "..", "Refs", "code", "sr_tables_n9_v1"),
+            lm6=os.path.join(HERE, "..", "..", "Refs", "code", "sr_tables_lm6"), lm6b=os.path.join(HERE, "..", "..", "Refs", "code", "sr_tables_lm6b"))
+LEVELS = dict(check=[(8, k, k) for k in range(1, 8)], new=[(9, k, k) for k in range(1, 8)], lm6=[(n, 6, 6) for n in range(10, 16)], lm6b=[(n, 6, 6) for n in range(16, 21)])
 FLOOR = 1e-100
 A_LO, A_HI = 0.01, 0.998
 
 
 def name(lv):
-    return "%d%d%d" % lv
+    return "%d%d%d" % lv if max(lv) < 10 else "%d-%d-%d" % lv          # 公開コードの名前のつけ方(2 桁の数があれば - で区切る)
 
 
 def hyd(al, lv, a):
