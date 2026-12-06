@@ -30,6 +30,7 @@ sys.path.insert(0, HERE)
 OUT = os.path.join(HERE, "out")
 CODE = os.path.join(HERE, "..", "..", "Refs", "code")
 RUNS = os.path.join(CODE, "wm_runs_e36")
+JSON = "e36.json"                        # 出力の名前(E55 が、同じ部品を別の設定と別の出力で使う)
 import e33_nmax8 as E33  # noqa: E402
 import reftab8 as R  # noqa: E402
 
@@ -145,7 +146,7 @@ def part_same(nproc=2):
 
 
 def save_part(key, val):
-    path = os.path.join(OUT, "e36.json")
+    path = os.path.join(OUT, JSON)
     d = json.load(open(path)) if os.path.exists(path) else {}
     d[key] = val
     json.dump(d, open(path, "w"), indent=1, default=float)
@@ -186,11 +187,13 @@ def part_pilot(name, nproc=3, wall=1500, threads=None):
     print("wall %.0f s" % dt, flush=True)
 
 
-def part_eval():
+def part_eval(subs=None):
     keys = pilot_nodes()
     out = {}
     zn = np.load(os.path.join(OUT, "work", "reftab8_e32_20261130.npz"))
     for sub in sorted(os.path.basename(d) for d in glob.glob(os.path.join(RUNS, "*")) if os.path.isdir(d) and os.path.basename(d) != "same"):
+        if subs is not None and sub not in subs:
+            continue
         rows = []
         for k in keys:
             d = os.path.join(RUNS, sub, node_tag(k))
@@ -222,7 +225,7 @@ def part_eval():
 def part_cost(sub="N8_t1"):
     """見本の時間から、表の全部の節を解く費用を見積もる(eval のあと)。見本は 区分 x alpha の帯 x f の帯 の枠ごとに 2 節なので、
     枠ごとに「枠の節の数 x 見本の平均の時間」を足す。見本の時間は 1 節の上限の秒数で切れているので、上限に達した節の分は下限である。"""
-    d = json.load(open(os.path.join(OUT, "e36.json")))
+    d = json.load(open(os.path.join(OUT, JSON)))
     rows = d["pilot"][sub]["rows"]
     a_bands = [(0.008, 0.05), (0.05, 0.119), (0.119, 0.2035), (0.2035, 0.32), (0.32, 0.5)]
     f_bands = [(8.0, 11.0), (11.25, 13.0), (13.25, 14.75), (15.0, 16.75), (17.0, 20.5)]

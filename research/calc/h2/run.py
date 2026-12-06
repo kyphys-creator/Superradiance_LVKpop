@@ -8,6 +8,8 @@ task:
   build8    新しい表の本番(reftab8.build_task): 先に reftab8.py plan で <out_dir>/build8_nodes.npy を作っておく。1 本が
             SLURM_CPUS_PER_TASK 並列で受け持ちを解き、<out_dir>/build8_<番号>.npz に節ごとに保存し直す(投げ直せば続きから)。
             上限は環境変数 SRLVK_CAP(呼び出しの回数、既定 2e7)。束ねるのは reftab8.py merge。
+  buildwm   表の節を公開コード(Axion_SR)で解く本番(wmtab.build_task、D23 の設定)。先に wmtab.py plan で <out_dir>/build8_nodes.npy を作る。
+            結果は build8 と同じ形の <out_dir>/build8_<番号>.npz。投げるのは h2/wm_submit.sh(julia のモジュールも読み込む)。
   merge     python h2/run.py merge <task> <out_dir>: <task>_*.json を一つにまとめて <out_dir>/<task>_all.json に。
 出力: <out_dir>/<task>_<番号>.json(すでにあれば飛ばす。途中で切れても投げ直せば続きから)。"""
 import glob
@@ -45,6 +47,10 @@ def main():
         reftab8.build_task(tid, ntask, out, cap=int(os.environ.get("SRLVK_CAP", "20000000")),
                            nproc=int(os.environ.get("SLURM_CPUS_PER_TASK", "1")),
                            levels=int(os.environ.get("SRLVK_LEVELS", "8")))   # 10 は 311・522 を加えた運動論(2026-11-21)
+        return
+    if task == "buildwm":                           # 表の節を公開コードで解く本番(wmtab.build_task。場所と上限は環境変数 WMTAB_*。h2/wm_array.sh)
+        import wmtab
+        wmtab.build_task(tid, ntask, out)
         return
     path = os.path.join(out, f"{task}_{tid:05d}.json")
     if os.path.exists(path):
