@@ -485,5 +485,26 @@
    "mass_rel_pointwise": 1.004817360977761e-07,
    "mass_rel_shift": 1.004817360977761e-07
   }
+ ],
+ "raw_track_p0_a44_s13_f8_m1": [
+  {
+   "a": "out/work/wm_qss_track/p0_a44_s13_f8_m1",
+   "b": "out/work/wm_qss_nocap/p0_a44_s13_f8_m1",
+   "window_yr": [
+    0.5375,
+    1089552844270.3334
+   ],
+   "spin_end_a": 0.7006540546098798,
+   "spin_end_b": 0.7006640069789267,
+   "spin_end_reldiff": 1.4204397992708861e-05,
+   "spin_end_diff_over_change": -0.00010843378401975664,
+   "spin_rel_pointwise": 3.339435931615538e-05,
+   "spin_rel_shift": 3.339435931615538e-05,
+   "mass_end_a": 292.04974676199146,
+   "mass_end_b": 292.05056271009863,
+   "mass_end_reldiff": 2.793866853920952e-06,
+   "mass_rel_pointwise": 6.6742101584872135e-06,
+   "mass_rel_shift": 6.6742101584872135e-06
+  }
  ]
 }

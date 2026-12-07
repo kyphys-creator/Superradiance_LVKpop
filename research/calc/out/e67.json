@@ -1,0 +1,103 @@
+{
+ "p0_a44_s13_f8_m1": {
+  "log": "out/work/wm_qss_track/p0_a44_s13_f8_m1/run.log",
+  "checkpoints": [
+   {
+    "t_yr": 4691873.11000674,
+    "window_yr": 3512.9055242687464,
+    "converged": false,
+    "active": 11,
+    "dlna_ratio": 1.0061701463340909,
+    "dlnM_ratio": 1.006076527104302,
+    "eig_re": 5.0755214501849065e-17,
+    "eig_im": 2.773278963672262e-11,
+    "osc_size": 79.49499999999999
+   },
+   {
+    "t_yr": 4864107.931074194,
+    "window_yr": 3124.9236979279667,
+    "converged": false,
+    "active": 11,
+    "dlna_ratio": 1.0096575659719884,
+    "dlnM_ratio": 1.0096480859115606,
+    "eig_re": 3.388276004776221e-16,
+    "eig_im": 0.0,
+    "osc_size": 79.61300000000001
+   },
+   {
+    "t_yr": 5123267.404380299,
+    "window_yr": 3296.66678144224,
+    "converged": false,
+    "active": 12,
+    "dlna_ratio": 0.21271011898063047,
+    "dlnM_ratio": 0.207718333804977,
+    "eig_re": 8.047443684398532e-05,
+    "eig_im": 0.0,
+    "osc_size": 107.929
+   },
+   {
+    "t_yr": 103724107.75147514,
+    "window_yr": 5138997.446074009,
+    "converged": false,
+    "active": 15,
+    "dlna_ratio": 0.07396080483594591,
+    "dlnM_ratio": 0.045030741518412555,
+    "eig_re": 0.007540778182628246,
+    "eig_im": 0.0,
+    "osc_size": 86.797
+   }
+  ],
+  "n_checkpoints": 4,
+  "dlna_ratio_min": 0.07396080483594591,
+  "dlna_ratio_max": 1.0096575659719884,
+  "dlnM_ratio_min": 0.045030741518412555,
+  "dlnM_ratio_max": 1.0096480859115606,
+  "n_dlna_within_1pct": 2,
+  "n_ratio_trivial": 0,
+  "stretches": 2,
+  "qss_steps": 31,
+  "stretch_end_why": {
+   "balance point is stable": 1,
+   "max steps": 1
+  },
+  "spot_kicks": 0,
+  "handback_failed": 1,
+  "avg_jumps": 2,
+  "retcode": "Unstable",
+  "t_end_yr": 1089552844270.3334,
+  "t_max_yr": 6987470000000.0,
+  "integration_s": 82.5,
+  "final_spin": 0.7006540546098798,
+  "final_mass": 292.04974676199146,
+  "start_spin": null,
+  "start_mass": null,
+  "alpha": 0.4177525062198758,
+  "log10f": 10.0,
+  "M": 300.0,
+  "spin0": 0.7924369720544152,
+  "resumed": false,
+  "wall": false,
+  "n_no_balance": 2,
+  "handback": [
+   {
+    "t_yr": 1809923681.1368086,
+    "reached_minus_t_yr": 1087742920589.1965,
+    "first_step_yr": 2.8432671846821904,
+    "n_try": 0
+   }
+  ],
+  "n_converged": 0,
+  "n_osc": 0,
+  "dev": []
+ },
+ "total": {
+  "windows": 4,
+  "converged": 0,
+  "osc": 0,
+  "w1": 0,
+  "w3": 0,
+  "w7": 0,
+  "over7": 0
+ },
+ "rss_peak_GB": 2.73
+}
