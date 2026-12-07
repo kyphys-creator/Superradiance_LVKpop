@@ -179,6 +179,12 @@ def build_task(tid, ntask, out, wall=None, nproc=None, every=50, every_s=900.0):
                     except OSError as e:
                         txt = repr(e)
                     open(os.path.join(out, "errors", node_tag(k) + ".log"), "w").write(txt[:3000] + "\n...\n" + txt[-6000:])
+                if os.environ.get("WMTAB_KEEPLOG"):      # 節の run.log を <out>/logs に残す(調べ用。既定は残さない)
+                    os.makedirs(os.path.join(out, "logs"), exist_ok=True)
+                    try:
+                        shutil.copy(os.path.join(raw, node_tag(k), "run.log"), os.path.join(out, "logs", node_tag(k) + ".log"))
+                    except OSError:
+                        pass
                 shutil.rmtree(os.path.join(raw, node_tag(k)), ignore_errors=True)
                 moved = True
                 if (len(have) - n0) % every == 0 or time.time() - last > every_s:
