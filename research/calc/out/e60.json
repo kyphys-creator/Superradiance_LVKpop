@@ -1,0 +1,99 @@
+{
+ "log": {
+  "log": "out/work/wm_qss2/p1_a30_s6_f6_m0/run.log",
+  "stretches": [
+   {
+    "start_yr": 173.62008717275978,
+    "end_yr": 60310863435.368744,
+    "steps": 238,
+    "why": "no balance point with 7-4-4",
+    "cuts_predictor": 0,
+    "cuts_error": 0,
+    "cuts_corrector": 21
+   },
+   {
+    "start_yr": 70408607733.07446,
+    "end_yr": 70408614954.6174,
+    "steps": 4,
+    "why": "no balance point with 9-8-8",
+    "cuts_predictor": 0,
+    "cuts_error": 0,
+    "cuts_corrector": 0
+   },
+   {
+    "start_yr": 70408669017.68608,
+    "end_yr": 81991880000.0,
+    "steps": 2,
+    "why": "end",
+    "cuts_predictor": 0,
+    "cuts_error": 0,
+    "cuts_corrector": 0
+   }
+  ],
+  "qss_steps": 244,
+  "joins": [
+   {
+    "level": "9-8-4",
+    "t_yr": 152215.31643167755
+   },
+   {
+    "level": "7-3-3",
+    "t_yr": 35558919391.86577
+   },
+   {
+    "level": "8-2-2",
+    "t_yr": 70408609156.18007
+   }
+  ],
+  "no_balance": 11,
+  "avg_jumps": 4,
+  "avg_rejected": 0,
+  "max_re_eig_printed": [
+   16.51654552115093,
+   9.890136699302541,
+   0.3102469621966365,
+   0.31478700757300665
+  ],
+  "retcode": "Terminated",
+  "t_end_yr": 81991880000.0,
+  "t_max_yr": 81991880000.0,
+  "integration_s": 185.9,
+  "final_spin": 0.4511075222593104,
+  "final_mass": 0.9983167983851898
+ },
+ "cmp": {
+  "qss_dir": "out/work/wm_qss2/p1_a30_s6_f6_m0",
+  "avg_log": "out/work/wm_qss1/try2/p1_a30_s6_f6_m0.run.log",
+  "qss_saved_points": 13135,
+  "qss_final_spin": 0.4511075222593104,
+  "qss_final_mass": 0.9983167983851898,
+  "rows": [
+   {
+    "quantity": "spin",
+    "start": 0.46501801025767436,
+    "points": 70,
+    "t_lo_yr": 173.62008717275978,
+    "t_hi_yr": 42564134226.89304,
+    "change_avg": -0.009917099300433607,
+    "change_qss": -0.009994099088105557,
+    "diff_at_hi": -7.69997876719497e-05,
+    "diff_at_hi_over_change": 0.00776434573651824,
+    "diff_max": 7.69997876719497e-05,
+    "diff_max_at_yr": 42564134226.89304
+   },
+   {
+    "quantity": "mass",
+    "start": 0.9999999999929413,
+    "points": 70,
+    "t_lo_yr": 173.62008717275978,
+    "t_hi_yr": 42564134226.89304,
+    "change_avg": -0.0011901941336800448,
+    "change_qss": -0.0011949890722731116,
+    "diff_at_hi": -4.794938593066789e-06,
+    "diff_at_hi_over_change": 0.004028702929530481,
+    "diff_max": 4.794938593066789e-06,
+    "diff_max_at_yr": 42564134226.89304
+   }
+  ]
+ }
+}

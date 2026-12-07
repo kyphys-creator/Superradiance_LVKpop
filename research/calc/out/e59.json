@@ -1,0 +1,179 @@
+{
+ "log_node1": {
+  "log": "out/work/wm_qss1/p1_a42_s8_f18_m1/run.log",
+  "resume_t_yr": 124965051.68915561,
+  "t_max_yr": 8363762000000.0,
+  "qss_stretches": 2,
+  "qss_start_yr": [
+   124975220.46433786,
+   126872387.97918513
+  ],
+  "qss_end": [
+   {
+    "t_yr": 126684244.39707594,
+    "steps": 1,
+    "why": "no balance point with 7-6-6"
+   },
+   {
+    "t_yr": 126943678.8355255,
+    "steps": 1,
+    "why": "no balance point with 7-6-6"
+   }
+  ],
+  "qss_steps_in_finished_stretches": 2,
+  "qss_last_step": {
+   "n": 1,
+   "t_yr": 126943678.8355255,
+   "dt_yr": 71290.85634037018
+  },
+  "joins": [],
+  "no_balance": 3,
+  "avg_jumps": 2,
+  "avg_rejected": 0,
+  "last_point": {
+   "t_yr": 126943678.8355255,
+   "spin": 0.9326949146880806,
+   "mass": 299.79908721443826
+  },
+  "first_point": {
+   "t_yr": 124975220.46433786,
+   "spin": 0.9326956765897381,
+   "mass": 299.7991188091955
+  },
+  "retcode": "Success",
+  "integration_s": 82.8,
+  "final_t_yr": 8363762000000.0,
+  "final_spin": 0.6088385030491137,
+  "final_mass": 293.7567190764801
+ },
+ "log_node2_qss": {
+  "log": "out/work/wm_qss1/p1_a30_s6_f6_m0/run.log",
+  "resume_t_yr": 170.70630716707717,
+  "t_max_yr": 81991880000.0,
+  "qss_stretches": 3,
+  "qss_start_yr": [
+   173.62008717275978,
+   35462961562.32803,
+   35462961607.36921
+  ],
+  "qss_end": [
+   {
+    "t_yr": 35082943560.6467,
+    "steps": 355,
+    "why": "no balance point with 7-3-3"
+   },
+   {
+    "t_yr": 35462961594.93145,
+    "steps": 3,
+    "why": "no balance point with 6-4-2"
+   }
+  ],
+  "qss_steps_in_finished_stretches": 358,
+  "qss_last_step": {
+   "n": 2001,
+   "t_yr": 40930815223.60603,
+   "dt_yr": 499637.641430232
+  },
+  "joins": [
+   {
+    "level": "2-1-1",
+    "t_yr": 190.98209589003577
+   },
+   {
+    "level": "9-8-4",
+    "t_yr": 153037.4190082125
+   },
+   {
+    "level": "2-1-1",
+    "t_yr": 35462961594.55768
+   },
+   {
+    "level": "2-1-1",
+    "t_yr": 39009257768.10613
+   }
+  ],
+  "no_balance": 7,
+  "avg_jumps": 7,
+  "avg_rejected": 5,
+  "last_point": {
+   "t_yr": 40930815223.60603,
+   "spin": 0.4552264800361257,
+   "mass": 0.998828248616812
+  },
+  "first_point": {
+   "t_yr": 173.62008717275978,
+   "spin": 0.46501801025767436,
+   "mass": 0.9999999999929413
+  },
+  "retcode": null,
+  "integration_s": null,
+  "final_t_yr": null,
+  "final_spin": null,
+  "final_mass": null
+ },
+ "log_node2_avgonly": {
+  "log": "out/work/wm_qss1/try2/p1_a30_s6_f6_m0.run.log",
+  "resume_t_yr": 170.70630716707717,
+  "t_max_yr": 81991880000.0,
+  "qss_stretches": 0,
+  "qss_start_yr": [],
+  "qss_end": [],
+  "qss_steps_in_finished_stretches": 0,
+  "qss_last_step": null,
+  "joins": [],
+  "no_balance": 80,
+  "avg_jumps": 70,
+  "avg_rejected": 16,
+  "last_point": {
+   "t_yr": 42564134226.89304,
+   "spin": 0.45510091095724076,
+   "mass": 0.9988098058592613
+  },
+  "first_point": {
+   "t_yr": 173.62008717275978,
+   "spin": 0.46501801025767436,
+   "mass": 0.9999999999929413
+  },
+  "retcode": "Terminated",
+  "integration_s": 899.6,
+  "final_t_yr": 42564134615.034424,
+  "final_spin": 0.45510091090290955,
+  "final_mass": 0.9988098058525298
+ },
+ "cmp": {
+  "qss_log": "out/work/wm_qss1/p1_a30_s6_f6_m0/run.log",
+  "avg_log": "out/work/wm_qss1/try2/p1_a30_s6_f6_m0.run.log",
+  "qss_points": 26,
+  "avg_points": 70,
+  "rows": [
+   {
+    "quantity": "spin",
+    "start": 0.46501801025767436,
+    "points": 26,
+    "t_lo_yr": 173.62008717275978,
+    "t_hi_yr": 40930815223.60603,
+    "change_at_hi_qss": -0.009791530221548661,
+    "change_at_hi_avg": -0.009687842865433394,
+    "diff_at_hi": -0.00010368735611526736,
+    "diff_at_hi_over_change": 0.010702832153195625,
+    "diff_max": 0.00010368735611526736,
+    "diff_max_at_yr": 40930815223.60603,
+    "diff_max_over_change_there": 0.010702832153195625
+   },
+   {
+    "quantity": "mass",
+    "start": 0.9999999999929413,
+    "points": 26,
+    "t_lo_yr": 173.62008717275978,
+    "t_hi_yr": 40930815223.60603,
+    "change_at_hi_qss": -0.0011717513761293485,
+    "change_at_hi_avg": -0.0011618154371393352,
+    "diff_at_hi": -9.935938990013327e-06,
+    "diff_at_hi_over_change": 0.00855208036697977,
+    "diff_max": 9.935938990013327e-06,
+    "diff_max_at_yr": 40930815223.60603,
+    "diff_max_over_change_there": 0.00855208036697977
+   }
+  ]
+ }
+}
