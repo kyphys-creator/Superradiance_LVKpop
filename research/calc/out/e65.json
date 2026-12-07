@@ -78,6 +78,14 @@
   "resumed": false,
   "wall": false,
   "n_no_balance": 2,
+  "handback": [
+   {
+    "t_yr": 1090126333066.8832,
+    "reached_minus_t_yr": 5280.00341796875,
+    "first_step_yr": 2.8432671846821904,
+    "n_try": 0
+   }
+  ],
   "n_converged": 0,
   "n_osc": 0,
   "dev": []
@@ -175,6 +183,7 @@
   "resumed": false,
   "wall": false,
   "n_no_balance": 3,
+  "handback": [],
   "n_converged": 2,
   "n_osc": 2,
   "osc_dlna_min": 0.9346964263587813,
@@ -2217,6 +2226,7 @@
   "resumed": false,
   "wall": true,
   "n_no_balance": 167,
+  "handback": [],
   "n_converged": 58,
   "n_osc": 57,
   "osc_dlna_min": 0.9582052149905306,

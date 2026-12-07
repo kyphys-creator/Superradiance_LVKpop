@@ -37,6 +37,8 @@ def main(D=D, out="e63.json"):
         fa, ma, M, s0 = (float(x) for x in m.groups())
         r.update(alpha=ma * M * ALPHA_PER_EV_MSUN, log10f=math.log10(fa), M=M, spin0=s0, resumed="Resuming with overridden u0" in txt,
                  wall=("wall-clock limit at" in txt), n_no_balance=txt.count("qss: no balance point at"))
+        r["handback"] = [dict(t_yr=float(t), reached_minus_t_yr=float(q) - float(t), first_step_yr=float(h), n_try=int(n)) for t, q, h, n in
+                         re.findall(r"qss hand-back failed: retcode \w+ at t = (\S+)\s+reached (\S+)\s+first step (\S+)\s+try (\d+)", txt)]
         c = [x for x in r["checkpoints"] if x["converged"]]
         for x in c:
             x["win_over_period"] = x["window_yr"] * abs(x["eig_im"]) / (2 * math.pi) if x["eig_im"] else None

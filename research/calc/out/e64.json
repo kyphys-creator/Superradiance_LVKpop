@@ -441,5 +441,49 @@
    "dev_worst_e63": 0.0645040166137737,
    "bound_rel_worst": 0.008447811782935194
   }
- }
+ },
+ "bound_spot4": {
+  "p0_a44_s13_f8_m1": {
+   "alpha": 0.4177525062198758,
+   "log10f": 10.0,
+   "M": 300.0,
+   "reached_end": true,
+   "stretches": 7,
+   "spin_start": 0.7924369720544152,
+   "spin_end": 0.700654150604637,
+   "mass_start": 299.99999999999994,
+   "mass_end": 292.0497471325525,
+   "spin_change_total": 0.09178282144977823,
+   "spin_change_in_qss": 0.0917616283173488,
+   "mass_change_total": 7.950252867447432,
+   "mass_change_in_qss": 7.948319957670208,
+   "max_dev_spin_rate": 0.008077538161152642,
+   "max_dev_mass_rate": 0.008023676312581163,
+   "spin_err_bound": 0.0007412080544628899,
+   "spin_err_bound_rel": 0.0010578800594034253,
+   "mass_err_bound": 0.06377474656917456,
+   "mass_err_bound_rel": 0.00021836946340593523
+  }
+ },
+ "raw_spot4_p0_a44_s13_f8_m1": [
+  {
+   "a": "out/work/wm_qss_spot4/p0_a44_s13_f8_m1",
+   "b": "out/work/wm_qss_nocap/p0_a44_s13_f8_m1",
+   "window_yr": [
+    0.5375,
+    1090125840702.6608
+   ],
+   "spin_end_a": 0.700654150604637,
+   "spin_end_b": 0.7006541512737167,
+   "spin_end_reldiff": 9.549357268079334e-10,
+   "spin_end_diff_over_change": -7.289813823327949e-09,
+   "spin_rel_pointwise": 3.455709342643645e-07,
+   "spin_rel_shift": 3.455709342643645e-07,
+   "mass_end_a": 292.0497471325525,
+   "mass_end_b": 292.0497471878392,
+   "mass_end_reldiff": 1.8930577935680585e-10,
+   "mass_rel_pointwise": 1.004817360977761e-07,
+   "mass_rel_shift": 1.004817360977761e-07
+  }
+ ]
 }
