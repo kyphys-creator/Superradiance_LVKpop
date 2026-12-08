@@ -44,3 +44,6 @@ Refs/arxiv/
 
 # ダウンロードした他者の公開コード(比べるためだけに使う。ライセンスの表示がないものもあるので、git に入れない)
 Refs/code/
+
+# 論文の原稿は別のリポジトリ(kyphys-creator/Superradiance_LVKpop_paper、private。2026-12-08 に分けた)
+paper/

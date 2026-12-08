@@ -1,6 +1,8 @@
 # Superradiance_LVKpop Session
 
 ## 現在の状態
+**論文の原稿は別のリポジトリに分けた(2026-12-08、ユーザー「paper フォルダは、別のレポジトリとして GitHub に push したい」)**: `paper/` は `kyphys-creator/Superradiance_LVKpop_paper`(private)。場所は今までどおり `paper/` で、このリポジトリは `.gitignore` で無視する(過去の履歴には outline.md と窓の図が残る)。計算の部分の下書き `paper/calc_draft.tex`(本文の段落と補足資料の節。提案で、著者の裁定はまだ。解けた節の割合と補間の精度は空欄)を 2026-12-08 に書いた。新しいリポジトリに AGENTS.md・CLAUDE.md はまだない(作るにはユーザーの裁定が要る)。CLAUDE.md の構造の欄の `paper/outline.md` の行は直していない。
+
 **立ち上げ(2026-11-03、ユーザー決定「超放射で始める」)**: LVKtest の第 2 回のテーマ選定(`~/Documents/Claude/LVKtest/research/topic_selection_theory.md`)の推奨案。自己相互作用のある超軽量スカラーの超放射を、GWTC-5 の BH スピンの集団で $(\mu,f)$ 面に検定する。
 
 - **本文の照合で問いを絞り直した**(`Refs/notes/population_papers.md`):
