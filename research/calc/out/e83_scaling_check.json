@@ -1,0 +1,1122 @@
+{
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 12239,
+  "plain_max": 0.035853174078638306,
+  "plain_q99": 0.013258073763909549,
+  "tol_max": 0.03422237439428055,
+  "tol_q99": 0.01297878705208133,
+  "tol_med": 1.1647280807491889e-05,
+  "tol_gt_0p005": 849,
+  "tol_gt_0p02": 34
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 13769,
+  "plain_max": 0.08492512986412037,
+  "plain_q99": 0.023030543389682627,
+  "tol_max": 0.08492512986412037,
+  "tol_q99": 0.02223611834922764,
+  "tol_med": 1.6392035322276843e-05,
+  "tol_gt_0p005": 1321,
+  "tol_gt_0p02": 162
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 10676,
+  "plain_max": 0.04374965427274391,
+  "plain_q99": 0.015832842542210374,
+  "tol_max": 0.04192811011708841,
+  "tol_q99": 0.015302110043882905,
+  "tol_med": 1.4540160740622587e-05,
+  "tol_gt_0p005": 917,
+  "tol_gt_0p02": 53
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 12206,
+  "plain_max": 0.10626344818649602,
+  "plain_q99": 0.03010251144559734,
+  "tol_max": 0.10626344818649602,
+  "tol_q99": 0.029422187547306206,
+  "tol_med": 2.2089347057635544e-05,
+  "tol_gt_0p005": 1412,
+  "tol_gt_0p02": 212
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 9140,
+  "plain_max": 0.04611270955416458,
+  "plain_q99": 0.01737458429191853,
+  "tol_max": 0.04428492010525553,
+  "tol_q99": 0.016956877802754112,
+  "tol_med": 1.432169612461398e-05,
+  "tol_gt_0p005": 876,
+  "tol_gt_0p02": 61
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 10659,
+  "plain_max": 0.11280831341600783,
+  "plain_q99": 0.034199395575850236,
+  "tol_max": 0.11280831341600783,
+  "tol_q99": 0.03397202092420665,
+  "tol_med": 2.750278619063906e-05,
+  "tol_gt_0p005": 1378,
+  "tol_gt_0p02": 224
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 7660,
+  "plain_max": 0.046825728749422924,
+  "plain_q99": 0.018297160252657152,
+  "tol_max": 0.04499681813534451,
+  "tol_q99": 0.017933631798216304,
+  "tol_med": 1.781178358162272e-05,
+  "tol_gt_0p005": 773,
+  "tol_gt_0p02": 57
+ },
+ "piece 1 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 9140,
+  "plain_max": 0.11477800694786289,
+  "plain_q99": 0.037578248465801,
+  "tol_max": 0.11477800694786289,
+  "tol_q99": 0.03660303878232561,
+  "tol_med": 3.2589167915809264e-05,
+  "tol_gt_0p005": 1271,
+  "tol_gt_0p02": 218
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=1 | donor log10 f <= 13.25": {
+  "n": 161,
+  "plain_max": 0.00196832398969482,
+  "plain_q99": 0.0007987529266100801,
+  "tol_max": 0.0019636480292326564,
+  "tol_q99": 0.0007968827158066127,
+  "tol_med": 1.0665516588237445e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=1 | donor log10 f <= 13.50": {
+  "n": 181,
+  "plain_max": 0.0020691785838857224,
+  "plain_q99": 0.0020564686058804904,
+  "tol_max": 0.002065265222561563,
+  "tol_q99": 0.00205259247688897,
+  "tol_med": 1.2421977398924255e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=2 | donor log10 f <= 13.25": {
+  "n": 174,
+  "plain_max": 0.001967857265556816,
+  "plain_q99": 0.001769744458925881,
+  "tol_max": 0.0019631824200043724,
+  "tol_q99": 0.0017650688012410803,
+  "tol_med": 1.025492541217865e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=2 | donor log10 f <= 13.50": {
+  "n": 194,
+  "plain_max": 0.001967857265556816,
+  "plain_q99": 0.001934452812112529,
+  "tol_max": 0.0019631824200043724,
+  "tol_q99": 0.0019303730941149797,
+  "tol_med": 1.1603941607596369e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=3 | donor log10 f <= 13.25": {
+  "n": 160,
+  "plain_max": 0.001696069347716822,
+  "plain_q99": 0.0016408821508205192,
+  "tol_max": 0.0016913945021643229,
+  "tol_q99": 0.0016363362836820758,
+  "tol_med": 3.176401109916682e-07,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=3 | donor log10 f <= 13.50": {
+  "n": 191,
+  "plain_max": 0.0019656663134859365,
+  "plain_q99": 0.0017241801691056087,
+  "tol_max": 0.0019609966647676225,
+  "tol_q99": 0.0017200817868741655,
+  "tol_med": 6.117951443229686e-07,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=4 | donor log10 f <= 13.25": {
+  "n": 90,
+  "plain_max": 2.0718833028066097e-05,
+  "plain_q99": 2.0708010978439663e-05,
+  "tol_max": 2.0718833028066097e-05,
+  "tol_q99": 2.0708010978439663e-05,
+  "tol_med": 1.1716458101773686e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 0-30 | pair with a modified node | n=4 | donor log10 f <= 13.50": {
+  "n": 160,
+  "plain_max": 0.0016941805311327385,
+  "plain_q99": 0.001636694058125225,
+  "tol_max": 0.0016895108824144245,
+  "tol_q99": 0.0016321598164302682,
+  "tol_med": 1.8712419413147163e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 632,
+  "plain_max": 0.003638993966605053,
+  "plain_q99": 0.0023880307690382673,
+  "tol_max": 0.0024371714603742545,
+  "tol_q99": 0.0023652114373960585,
+  "tol_med": 3.607455066112486e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 775,
+  "plain_max": 0.04892159387701167,
+  "plain_q99": 0.0024336281213204612,
+  "tol_max": 0.047033153018477825,
+  "tol_q99": 0.0023651886920552758,
+  "tol_med": 6.329133659721542e-06,
+  "tol_gt_0p005": 1,
+  "tol_gt_0p02": 1
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 379,
+  "plain_max": 0.003638993966604942,
+  "plain_q99": 0.0024329330412068747,
+  "tol_max": 0.002437035001246479,
+  "tol_q99": 0.0023920929820139413,
+  "tol_med": 1.2086488555274055e-05,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 477,
+  "plain_max": 0.0040107417085637476,
+  "plain_q99": 0.0036379891039441726,
+  "tol_max": 0.002437035001246479,
+  "tol_q99": 0.002382784196176968,
+  "tol_med": 3.771558819953835e-05,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 230,
+  "plain_max": 0.00363899396660472,
+  "plain_q99": 0.0022990928634060203,
+  "tol_max": 0.002293652788000089,
+  "tol_q99": 0.0021631088856439128,
+  "tol_med": 1.1295659158028215e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 323,
+  "plain_max": 0.0040107417085635255,
+  "plain_q99": 0.0036527205719418428,
+  "tol_max": 0.0024371049519423815,
+  "tol_q99": 0.002382852972625269,
+  "tol_med": 2.2690233436484242e-05,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 189,
+  "plain_max": 0.0018198343493553981,
+  "plain_q99": 0.0014502188351356853,
+  "tol_max": 0.0018145843587950017,
+  "tol_q99": 0.001443383753326796,
+  "tol_med": 1.6886996283549394e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 273,
+  "plain_max": 0.0040107417085635255,
+  "plain_q99": 0.0036568984120790393,
+  "tol_max": 0.00229395304491542,
+  "tol_q99": 0.0021626713422562283,
+  "tol_med": 3.992698534571737e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=1 | donor log10 f <= 13.25": {
+  "n": 1541,
+  "plain_max": 0.04774509394422244,
+  "plain_q99": 0.04079887618292535,
+  "tol_max": 0.04612284675907241,
+  "tol_q99": 0.039016596881497924,
+  "tol_med": 1.5083616201283512e-05,
+  "tol_gt_0p005": 107,
+  "tol_gt_0p02": 30
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=1 | donor log10 f <= 13.50": {
+  "n": 1710,
+  "plain_max": 0.04774509394422244,
+  "plain_q99": 0.04140831963408901,
+  "tol_max": 0.04612284675907241,
+  "tol_q99": 0.03960066682559335,
+  "tol_med": 3.357899619160776e-05,
+  "tol_gt_0p005": 143,
+  "tol_gt_0p02": 41
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=2 | donor log10 f <= 13.25": {
+  "n": 1507,
+  "plain_max": 0.021001496589146074,
+  "plain_q99": 0.020531367374734846,
+  "tol_max": 0.020038292481654674,
+  "tol_q99": 0.019602897744126036,
+  "tol_med": 7.95531963146967e-05,
+  "tol_gt_0p005": 74,
+  "tol_gt_0p02": 7
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=2 | donor log10 f <= 13.50": {
+  "n": 1715,
+  "plain_max": 0.0477612399913937,
+  "plain_q99": 0.038785055765288234,
+  "tol_max": 0.04613834146138429,
+  "tol_q99": 0.03709425000346122,
+  "tol_med": 0.00019017820530509155,
+  "tol_gt_0p005": 109,
+  "tol_gt_0p02": 38
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=3 | donor log10 f <= 13.25": {
+  "n": 1359,
+  "plain_max": 0.011752162123306764,
+  "plain_q99": 0.0035029504603638203,
+  "tol_max": 0.011746244032439401,
+  "tol_q99": 0.0032065973572743198,
+  "tol_med": 0.001136054558226518,
+  "tol_gt_0p005": 4,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=3 | donor log10 f <= 13.50": {
+  "n": 1567,
+  "plain_max": 0.02099803180728299,
+  "plain_q99": 0.020459387611712974,
+  "tol_max": 0.02003503803208262,
+  "tol_q99": 0.019536327995438654,
+  "tol_med": 0.0013794417235193368,
+  "tol_gt_0p005": 51,
+  "tol_gt_0p02": 6
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=4 | donor log10 f <= 13.25": {
+  "n": 1130,
+  "plain_max": 0.008420759319706095,
+  "plain_q99": 0.0032711037251530375,
+  "tol_max": 0.008331324421747555,
+  "tol_q99": 0.003113155620850897,
+  "tol_med": 0.0015069951279634286,
+  "tol_gt_0p005": 3,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 31-37 | pair with a modified node | n=4 | donor log10 f <= 13.50": {
+  "n": 1331,
+  "plain_max": 0.011752224977974013,
+  "plain_q99": 0.003629257630344164,
+  "tol_max": 0.011746310970549345,
+  "tol_q99": 0.003452375748042302,
+  "tol_med": 0.0015283880980251352,
+  "tol_gt_0p005": 6,
+  "tol_gt_0p02": 0
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 1971,
+  "plain_max": 0.04595442966351382,
+  "plain_q99": 0.04593470703953049,
+  "tol_max": 0.04369769058940021,
+  "tol_q99": 0.043661967834466776,
+  "tol_med": 1.1600438407532998e-05,
+  "tol_gt_0p005": 49,
+  "tol_gt_0p02": 49
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 2371,
+  "plain_max": 0.04595442966351382,
+  "plain_q99": 0.04590559287199445,
+  "tol_max": 0.04369769058940021,
+  "tol_q99": 0.04364331420387207,
+  "tol_med": 1.407532740083095e-05,
+  "tol_gt_0p005": 51,
+  "tol_gt_0p02": 51
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 1573,
+  "plain_max": 0.045954420789975914,
+  "plain_q99": 0.045942640247656055,
+  "tol_max": 0.043697519363466664,
+  "tol_q99": 0.04367277707461992,
+  "tol_med": 1.5020627248008012e-05,
+  "tol_gt_0p005": 63,
+  "tol_gt_0p02": 63
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 1973,
+  "plain_max": 0.045954420789975914,
+  "plain_q99": 0.04595247906353459,
+  "tol_max": 0.043697519363466664,
+  "tol_q99": 0.04369349463644808,
+  "tol_med": 2.7473355075802175e-05,
+  "tol_gt_0p005": 95,
+  "tol_gt_0p02": 95
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 1206,
+  "plain_max": 0.04583234504934175,
+  "plain_q99": 0.045736421201886444,
+  "tol_max": 0.04356548474988342,
+  "tol_q99": 0.04347578880625101,
+  "tol_med": 4.667609111869142e-05,
+  "tol_gt_0p005": 69,
+  "tol_gt_0p02": 69
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 1596,
+  "plain_max": 0.045953735178696165,
+  "plain_q99": 0.04594134791864522,
+  "tol_max": 0.04369694984307504,
+  "tol_q99": 0.043671558960552935,
+  "tol_med": 9.260102937191927e-05,
+  "tol_gt_0p005": 102,
+  "tol_gt_0p02": 102
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 938,
+  "plain_max": 0.04595622336578786,
+  "plain_q99": 0.04595161035016699,
+  "tol_max": 0.04369948429167425,
+  "tol_q99": 0.04368897019428471,
+  "tol_med": 0.0002300370246335337,
+  "tol_gt_0p005": 85,
+  "tol_gt_0p02": 85
+ },
+ "piece 1 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 1229,
+  "plain_max": 0.04595622336578786,
+  "plain_q99": 0.045823533073458655,
+  "tol_max": 0.04369948429167425,
+  "tol_q99": 0.04355821338359052,
+  "tol_med": 0.00037350447858597313,
+  "tol_gt_0p005": 100,
+  "tol_gt_0p02": 100
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=1 | donor log10 f <= 13.25": {
+  "n": 1180,
+  "plain_max": 0.045989434879278535,
+  "plain_q99": 0.045833571459909406,
+  "tol_max": 0.044558176070622735,
+  "tol_q99": 0.04358383387501875,
+  "tol_med": 0.0007411238368192352,
+  "tol_gt_0p005": 232,
+  "tol_gt_0p02": 140
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=1 | donor log10 f <= 13.50": {
+  "n": 1180,
+  "plain_max": 0.045989434879278535,
+  "plain_q99": 0.045833571459909406,
+  "tol_max": 0.044558176070622735,
+  "tol_q99": 0.04358383387501875,
+  "tol_med": 0.0007411238368192352,
+  "tol_gt_0p005": 232,
+  "tol_gt_0p02": 140
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=2 | donor log10 f <= 13.25": {
+  "n": 1191,
+  "plain_max": 0.04598880677450212,
+  "plain_q99": 0.04588757467144855,
+  "tol_max": 0.04455821624994338,
+  "tol_q99": 0.04364312347736911,
+  "tol_med": 0.0009464200684927704,
+  "tol_gt_0p005": 272,
+  "tol_gt_0p02": 166
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=2 | donor log10 f <= 13.50": {
+  "n": 1191,
+  "plain_max": 0.04598880677450212,
+  "plain_q99": 0.04588757467144855,
+  "tol_max": 0.04455821624994338,
+  "tol_q99": 0.04364312347736911,
+  "tol_med": 0.0009464200684927704,
+  "tol_gt_0p005": 272,
+  "tol_gt_0p02": 166
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=3 | donor log10 f <= 13.25": {
+  "n": 1162,
+  "plain_max": 0.04598880799784244,
+  "plain_q99": 0.04595243195106662,
+  "tol_max": 0.044558141278849495,
+  "tol_q99": 0.04369580097289157,
+  "tol_med": 0.0012004781340836934,
+  "tol_gt_0p005": 287,
+  "tol_gt_0p02": 183
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=3 | donor log10 f <= 13.50": {
+  "n": 1172,
+  "plain_max": 0.04598880799784244,
+  "plain_q99": 0.04595332508239233,
+  "tol_max": 0.044558141278849495,
+  "tol_q99": 0.04369607008277635,
+  "tol_med": 0.0012173378754650188,
+  "tol_gt_0p005": 294,
+  "tol_gt_0p02": 190
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=4 | donor log10 f <= 13.25": {
+  "n": 1030,
+  "plain_max": 0.04595667641926682,
+  "plain_q99": 0.04590477553054468,
+  "tol_max": 0.04455880523282485,
+  "tol_q99": 0.04364727741908902,
+  "tol_med": 0.0013252526959018907,
+  "tol_gt_0p005": 242,
+  "tol_gt_0p02": 141
+ },
+ "piece 1 | alpha idx 38-46 | pair with a modified node | n=4 | donor log10 f <= 13.50": {
+  "n": 1139,
+  "plain_max": 0.04595667641926682,
+  "plain_q99": 0.04595273724171798,
+  "tol_max": 0.04455880523282485,
+  "tol_q99": 0.04369553468264943,
+  "tol_med": 0.0015351562296272991,
+  "tol_gt_0p005": 319,
+  "tol_gt_0p02": 218
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 12139,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 13656,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 10620,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 12137,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 9102,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 10619,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 7584,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 9101,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=1 | donor log10 f <= 13.25": {
+  "n": 261,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=1 | donor log10 f <= 13.50": {
+  "n": 294,
+  "plain_max": 4.272415754513759e-12,
+  "plain_q99": 1.182243192232587e-13,
+  "tol_max": 4.171551992726563e-12,
+  "tol_q99": 1.144184746948439e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=2 | donor log10 f <= 13.25": {
+  "n": 230,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=2 | donor log10 f <= 13.50": {
+  "n": 263,
+  "plain_max": 4.272415754513759e-12,
+  "plain_q99": 1.3340217819290935e-13,
+  "tol_max": 4.171551992726563e-12,
+  "tol_q99": 1.19133591880427e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=3 | donor log10 f <= 13.25": {
+  "n": 198,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=3 | donor log10 f <= 13.50": {
+  "n": 231,
+  "plain_max": 4.272415754513759e-12,
+  "plain_q99": 1.4906964551641922e-13,
+  "tol_max": 4.171551992726563e-12,
+  "tol_q99": 1.2400080962038357e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=4 | donor log10 f <= 13.25": {
+  "n": 166,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 0-30 | pair with a modified node | n=4 | donor log10 f <= 13.50": {
+  "n": 199,
+  "plain_max": 4.272415754513759e-12,
+  "plain_q99": 1.6990076012746473e-13,
+  "tol_max": 4.171551992726563e-12,
+  "tol_q99": 1.337896460285064e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 2219,
+  "plain_max": 0.003018107469664466,
+  "plain_q99": 0.001900972544437498,
+  "tol_max": 0.002928704046424424,
+  "tol_q99": 0.001771194913231393,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 2500,
+  "plain_max": 0.003018107469664466,
+  "plain_q99": 0.001900963671281548,
+  "tol_max": 0.002928704046424424,
+  "tol_q99": 0.001706549943882778,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 1940,
+  "plain_max": 0.0030181146445730223,
+  "plain_q99": 0.001996693084132009,
+  "tol_max": 0.0029287104948604314,
+  "tol_q99": 0.0017888344364926504,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 2219,
+  "plain_max": 0.0030181146445730223,
+  "plain_q99": 0.0019580424572836464,
+  "tol_max": 0.0029287104948604314,
+  "tol_q99": 0.001771123146016138,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 1659,
+  "plain_max": 0.0030180771108939686,
+  "plain_q99": 0.001958023181756068,
+  "tol_max": 0.002928674256570063,
+  "tol_q99": 0.0017065544488120566,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 1938,
+  "plain_max": 0.0030180771108939686,
+  "plain_q99": 0.00202638911853409,
+  "tol_max": 0.002928674256570063,
+  "tol_q99": 0.001789311622487879,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 1379,
+  "plain_max": 0.0030180993945924106,
+  "plain_q99": 0.0020231320081956186,
+  "tol_max": 0.0029286957700418448,
+  "tol_q99": 0.0018353426945193574,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 1660,
+  "plain_max": 0.0030180993945924106,
+  "plain_q99": 0.0019579571674929685,
+  "tol_max": 0.0029286957700418448,
+  "tol_q99": 0.001706541314186042,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=1 | donor log10 f <= 13.25": {
+  "n": 581,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 1.4462875341792185e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 1.210809230656234e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=1 | donor log10 f <= 13.50": {
+  "n": 650,
+  "plain_max": 0.0013625339606706532,
+  "plain_q99": 0.0007962696668252044,
+  "tol_max": 0.001319291368560127,
+  "tol_q99": 0.0006784278876234694,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=2 | donor log10 f <= 13.25": {
+  "n": 510,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 1.868794008430522e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 1.8102797039176452e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=2 | donor log10 f <= 13.50": {
+  "n": 581,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 4.1128211947238924e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 4.084510507595951e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=3 | donor log10 f <= 13.25": {
+  "n": 441,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 2.2390977960640278e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 2.1890267376534326e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=3 | donor log10 f <= 13.50": {
+  "n": 512,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 4.1128211947238924e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 4.084510507595951e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=4 | donor log10 f <= 13.25": {
+  "n": 371,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 2.492728246039634e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 2.444322522165978e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 31-37 | pair with a modified node | n=4 | donor log10 f <= 13.50": {
+  "n": 440,
+  "plain_max": 3.5423330935202557e-12,
+  "plain_q99": 4.80360196064568e-13,
+  "tol_max": 3.488542787977167e-12,
+  "tol_q99": 4.242306506085928e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 3600,
+  "plain_max": 0.0025884707674517227,
+  "plain_q99": 0.0019060066683446563,
+  "tol_max": 0.002496705717299208,
+  "tol_q99": 0.001853565677421911,
+  "tol_med": 1.0709330870439793e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 4050,
+  "plain_max": 0.0025884707674517227,
+  "plain_q99": 0.001904406589553238,
+  "tol_max": 0.002496705717299208,
+  "tol_q99": 0.0018691293001038378,
+  "tol_med": 1.2140205501998125e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 3150,
+  "plain_max": 0.002588468992104298,
+  "plain_q99": 0.001910858138155168,
+  "tol_max": 0.002496705199852789,
+  "tol_q99": 0.0018493272944084917,
+  "tol_med": 1.1067595677149988e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 3600,
+  "plain_max": 0.002588468992104298,
+  "plain_q99": 0.0019060562897751587,
+  "tol_max": 0.002496705199852789,
+  "tol_q99": 0.0018535243435975112,
+  "tol_med": 1.3053796620310365e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 2700,
+  "plain_max": 0.0025884821429426053,
+  "plain_q99": 0.001983022260643511,
+  "tol_max": 0.0024967176139246705,
+  "tol_q99": 0.0018690909047091575,
+  "tol_med": 2.64336319444336e-07,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 3150,
+  "plain_max": 0.0025884821429426053,
+  "plain_q99": 0.0019108422939122947,
+  "tol_max": 0.0024967176139246705,
+  "tol_q99": 0.0018493041368915389,
+  "tol_med": 3.031566491173976e-07,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 2250,
+  "plain_max": 0.0025884665263307127,
+  "plain_q99": 0.002027128118866327,
+  "tol_max": 0.0024967010628602626,
+  "tol_q99": 0.001809983259169652,
+  "tol_med": 1.684171098581544e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece 0 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 2700,
+  "plain_max": 0.0025884665263307127,
+  "plain_q99": 0.0019830658091522626,
+  "tol_max": 0.0024967010628602626,
+  "tol_q99": 0.0018690416350798178,
+  "tol_med": 1.940393019761455e-06,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 2000,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 2250,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 1750,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 2000,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 1500,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 1750,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 1250,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 0-30 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 1500,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 2800,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 3150,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 2450,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 2800,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 2100,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 2450,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 1750,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 31-37 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 2100,
+  "plain_max": 0.0,
+  "plain_q99": 0.0,
+  "tol_max": 0.0,
+  "tol_q99": 0.0,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.25": {
+  "n": 3600,
+  "plain_max": 0.0018379970980996196,
+  "plain_q99": 0.0005225652687291551,
+  "tol_max": 0.0017825231226687999,
+  "tol_q99": 0.0004405629384548797,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=1 | donor log10 f <= 13.50": {
+  "n": 4050,
+  "plain_max": 0.0018379970980996196,
+  "plain_q99": 0.0006582879896877869,
+  "tol_max": 0.0017825231226687999,
+  "tol_q99": 0.0005257534211719827,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.25": {
+  "n": 3150,
+  "plain_max": 0.0018379943599696746,
+  "plain_q99": 8.886573644825257e-05,
+  "tol_max": 0.0017825192603425632,
+  "tol_q99": 8.40502860940777e-05,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=2 | donor log10 f <= 13.50": {
+  "n": 3600,
+  "plain_max": 0.0018379943599696746,
+  "plain_q99": 0.0005225655492540596,
+  "tol_max": 0.0017825192603425632,
+  "tol_q99": 0.0004405894855869401,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.25": {
+  "n": 2700,
+  "plain_max": 8.515410598874951e-13,
+  "plain_q99": 1.1213252548714081e-14,
+  "tol_max": 8.333334022836425e-13,
+  "tol_q99": 1.0103029524088925e-14,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=3 | donor log10 f <= 13.50": {
+  "n": 3150,
+  "plain_max": 0.0018379834863208044,
+  "plain_q99": 8.886383176861745e-05,
+  "tol_max": 0.0017825095271822855,
+  "tol_q99": 8.404832420566042e-05,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.25": {
+  "n": 2250,
+  "plain_max": 8.515410598874951e-13,
+  "plain_q99": 1.3655743202889425e-14,
+  "tol_max": 8.333334022836425e-13,
+  "tol_q99": 1.2212453270876722e-14,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ },
+ "piece -1 | alpha idx 38-46 | unmodified pair | n=4 | donor log10 f <= 13.50": {
+  "n": 2700,
+  "plain_max": 2.385758257616999e-12,
+  "plain_q99": 1.389999226830696e-13,
+  "tol_max": 2.378430785654473e-12,
+  "tol_q99": 1.3644640972643174e-13,
+  "tol_med": 0.0,
+  "tol_gt_0p005": 0,
+  "tol_gt_0p02": 0
+ }
+}
