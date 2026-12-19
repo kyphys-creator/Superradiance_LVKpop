@@ -43,8 +43,11 @@ A_LO, A_HI = float(R8.A_NODES[0]), float(R8.A_NODES[-1])
 
 
 # ---------- 詰めた表 ----------
-def pack(tab_path):
-    """束ねた表(reftab8.npz)を、単体版に入れる配列の辞書にする。"""
+def pack(tab_path, lf_min=None, early5=None):
+    """束ねた表(reftab8.npz)を、単体版に入れる配列の辞書にする。
+    表に未確定の印 und_<区分> があれば入れる(その節に重みがかかる点は印 5。E85)。lf_min を渡すと LF_MIN に入れる
+    (log10 f がそれより小さい点は表を引かず、印 3。D24)。early5 = (THETA_V2, THETA_K2, CLIFF_DT, THETA_C) を渡すと、
+    印 5 を早く始める規則の定数として入れる(_flags。E85)。どれも無ければ、これまでと同じ配列だけを返す。"""
     z = np.load(tab_path)
     crit = np.load(R8.CRIT_PATH)
     out = {}
@@ -76,12 +79,18 @@ def pack(tab_path):
         out[f"KS_{tg}"] = z[f"KS_{tg}"][a0:a1 - 1]
         out[f"A_NODES_{tg}"] = z["A_NODES"][a0:a1].astype(float)
         out[f"S_NODES_{tg}"] = z[f"S_NODES_{tg}"].astype(float)
+        if "und_p1" in z.files:
+            out[f"und_{tg}"] = z[f"und_{tg}"][a0:a1].astype(bool) if f"und_{tg}" in z.files else np.zeros(st[a0:a1].shape, bool)
     out.update(LF_NODES=z["LF_NODES"].astype(float), M_NODES=z["M_NODES"].astype(float), P8=z["P8"].astype(float),
                G_LT=z["G_LT"].astype(float), TAU_MAX=float(z["TAU_MAX"]), crit_alpha=crit["alpha"].astype(float),
                crit_c=crit["c"].astype(float), LT_LO=R.LT_LO, LT_STEP=R.LT_STEP, CHI_TOP=R8.CHI_TOP, N0=sr.N0,
                TSUN=sr.TSUN, HBAR_EVS=sr.HBAR_EVS, YR=sr.YR, A_LO=A_LO, A_HI=A_HI, THETA_V=THETA_V, THETA_K=THETA_K,
                MARGIN=MARGIN, E_MARGIN=E_MARGIN, LOW_FRAC=LOW_FRAC, KI_BLOCK=R.KI_BLOCK, KI_STEP=R.KI_STEP, KS_STEP=R.KS_STEP, KS_MIN=R.KS_MIN,
                KS_CAP=R.KS_CAP, THETA_SW=R.THETA_SW, THETA_P=R.THETA_P, provenance=str(z["provenance"]))
+    if lf_min is not None:
+        out["LF_MIN"] = float(lf_min)
+    if early5 is not None:
+        out["EARLY5"] = np.asarray(early5, float)
     return out
 
 
@@ -111,7 +120,10 @@ def unpack(arrs):
         tab[p] = dict(LT=_LT(codes), RZ=np.asarray(arrs[f"RZ_{tg}"]), status=np.asarray(arrs[f"status_{tg}"]),
                       tau_valid=np.asarray(arrs[f"tau_valid_{tg}"]), a_nodes=np.asarray(arrs[f"A_NODES_{tg}"]),
                       s_nodes=np.asarray(arrs[f"S_NODES_{tg}"]), lf_nodes=np.asarray(arrs["LF_NODES"]),
-                      KI=np.asarray(arrs[f"KI_{tg}"]), KS=np.asarray(arrs[f"KS_{tg}"]))
+                      KI=np.asarray(arrs[f"KI_{tg}"]), KS=np.asarray(arrs[f"KS_{tg}"]),
+                      und=np.asarray(arrs[f"und_{tg}"]) if f"und_{tg}" in arrs else None,
+                      lf_min=float(arrs["LF_MIN"]) if "LF_MIN" in arrs else None,
+                      early5=tuple(float(x) for x in arrs["EARLY5"]) if "EARLY5" in arrs else None)
     return tab
 
 
@@ -147,6 +159,7 @@ def _corner_scan(t, p, tau, a, sig, f, M, csq, lq, Ln):
     vmax = np.full(n, -np.inf)
     kmin = np.full(n, 10 ** 9)
     kmax = np.zeros(n, int)
+    und = np.zeros(n, bool)                # 重みのある角の節に、未確定の印の節がある(E85)
     corners = []
     for da in (0, 1):
         for ds in (0, 1):
@@ -160,6 +173,8 @@ def _corner_scan(t, p, tau, a, sig, f, M, csq, lq, Ln):
                     ok &= ~((wc * wl > 0) & ~good)
                     node = np.where(st == 0, np.inf, np.where(st == 1, tv.astype(float) / MARGIN, 0.0))
                     lim = np.where(wc * wl > 0, np.minimum(lim, node), lim)
+                    if t.get("und") is not None:
+                        und |= (wc * wl > 0) & t["und"][a_, s_, f_, il_]
                 bc, kc = R8._corner_b(LT, RZ, a_, s_, f_, il, tl, lq)
                 xc = np.asarray(R8.chi_of_w(R8.w_of_b(bc, p, sig), csq), float)
                 vmin = np.where(pos, np.minimum(vmin, xc), vmin)
@@ -167,7 +182,7 @@ def _corner_scan(t, p, tau, a, sig, f, M, csq, lq, Ln):
                 kmin = np.where(pos, np.minimum(kmin, kc), kmin)
                 kmax = np.where(pos, np.maximum(kmax, kc), kmax)
                 corners.append((a_, s_, f_, pos))
-    return dict(ia=ia, js=js, kf=kf, il=il, ts=ts, tf=tf, ok=ok, lim=lim, vmin=vmin, vmax=vmax, kmin=kmin, kmax=kmax, corners=corners)
+    return dict(ia=ia, js=js, kf=kf, il=il, ts=ts, tf=tf, ok=ok, lim=lim, vmin=vmin, vmax=vmax, kmin=kmin, kmax=kmax, corners=corners, und=und)
 
 
 def _flags(t, p, sc, c, blocked, T, a, sig, f, M, mu, csq, Ln):
@@ -206,6 +221,17 @@ def _flags(t, p, sc, c, blocked, T, a, sig, f, M, mu, csq, Ln):
     spread = sc["vmax"] - sc["vmin"]
     sharp = (spread > THETA_V) & (kmaxv > THETA_K)
     kink = kq | (blocked & (spread > R.THETA_P))
+    if t.get("early5") is not None:
+        # 印 5 を早く始める(E85。節のあいだを直接解いた点との照合で、印 5 の始まる手前に 0.03 を越える年齢があった)。
+        # (1) 段差の時刻の曲がりが大きい所(THETA_K2 [dex] 以上)では、角の節の値の幅が THETA_V2 を越えたら印 5。
+        # (2) 崖: 時刻を exp(±CLIFF_DT) 倍ずらすと値が THETA_C より変わる年齢は印 5(時刻のわずかな誤差が値の大きな誤差になる)。
+        v2, k2, dt, thc = t["early5"]
+        sharp = sharp | ((spread > v2) & (kmaxv > k2))
+        g = np.zeros(n)
+        for Ts in (T * np.exp(dt), T * np.exp(-dt)):
+            cs_, _, _ = R8.core8(Ts, a, sig, p, f, M, mu, csq, LT, RZ, an, sn, lfn, Ln)
+            g = np.fmax(g, np.abs(cs_ - c))
+        kink = kink | (g > thc)
     return sharp | kink
 
 
@@ -264,6 +290,8 @@ def chi_sr8(tab, M, chi0, T_yr, mu_eV, f_gev, with_bounds=False):
             reg[q[nonode]] = 0
             lo[q[nonode]] = chi0[q[nonode]]
             ins = ~nonode & (a[q] <= an[-1]) & (sg[sel] >= sn[0]) & (sg[sel] <= sn[-1]) & (M[q] >= R8.M_NODES[0]) & (M[q] <= R8.M_NODES[-1])
+            if t.get("lf_min") is not None:          # 表から外した f の範囲(D24): 表を引かない(印 3 のまま)
+                ins &= f[q] >= 10.0 ** t["lf_min"]
             k = np.flatnonzero(ins)
             if len(k) == 0:
                 continue
@@ -276,7 +304,7 @@ def chi_sr8(tab, M, chi0, T_yr, mu_eV, f_gev, with_bounds=False):
             v = np.flatnonzero(valid)
             if len(v):
                 # 印は内側の点の全部で出し、有効な点でだけ使う(有効でない点の値は使わない)
-                f5 = _flags(t, p, sc, c, blk, T[qq], a[qq], sig, fc[qq], M[qq], mu[qq], csq, Ln)[v]
+                f5 = (_flags(t, p, sc, c, blk, T[qq], a[qq], sig, fc[qq], M[qq], mu[qq], csq, Ln) | sc["und"])[v]
                 cv = np.minimum(c[v], chi0[qq[v]])       # 丸めで chi0 を 1e-16 越えることがあるので止める
                 chi[qq[v]] = cv
                 reg[qq[v]] = np.where(f5, 5, 1)

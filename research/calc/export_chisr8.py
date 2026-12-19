@@ -312,6 +312,12 @@ def write_selftest(model, n=5000):
 
 
 def main():
+    # share/chi_sr8 は 2026-12-19 から、公開コードで作り直した表の版(E85。e85_export.py・e85_selftest.py が作る)。
+    # このスクリプトは 11 月 29 日の版(out/reftab8.npz から)を書き出すので、そのまま流すと新しい版を上書きする。
+    if os.path.exists(PATH):
+        with np.load(PATH) as z:
+            if "EARLY5" in z.files and os.environ.get("EXPORT_CHISR8_OVERWRITE") != "1":
+                sys.exit("share/chi_sr8 には E85 の版がある。上書きするなら EXPORT_CHISR8_OVERWRITE=1 を付ける(ふつうは e85_export.py を使う)")
     t0 = time.time()
     rep = {"tables": write_tables(), "table_file_MB": round(os.path.getsize(PATH) / 1e6, 2)}
     from chi_sr8 import ChiSR8

@@ -7,8 +7,8 @@
     lo, hi, regime = model.bounds(M_msun, chi0, T_yr, mu_eV, f_GeV)  # 両端(印 3・5 の標本を挟むのに使う)
 入力は有限の値で、0 <= chi0 < 1、M_msun > 0、mu_eV > 0、T_yr >= 0、f_GeV > 0。外れると ValueError。
 
-値は、8 準位(211・322・411・422・433・511・533・544。alpha 0.119--0.203 は 311・522 を加えた 10 準位)の運動論を節ごとに
-解いた表を引く。超放射の率は多倍長の連分数法、自己相互作用の率は相対論的な補正つき(研究ノート E24・E25)。
+値は、公開されている運動論のコード(113 準位: n <= 8 の 106 準位と 911--977。重力波の率は Kerr の表)で節ごとに解いた表を引く。
+表の f の範囲は 10^11.25--10^20.5 GeV。それより小さい f は表を引かず、印 3 を返す。
 
 regime(印。番号は E21 の版に合わせた。2 と 4 は使わない):
     0 = 何も起きない。chi0 を返す: chi0 が 544 の臨界スピン以下。433・544 から育つ BH で、alpha が表の節のいちばん下
@@ -18,14 +18,14 @@ regime(印。番号は E21 の版に合わせた。2 と 4 は使わない):
         重みのある角の節がその年齢まで解けていない(README の「使えない範囲」)、alpha > 0.5、chi0 > 0.995、
         alpha < 0.008 で 211 の雲が育ちうる、M が 1--300 Msun の外、mu T > 0.13 eV yr、
         初期スピンが臨界スピンのすぐ上か下(段の幅の 0.1% 以内)
-    5 = 値は表の補間だが、表の節のあいだで補間できない所(E21 の版と同じ規則)
+    5 = 値は表の補間だが、信用できない所(使わない): 表の節のあいだで補間できない所、解き方どうしが合わず値を決められなかった節に
+        かかる所、段差の時刻が節のあいだで大きく曲がる所、スピンが急に落ちる段のまっただ中
 bounds の両端: 印 0・1 は値そのもの。印 3 は lo = min(chi0, 0.85 x 544 の臨界スピン)(alpha が表の外なら 0)、hi = 上の端。
 0.85 倍にするのは、BH の質量が減る分だけ、スピンが 544 の臨界スピンより少し下まで降りうるため(表でいちばん低い節は 0.88 倍)。
 印 5 は角の節の値の最小と最大(目安で、厳密な上下限ではない)。
-f は表の範囲(1e8--10^20.5 GeV)に止める。
+f が 10^20.5 GeV より大きければ、10^20.5 GeV の値を返す(自由場)。
 
-状態: 候補(2026-11-29)。322・433・544 から育つ BH は、表とは別に解いた曲線と照合してある。211 から育つ BH(速く回る BH)は
-まだ照合していない。くわしくは README.md。
+状態: 候補(2026-12-19)。節でない 480 点を同じコードで直接解いて照合した(解けたのは 424 点)。くわしくは README.md。
 """
 import os
 
@@ -129,8 +129,11 @@ class ChiSR8:
             codes[..., 0] = np.where(nr > 0, 0, 65535)
             self.tab[p] = dict(LT=_LT(codes, self.LT_LO, self.LT_STEP), RZ=z[f"RZ_{tg}"], status=z[f"status_{tg}"],
                                tau_valid=z[f"tau_valid_{tg}"], a_nodes=z[f"A_NODES_{tg}"].astype(float),
-                               s_nodes=z[f"S_NODES_{tg}"].astype(float), KI=z[f"KI_{tg}"], KS=z[f"KS_{tg}"])
+                               s_nodes=z[f"S_NODES_{tg}"].astype(float), KI=z[f"KI_{tg}"], KS=z[f"KS_{tg}"],
+                               und=z[f"und_{tg}"] if f"und_{tg}" in z else None)
         self._Ln = self.L_of_M(self.M_NODES)
+        self.LF_MIN = float(z["LF_MIN"]) if "LF_MIN" in z else None
+        self.EARLY5 = tuple(float(x) for x in z["EARLY5"]) if "EARLY5" in z else None
 
     # ---------- 部品(外から使ってよい) ----------
     def alpha(self, M, mu):
@@ -277,6 +280,7 @@ class ChiSR8:
         vmax = np.full(n, -np.inf)
         kmin = np.full(n, 10 ** 9)
         kmax = np.zeros(n, int)
+        und = np.zeros(n, bool)                # 重みのある角の節に、「未確定」の印の節がある
         corners = []
         for da in (0, 1):
             for ds in (0, 1):
@@ -290,6 +294,8 @@ class ChiSR8:
                         ok &= ~((wc * wl > 0) & ~good)
                         node = np.where(st == 0, np.inf, np.where(st == 1, tv.astype(float) / self.MARGIN, 0.0))
                         lim = np.where(wc * wl > 0, np.minimum(lim, node), lim)
+                        if t["und"] is not None:
+                            und |= (wc * wl > 0) & t["und"][a_, s_, f_, il_]
                     bc, kc = self._corner_b(LT, RZ, a_, s_, f_, il, tl, lq)
                     xc = np.asarray(_chi_of_w(_w_of_b(bc, p, sig), cs, self.CHI_TOP), float)
                     vmin = np.where(pos, np.minimum(vmin, xc), vmin)
@@ -297,7 +303,7 @@ class ChiSR8:
                     kmin = np.where(pos, np.minimum(kmin, kc), kmin)
                     kmax = np.where(pos, np.maximum(kmax, kc), kmax)
                     corners.append((a_, s_, f_, pos))
-        return dict(ia=ia, js=js, kf=kf, il=il, ts=ts, tf=tf, ok=ok, lim=lim, vmin=vmin, vmax=vmax, kmin=kmin, kmax=kmax, corners=corners)
+        return dict(ia=ia, js=js, kf=kf, il=il, ts=ts, tf=tf, ok=ok, lim=lim, vmin=vmin, vmax=vmax, kmin=kmin, kmax=kmax, corners=corners, und=und)
 
     def _flags(self, t, p, sc, c, blocked, T, a, sig, f, M, mu, cs):
         """印 5 の規則。sharp: 角の節の値の幅が THETA_V を越え、しかも段差の時刻が両隣を結ぶ直線から THETA_K [dex] 以上ずれる。
@@ -336,6 +342,16 @@ class ChiSR8:
         spread = sc["vmax"] - sc["vmin"]
         sharp = (spread > self.THETA_V) & (kmaxv > self.THETA_K)
         kink = kq | (blocked & (spread > self.THETA_P))
+        if self.EARLY5 is not None:
+            # 印 5 を早く始める。(1) 段差の時刻の曲がりが大きい所(k2 [dex] 以上)では、角の節の値の幅が v2 を越えたら印 5。
+            # (2) 崖: 時刻を exp(±dt) 倍ずらすと値が thc より変わる年齢は印 5。
+            v2, k2, dt, thc = self.EARLY5
+            sharp = sharp | ((spread > v2) & (kmaxv > k2))
+            g = np.zeros(n)
+            for Ts in (T * np.exp(dt), T * np.exp(-dt)):
+                cs_, _ = self._core(Ts, a, sig, p, f, M, mu, cs, t)
+                g = np.fmax(g, np.abs(cs_ - c))
+            kink = kink | (g > thc)
         return sharp | kink
 
     # ---------- 呼び出し ----------
@@ -403,6 +419,8 @@ class ChiSR8:
                 lo[q[nonode]] = chi0[q[nonode]]
                 ins = (~nonode & (a[q] <= an[-1]) & (sg[sel] >= sn[0]) & (sg[sel] <= sn[-1]) & (M[q] >= self.M_NODES[0])
                        & (M[q] <= self.M_NODES[-1]))
+                if self.LF_MIN is not None:              # 表から外した f の範囲: 表を引かない(印 3 のまま)
+                    ins &= f[q] >= 10.0 ** self.LF_MIN
                 k = np.flatnonzero(ins)
                 if len(k) == 0:
                     continue
@@ -415,7 +433,7 @@ class ChiSR8:
                 v = np.flatnonzero(valid)
                 if len(v):
                     # 印は内側の点の全部で出し、有効な点でだけ使う(有効でない点の値は使わない)
-                    f5 = self._flags(t, p, sc, c, blk, T[qq], a[qq], sig, fc[qq], M[qq], mu[qq], csq)[v]
+                    f5 = (self._flags(t, p, sc, c, blk, T[qq], a[qq], sig, fc[qq], M[qq], mu[qq], csq) | sc["und"])[v]
                     cv = np.minimum(c[v], chi0[qq[v]])       # 丸めで chi0 を 1e-16 越えることがあるので止める
                     chi[qq[v]] = cv
                     reg[qq[v]] = np.where(f5, 5, 1)
