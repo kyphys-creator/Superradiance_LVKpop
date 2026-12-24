@@ -1,0 +1,16 @@
+{
+ "table": "out/work/reftab8_wm_20261218.npz",
+ "map3": {
+  "nodes": 239400,
+  "modified": 6850,
+  "undetermined": 255,
+  "not_solved": 114
+ },
+ "LF_MIN": 11.25,
+ "EARLY5": [
+  0.006,
+  0.3,
+  0.03,
+  0.05
+ ]
+}
