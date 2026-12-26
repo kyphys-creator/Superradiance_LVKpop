@@ -38,6 +38,8 @@ def main():
         rr = G.read_run(E35.run_dir(pt, kind))
         ok = rr["t"] > 0
         runs[kind] = dict(t=rr["t"][ok], chi=rr["chi"][ok], u={"322": rr["u"][rr["modes"].index((3, 2, 2))][ok], "m3": sum(rr["u"][i] for i, k in enumerate(rr["modes"]) if k[1] == k[2] == 3)[ok]},
+                          m3each=[(G.label(k), rr["t"][ok], rr["u"][i][ok]) for i, k in enumerate(rr["modes"]) if k[1] == k[2] == 3],
+                          umax_out={G.label(k): float(rr["u"][i].max()) for i, k in enumerate(rr["modes"]) if k in ((7, 2, 2), (8, 2, 2))},
                           top=sorted(((float(rr["u"][i].max()), G.label(k)) for i, k in enumerate(rr["modes"])), reverse=True)[:6])
     lo = max(r["chi"][-1] for r in runs.values())                      # 二度目の降下のあとのスピン
     hi = min(float(np.interp(1e5, r["t"], r["chi"])) for r in runs.values())   # 322 が下げきったあとの段のスピン
@@ -56,6 +58,20 @@ def main():
             a1.plot(r["t"][below[0]], mid, "o", color=col, ms=6, mec="w", mew=1, zorder=5)
         for k, name, ls in LEVELS:
             a2.plot(r["t"][i], r["u"][k][i], color=col, lw=2, ls=ls)
+        # 降下の直前(0.9 倍の年齢)の 322 の占有と、322 の減り方 1/N = 1/N0 + R t の傾き R(消滅の率にあたる)
+        td = info["t_drop_" + kind]
+        info["u322_before_drop_" + kind] = float(np.interp(0.9 * td, r["t"], r["u"]["322"]))
+        w = (r["t"] > 1e6) & (r["t"] < 0.5 * td)
+        info["ann_slope_" + kind] = float(np.polyfit(r["t"][w], 1 / r["u"]["322"][w], 1)[0])
+        info["umax_722_822_" + kind] = r["umax_out"]
+        info["m3_first_" + kind] = max(((float(np.interp(td, rr_t, rr_u)), lab) for lab, rr_t, rr_u in r["m3each"]))[1]
+    info["ann_slope_ratio"] = info["ann_slope_N8kerr_all"] / info["ann_slope_N8"]
+    # 当てはめの範囲を変えた傾きの比(範囲の下端 yr、上端 = 落ちる年齢の何倍か)
+    def slope(kind, lo, hi):
+        r = runs[kind]
+        w = (r["t"] > lo) & (r["t"] < hi * info["t_drop_" + kind])
+        return float(np.polyfit(r["t"][w], 1 / r["u"]["322"][w], 1)[0])
+    info["ann_slope_ratio_ranges"] = [[lo, hi, slope("N8kerr_all", lo, hi) / slope("N8", lo, hi)] for lo, hi in ((1e5, 0.5), (1e7, 0.8), (1e6, 0.2))]
     ta, tb = info["t_drop_N8"], info["t_drop_N8kerr_all"]
     if ta and tb:
         info["ratio"] = ta / tb
