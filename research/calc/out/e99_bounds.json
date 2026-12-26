@@ -1,0 +1,186 @@
+{
+ "flag5": {
+  "n": 17409,
+  "points": 356,
+  "bounds": {
+   "max_outside": 0.12152422603856067,
+   "ages_outside_gt_0.001": 183,
+   "ages_outside_gt_0.01": 56,
+   "ages_outside_gt_0.03": 32,
+   "ages_outside_gt_0.1": 11,
+   "points_outside_gt_0.001": 9,
+   "points_outside_gt_0.01": 2,
+   "points_outside_gt_0.03": 1,
+   "points_outside_gt_0.1": 1
+  },
+  "wide": {
+   "max_outside": 4.024273470015771e-09,
+   "ages_outside_gt_0.001": 0,
+   "ages_outside_gt_0.01": 0,
+   "ages_outside_gt_0.03": 0,
+   "ages_outside_gt_0.1": 0,
+   "points_outside_gt_0.001": 0,
+   "points_outside_gt_0.01": 0,
+   "points_outside_gt_0.03": 0,
+   "points_outside_gt_0.1": 0
+  },
+  "direct_below_lo_ages": 140,
+  "direct_above_hi_ages": 44
+ },
+ "flag3": {
+  "n": 424,
+  "points": 424,
+  "bounds": {
+   "max_outside": 0.009567596591181227,
+   "ages_outside_gt_0.001": 24,
+   "ages_outside_gt_0.01": 0,
+   "ages_outside_gt_0.03": 0,
+   "ages_outside_gt_0.1": 0,
+   "points_outside_gt_0.001": 24,
+   "points_outside_gt_0.01": 0,
+   "points_outside_gt_0.03": 0,
+   "points_outside_gt_0.1": 0
+  },
+  "wide": {
+   "max_outside": 0.0,
+   "ages_outside_gt_0.001": 0,
+   "ages_outside_gt_0.01": 0,
+   "ages_outside_gt_0.03": 0,
+   "ages_outside_gt_0.1": 0,
+   "points_outside_gt_0.001": 0,
+   "points_outside_gt_0.01": 0,
+   "points_outside_gt_0.03": 0,
+   "points_outside_gt_0.1": 0
+  },
+  "direct_below_lo_ages": 0,
+  "direct_above_hi_ages": 27
+ },
+ "flag5_points_outside_bounds": [
+  {
+   "set": "A",
+   "j": 159,
+   "alpha": 0.18091888739545933,
+   "log10f": 14.478167151489485,
+   "chi0": 0.6483267726335862,
+   "ages": 109,
+   "max_outside": 0.12152422603856067,
+   "side": "below",
+   "tau": [
+    0.00014322456597430785,
+    0.12212551777812708
+   ]
+  },
+  {
+   "set": "A",
+   "j": 36,
+   "alpha": 0.12712533505509255,
+   "log10f": 16.871460017996085,
+   "chi0": 0.8483047474437716,
+   "ages": 27,
+   "max_outside": 0.025935257461260353,
+   "side": "below",
+   "tau": [
+    1.084601177640558e-07,
+    5.505925911294039e-07
+   ]
+  },
+  {
+   "set": "C",
+   "j": 157,
+   "alpha": 0.172988501953015,
+   "log10f": 19.04852220257992,
+   "chi0": 0.6261626960470854,
+   "ages": 14,
+   "max_outside": 0.0016327477022523018,
+   "side": "above",
+   "tau": [
+    1.1545347414570008e-07,
+    2.6012802983875657e-07
+   ]
+  },
+  {
+   "set": "C",
+   "j": 70,
+   "alpha": 0.15640503341634343,
+   "log10f": 17.683916657043227,
+   "chi0": 0.7974880466179104,
+   "ages": 8,
+   "max_outside": 0.0012878938721155864,
+   "side": "above",
+   "tau": [
+    2.1166215400573955e-09,
+    3.2779456727398296e-09
+   ]
+  },
+  {
+   "set": "C",
+   "j": 4,
+   "alpha": 0.045549346254993496,
+   "log10f": 18.29312026749225,
+   "chi0": 0.9578037471086462,
+   "ages": 3,
+   "max_outside": 0.001280047029074055,
+   "side": "below",
+   "tau": [
+    8.908256227127188e-09,
+    1.009407596266701e-08
+   ]
+  },
+  {
+   "set": "A",
+   "j": 105,
+   "alpha": 0.14526359534700914,
+   "log10f": 16.56110704429492,
+   "chi0": 0.897111718942484,
+   "ages": 8,
+   "max_outside": 0.001160690602888259,
+   "side": "above",
+   "tau": [
+    3.990976063383749e-08,
+    6.180699983154421e-08
+   ]
+  },
+  {
+   "set": "C",
+   "j": 43,
+   "alpha": 0.07019042743565072,
+   "log10f": 17.323725646943732,
+   "chi0": 0.9695321815743322,
+   "ages": 12,
+   "max_outside": 0.0010549354098443597,
+   "side": "above",
+   "tau": [
+    0.0015389376253688125,
+    0.003060041349247857
+   ]
+  },
+  {
+   "set": "B",
+   "j": 59,
+   "alpha": 0.23645044719082156,
+   "log10f": 13.199628254856524,
+   "chi0": 0.8236319240711119,
+   "ages": 1,
+   "max_outside": 0.0010096420039176213,
+   "side": "below",
+   "tau": [
+    1.240539247814762e-06,
+    1.240539247814762e-06
+   ]
+  },
+  {
+   "set": "C",
+   "j": 75,
+   "alpha": 0.07228172893279845,
+   "log10f": 17.362801515489934,
+   "chi0": 0.7542461347374683,
+   "ages": 1,
+   "max_outside": 0.0010037973711928827,
+   "side": "above",
+   "tau": [
+    0.001638166166561606,
+    0.001638166166561606
+   ]
+  }
+ ]
+}
