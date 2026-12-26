@@ -1,0 +1,107 @@
+{
+ "table": "out/work/reftab8_wm_20261218.npz",
+ "LF_MIN": 11.25,
+ "n_alpha": 47,
+ "n_lf": 38,
+ "pieces": {
+  "p1": {
+   "tabulated": 87400,
+   "partial": 114,
+   "undetermined": 255,
+   "complete": 87031,
+   "partial_alpha": [
+    0.15539559192134972,
+    0.2034985433672342
+   ],
+   "partial_log10f": [
+    11.25,
+    13.0
+   ],
+   "partial_by_alpha": {
+    "0.1554": 43,
+    "0.1700": 46,
+    "0.1860": 19,
+    "0.2035": 6
+   },
+   "partial_by_M_index": {
+    "0": 84,
+    "1": 30
+   },
+   "undetermined_alpha": [
+    0.15539559192134972,
+    0.3489848103266449
+   ],
+   "undetermined_log10f": [
+    11.25,
+    13.25
+   ],
+   "undetermined_by_alpha": {
+    "0.1554": 18,
+    "0.1700": 28,
+    "0.1860": 80,
+    "0.2035": 11,
+    "0.2665": 2,
+    "0.2916": 9,
+    "0.3190": 29,
+    "0.3490": 78
+   },
+   "undetermined_by_M_index": {
+    "0": 133,
+    "1": 122
+   },
+   "tabulated_alpha_min": 0.008
+  },
+  "p0": {
+   "tabulated": 89300,
+   "partial": 0,
+   "undetermined": 0,
+   "complete": 89300,
+   "partial_alpha": null,
+   "partial_log10f": null,
+   "partial_by_alpha": {},
+   "partial_by_M_index": {},
+   "undetermined_alpha": null,
+   "undetermined_log10f": null,
+   "undetermined_by_alpha": {},
+   "undetermined_by_M_index": {},
+   "tabulated_alpha_min": 0.008
+  },
+  "m1": {
+   "tabulated": 39900,
+   "partial": 0,
+   "undetermined": 0,
+   "complete": 39900,
+   "partial_alpha": null,
+   "partial_log10f": null,
+   "partial_by_alpha": {},
+   "partial_by_M_index": {},
+   "undetermined_alpha": null,
+   "undetermined_log10f": null,
+   "undetermined_by_alpha": {},
+   "undetermined_by_M_index": {},
+   "tabulated_alpha_min": 0.08282331430517215
+  },
+  "m2": {
+   "tabulated": 22800,
+   "partial": 0,
+   "undetermined": 0,
+   "complete": 22800,
+   "partial_alpha": null,
+   "partial_log10f": null,
+   "partial_by_alpha": {},
+   "partial_by_M_index": {},
+   "undetermined_alpha": null,
+   "undetermined_log10f": null,
+   "undetermined_by_alpha": {},
+   "undetermined_by_M_index": {},
+   "tabulated_alpha_min": 0.18600320817365137
+  }
+ },
+ "total": {
+  "tabulated": 239400,
+  "complete": 239031,
+  "partial": 114,
+  "undetermined": 255
+ },
+ "complete_share": 0.9984586466165414
+}
