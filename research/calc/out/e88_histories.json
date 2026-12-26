@@ -1,0 +1,38 @@
+{
+ "M": 10.0,
+ "chi0": 0.7,
+ "mu_eV": 7.1e-13,
+ "alpha": 0.053130280234354704,
+ "chic_211": 0.21007555704984662,
+ "chic_322": 0.10594490712465701,
+ "curves": {
+  "12.0": {
+   "max_step_between_ages": 0.004901822937097622,
+   "share_flagged": 0.0,
+   "t_half_yr": null,
+   "chi_end": 0.47333245177166394,
+   "regime_end": 1
+  },
+  "13.0": {
+   "max_step_between_ages": 0.0050374032341397035,
+   "share_flagged": 0.0,
+   "t_half_yr": 161014727.13320154,
+   "chi_end": 0.20903169039037123,
+   "regime_end": 1
+  },
+  "14.0": {
+   "max_step_between_ages": 0.004925674373506217,
+   "share_flagged": 0.0,
+   "t_half_yr": 1607086.5937775713,
+   "chi_end": 0.20903111599299296,
+   "regime_end": 1
+  },
+  "20.5": {
+   "max_step_between_ages": 0.0,
+   "share_flagged": 0.0,
+   "t_half_yr": 10000.0,
+   "chi_end": 0.2048657956459144,
+   "regime_end": 1
+  }
+ }
+}
