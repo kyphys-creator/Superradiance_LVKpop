@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: do the two branches at large alpha depend on the solver tolerance? Unmodified integration (no jumps, no
 # quasi-steady steps), relative tolerance x1, x0.1, x0.01, three neighbouring nodes in f.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_branch
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

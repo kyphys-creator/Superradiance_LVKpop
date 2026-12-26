@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E84: which jump limit matters. Two nodes with a known answer (E83: the unmodified solver finished them).
 # Each run tightens one limit by a factor 10 and keeps the other production settings.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_knobs
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

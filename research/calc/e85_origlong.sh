@@ -1,6 +1,6 @@
 #!/bin/zsh
 # E85: can the unmodified solver finish the nodes near a change of state if it is simply given more time? 10 h cap.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_origlong
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: averaged jumps without quasi-steady stretches (NL_QSS=0), on (truth) the remaining nodes of e85_truth_nodes.npy and
 # (isol) nodes of job 5135330 that differ from both neighbours or gained mass. 4 h cap per node, 6 processes.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_noqss
 ~/miniforge3/bin/python3 - <<'PY'
 import os, numpy as np, wmtab

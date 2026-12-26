@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: fine scan in f at alpha idx 42, spin idx 9 (1 Msun), where unmodified table nodes alternate between two end states.
 # orig: unmodified; orig_tol: unmodified with relative tolerance x0.1; mod: modified, tight limits.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_fscan2
 ~/miniforge3/bin/python3 - <<'PY'
 import os, numpy as np, wmtab

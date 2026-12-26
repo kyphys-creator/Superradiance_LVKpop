@@ -1,6 +1,6 @@
 #!/bin/zsh
 # E85: node (1,40,18,19,1), where even the run without quasi-steady stretches ends in the other state: unmodified at tolerance x1, x0.1 and f +-0.5%.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_tol40b
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

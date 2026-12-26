@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: fine scan in f between table nodes (alpha idx 42, spin idx 15, 1 Msun), unmodified (orig, 900 s cap per point)
 # and modified tight (mod). Which of the two end states is reached?
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_fscan
 ~/miniforge3/bin/python3 - <<'PY'
 import os, numpy as np, wmtab

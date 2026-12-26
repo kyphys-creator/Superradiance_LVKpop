@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E83: direct check of three nodes where the modified integration disagrees with the f^2 T scaling (2026-12-11).
 # prod: production switches (reproduce). tight: jump limits 10 times smaller. orig: unmodified solver, 8 h wall.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_scalchk
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

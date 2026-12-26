@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: 28 nodes next to a change of state that the unmodified solver finished (out/work/e85_truth_nodes.npy, random, seed 85),
 # re-solved with the modified integration (tight limits). Does it pick the same end state?
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_truth
 ~/miniforge3/bin/python3 - <<'PY'
 import os, numpy as np, wmtab

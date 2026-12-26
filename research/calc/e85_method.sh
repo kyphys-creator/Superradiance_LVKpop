@@ -1,6 +1,6 @@
 #!/bin/zsh
 # E85: same nodes, modified integration with the tight limits (as in job 5135330); compare with e85_branch.sh (unmodified).
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_branch
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

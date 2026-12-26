@@ -1,7 +1,7 @@
 #!/bin/zsh
 # E85: six nodes where the modified integration picks the wrong end state. noqss: averaged jumps only;
 # keeposc: quasi-steady stretches hand the oscillation back to the solver (NL_QSS_KEEPOSC, copy wm_qss2).
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_fix
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab

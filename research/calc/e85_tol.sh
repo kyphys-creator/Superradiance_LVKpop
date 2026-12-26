@@ -1,6 +1,6 @@
 #!/bin/zsh
 # E85: node (1,40,12,21,0), where modified and unmodified end in different states: unmodified at tolerance x1, x0.1, x0.01 and f +-0.5%.
-cd /Users/koichiromacstudio/Documents/Claude/Superradiance_LVKpop/research/calc
+cd ${0:A:h}
 C=$PWD/../../Refs/code; D=$PWD/out/work/wm_tol40
 ~/miniforge3/bin/python3 - <<'PY'
 import os, wmtab
