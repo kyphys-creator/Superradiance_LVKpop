@@ -1,0 +1,266 @@
+{
+ "chi0": 0.99,
+ "alpha": 0.18600320817365137,
+ "M": 30.0,
+ "rows": [
+  {
+   "log10f": 14.76367188,
+   "e100": {
+    "v": 26.71589428249448,
+    "branch": "slow"
+   },
+   "tol_1": {
+    "v": 26.71589428249448,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4899
+   },
+   "tol_0.1": {
+    "v": 26.71589428249448,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4913
+   },
+   "tol_0.01": {
+    "v": 26.715073353994605,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4845
+   }
+  },
+  {
+   "log10f": 14.77539062,
+   "e100": {
+    "v": 26.717467840455207,
+    "branch": "slow"
+   },
+   "tol_1": {
+    "v": 26.717467840455207,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4683
+   },
+   "tol_0.1": {
+    "v": 26.717467840455207,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4660
+   },
+   "tol_0.01": {
+    "v": 26.717467840455207,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4592
+   }
+  },
+  {
+   "log10f": 14.77929688,
+   "e100": {
+    "v": 25.46752552417561,
+    "branch": "fast"
+   },
+   "tol_1": {
+    "v": 25.46752552417561,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4785
+   },
+   "tol_0.1": {
+    "v": 25.466866590524393,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4822
+   },
+   "tol_0.01": {
+    "v": 25.466806794239034,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4797
+   }
+  },
+  {
+   "log10f": 14.78125,
+   "e100": {
+    "v": 26.71467196135365,
+    "branch": "slow"
+   },
+   "tol_1": {
+    "v": 26.71467196135365,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4562
+   },
+   "tol_0.1": {
+    "v": 26.716068247231643,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4591
+   },
+   "tol_0.01": {
+    "v": 26.716068247231643,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4521
+   }
+  },
+  {
+   "log10f": 14.78320312,
+   "e100": {
+    "v": 25.46588239192223,
+    "branch": "fast"
+   },
+   "tol_1": {
+    "v": 25.46588239192223,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4719
+   },
+   "tol_0.1": {
+    "v": 25.466499270912735,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4730
+   },
+   "tol_0.01": {
+    "v": 25.46577603971704,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4672
+   }
+  },
+  {
+   "log10f": 14.78710938,
+   "e100": {
+    "v": 25.465681870640324,
+    "branch": "fast"
+   },
+   "tol_1": {
+    "v": 25.465681870640324,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4660
+   },
+   "tol_0.1": {
+    "v": 25.468425097769465,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4672
+   },
+   "tol_0.01": {
+    "v": 25.466544857320823,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4624
+   }
+  },
+  {
+   "log10f": 14.79101562,
+   "e100": {
+    "v": 26.715574773763983,
+    "branch": "slow"
+   },
+   "tol_1": {
+    "v": 26.715574773763983,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4429
+   },
+   "tol_0.1": {
+    "v": 26.71810834960022,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4414
+   },
+   "tol_0.01": {
+    "v": 26.715815940946598,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4370
+   }
+  },
+  {
+   "log10f": 14.8125,
+   "e100": {
+    "v": 25.46673292487521,
+    "branch": "fast"
+   },
+   "tol_1": {
+    "v": 25.46673292487521,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4341
+   },
+   "tol_0.1": {
+    "v": 25.466365813040863,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4308
+   },
+   "tol_0.01": {
+    "v": 25.46673292487521,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 4294
+   }
+  },
+  {
+   "log10f": 14.81445312,
+   "e100": {
+    "v": 26.715233918087545,
+    "branch": "slow"
+   },
+   "tol_1": {
+    "v": 26.715233918087545,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4104
+   },
+   "tol_0.1": {
+    "v": 26.71688272111382,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4072
+   },
+   "tol_0.01": {
+    "v": 26.71688272111382,
+    "branch": "slow",
+    "finished": true,
+    "n_saved": 4064
+   }
+  },
+  {
+   "log10f": 14.83007812,
+   "e100": {
+    "v": 25.466906889612368,
+    "branch": "fast"
+   },
+   "tol_1": {
+    "v": 25.466906889612368,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 5867
+   },
+   "tol_0.1": {
+    "v": 25.463638936199935,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 5871
+   },
+   "tol_0.01": {
+    "v": 25.46339326666778,
+    "branch": "fast",
+    "finished": true,
+    "n_saved": 5780
+   }
+  }
+ ],
+ "points_all_solved": 10,
+ "same_as_e100_at_tol1": 10,
+ "changed_1_to_0p1": 0,
+ "changed_0p1_to_0p01": 0,
+ "fast_count": {
+  "1": 5,
+  "0.1": 5,
+  "0.01": 5
+ }
+}
