@@ -1,0 +1,493 @@
+{
+ "chi0": 0.99,
+ "M": 30.0,
+ "points_per_cell": 16,
+ "step_dex": 0.015625,
+ "rows": [
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.0,
+    14.25
+   ],
+   "table_jump_dex": 1.424135446548462,
+   "solved": 16,
+   "usable": 0,
+   "stopped_early": 16,
+   "usable_stopped_early": 0,
+   "levels_reached": null,
+   "switches": 0,
+   "kind": "no data",
+   "where": []
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.25,
+    14.5
+   ],
+   "table_jump_dex": -2.0952141880989075,
+   "solved": 16,
+   "usable": 0,
+   "stopped_early": 16,
+   "usable_stopped_early": 0,
+   "levels_reached": null,
+   "switches": 0,
+   "kind": "no data",
+   "where": []
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.75,
+    15.0
+   ],
+   "table_jump_dex": 2.0197830200195312,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    41,
+    71
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    15.0,
+    15.25
+   ],
+   "table_jump_dex": -2.0781227350234985,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    62,
+    170
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "table_jump_dex": 1.3998335599899292,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    170,
+    170
+   ],
+   "switches": 6,
+   "kind": "alternating",
+   "where": [
+    {
+     "log10f": 15.28125,
+     "median_dex": -1.402688152872563,
+     "levels": 64
+    },
+    {
+     "log10f": 15.296875,
+     "median_dex": 1.3403800129065178,
+     "levels": 64
+    },
+    {
+     "log10f": 15.3125,
+     "median_dex": -1.4022845561374808,
+     "levels": 64
+    },
+    {
+     "log10f": 15.328125,
+     "median_dex": 1.3397027497066227,
+     "levels": 64
+    },
+    {
+     "log10f": 15.34375,
+     "median_dex": -1.4013122242991647,
+     "levels": 64
+    },
+    {
+     "log10f": 15.359375,
+     "median_dex": 1.3388542862819741,
+     "levels": 64
+    }
+   ]
+  },
+  {
+   "alpha": 0.1700119955574153,
+   "cell": [
+    14.0,
+    14.25
+   ],
+   "table_jump_dex": -1.3521609604358673,
+   "solved": 16,
+   "usable": 0,
+   "stopped_early": 16,
+   "usable_stopped_early": 0,
+   "levels_reached": null,
+   "switches": 0,
+   "kind": "no data",
+   "where": []
+  },
+  {
+   "alpha": 0.1700119955574153,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "table_jump_dex": 1.3957499265670776,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    163,
+    164
+   ],
+   "switches": 5,
+   "kind": "alternating",
+   "where": [
+    {
+     "log10f": 15.28125,
+     "median_dex": 1.3487418391448132,
+     "levels": 68
+    },
+    {
+     "log10f": 15.296875,
+     "median_dex": -1.4111086674909528,
+     "levels": 68
+    },
+    {
+     "log10f": 15.34375,
+     "median_dex": 1.3474600705605848,
+     "levels": 68
+    },
+    {
+     "log10f": 15.359375,
+     "median_dex": -1.409536380846835,
+     "levels": 68
+    },
+    {
+     "log10f": 15.40625,
+     "median_dex": 1.347529993709756,
+     "levels": 68
+    }
+   ]
+  },
+  {
+   "alpha": 0.2034985433672342,
+   "cell": [
+    14.75,
+    15.0
+   ],
+   "table_jump_dex": -1.2534708976745605,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    149,
+    150
+   ],
+   "switches": 1,
+   "kind": "single boundary",
+   "where": [
+    {
+     "log10f": 14.90625,
+     "median_dex": -1.272388280811223,
+     "levels": 75
+    }
+   ]
+  },
+  {
+   "alpha": 0.2034985433672342,
+   "cell": [
+    15.5,
+    15.75
+   ],
+   "table_jump_dex": 1.2578647136688232,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    149,
+    150
+   ],
+   "switches": 3,
+   "kind": "alternating",
+   "where": [
+    {
+     "log10f": 15.546875,
+     "median_dex": 1.1914433014371375,
+     "levels": 74
+    },
+    {
+     "log10f": 15.625,
+     "median_dex": -1.2189828100809268,
+     "levels": 74
+    },
+    {
+     "log10f": 15.71875,
+     "median_dex": 1.204147867303674,
+     "levels": 75
+    }
+   ]
+  },
+  {
+   "alpha": 0.2226394778842977,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "table_jump_dex": -1.2417068481445312,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    141,
+    142
+   ],
+   "switches": 0,
+   "kind": "continuous",
+   "where": []
+  },
+  {
+   "alpha": 0.2226394778842977,
+   "cell": [
+    15.5,
+    15.75
+   ],
+   "table_jump_dex": 1.2462489604949951,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    142,
+    143
+   ],
+   "switches": 2,
+   "kind": "alternating",
+   "where": [
+    {
+     "log10f": 15.53125,
+     "median_dex": -1.2623857243160321,
+     "levels": 79
+    },
+    {
+     "log10f": 15.546875,
+     "median_dex": 1.1996488403116965,
+     "levels": 79
+    }
+   ]
+  },
+  {
+   "alpha": 0.24358079567744856,
+   "cell": [
+    17.0,
+    17.25
+   ],
+   "table_jump_dex": -0.5571079254150391,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    132,
+    132
+   ],
+   "switches": 0,
+   "kind": "continuous",
+   "where": []
+  },
+  {
+   "alpha": 0.24358079567744856,
+   "cell": [
+    18.0,
+    18.25
+   ],
+   "table_jump_dex": 1.8263965845108032,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 0,
+   "usable_stopped_early": 0,
+   "levels_reached": [
+    139,
+    143
+   ],
+   "switches": 3,
+   "kind": "steep change",
+   "where": [
+    {
+     "log10f": 18.109375,
+     "median_dex": 0.3396818507975832,
+     "levels": 32
+    },
+    {
+     "log10f": 18.125,
+     "median_dex": 0.5260364101307822,
+     "levels": 81
+    },
+    {
+     "log10f": 18.140625,
+     "median_dex": 0.31282422789127473,
+     "levels": 44
+    }
+   ]
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.0,
+    16.25
+   ],
+   "table_jump_dex": -2.8149285316467285,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 6,
+   "usable_stopped_early": 6,
+   "levels_reached": [
+    124,
+    138
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.25,
+    16.5
+   ],
+   "table_jump_dex": -2.8120648860931396,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    124,
+    125
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.75,
+    17.0
+   ],
+   "table_jump_dex": 2.5809335708618164,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    126,
+    132
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.3189816165292557,
+   "cell": [
+    16.0,
+    16.25
+   ],
+   "table_jump_dex": -2.4108481407165527,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 11,
+   "usable_stopped_early": 11,
+   "levels_reached": [
+    144,
+    146
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.3189816165292557,
+   "cell": [
+    16.5,
+    16.75
+   ],
+   "table_jump_dex": 2.1514034271240234,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    107,
+    112
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.3489848103266449,
+   "cell": [
+    16.25,
+    16.5
+   ],
+   "table_jump_dex": -1.896918535232544,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    96,
+    137
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  },
+  {
+   "alpha": 0.3489848103266449,
+   "cell": [
+    16.5,
+    16.75
+   ],
+   "table_jump_dex": 2.065758466720581,
+   "solved": 16,
+   "usable": 16,
+   "stopped_early": 16,
+   "usable_stopped_early": 16,
+   "levels_reached": [
+    96,
+    107
+   ],
+   "switches": 0,
+   "kind": "continuous up to the reached levels",
+   "where": []
+  }
+ ],
+ "counts": {
+  "alternating": 4,
+  "single boundary": 1,
+  "steep change": 1,
+  "continuous": 2,
+  "continuous up to the reached levels": 9,
+  "no data": 3
+ }
+}
