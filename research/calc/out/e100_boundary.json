@@ -1,0 +1,5256 @@
+{
+ "alpha": 0.18600320817365137,
+ "M": 30.0,
+ "mu_eV": 8.284295506802762e-13,
+ "chi0": [
+  0.69,
+  0.75,
+  0.82,
+  0.9,
+  0.95,
+  0.99
+ ],
+ "min_width_dex": 0.00390625,
+ "per_chi0": [
+  {
+   "chi0": 0.69,
+   "nodes_solved": 23,
+   "points_solved": 49,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      15.46484375,
+      15.46875
+     ],
+     "median_dex": 1.3515317511556468,
+     "levels": 104,
+     "chi_range": [
+      0.6441355648535565,
+      0.35254644351464437
+     ]
+    },
+    {
+     "log10f": [
+      17.03515625,
+      17.0390625
+     ],
+     "median_dex": 0.35314905574901223,
+     "levels": 15,
+     "chi_range": [
+      0.6441355648535565,
+      0.6045020920502091
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 2,
+   "boundaries_per_cell_max": 1
+  },
+  {
+   "chi0": 0.75,
+   "nodes_solved": 23,
+   "points_solved": 70,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      14.80859375,
+      14.8125
+     ],
+     "median_dex": 1.2534812134129871,
+     "levels": 96,
+     "chi_range": [
+      0.6446351464435146,
+      0.35196359832635987
+     ]
+    },
+    {
+     "log10f": [
+      14.8125,
+      14.81640625
+     ],
+     "median_dex": -1.2749787234485277,
+     "levels": 96,
+     "chi_range": [
+      0.6446351464435146,
+      0.35196359832635987
+     ]
+    },
+    {
+     "log10f": [
+      14.90234375,
+      14.90625
+     ],
+     "median_dex": 1.2540299497297895,
+     "levels": 96,
+     "chi_range": [
+      0.6446351464435146,
+      0.35196359832635987
+     ]
+    },
+    {
+     "log10f": [
+      14.9375,
+      14.94140625
+     ],
+     "median_dex": -1.2751815864850662,
+     "levels": 96,
+     "chi_range": [
+      0.6446351464435146,
+      0.35196359832635987
+     ]
+    },
+    {
+     "log10f": [
+      15.4375,
+      15.44140625
+     ],
+     "median_dex": 1.3564653612052107,
+     "levels": 95,
+     "chi_range": [
+      0.6415543933054393,
+      0.35196359832635987
+     ]
+    },
+    {
+     "log10f": [
+      17.12890625,
+      17.1328125
+     ],
+     "median_dex": 0.3950016648635912,
+     "levels": 33,
+     "chi_range": [
+      0.6323121338912134,
+      0.5337280334728034
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 3,
+   "boundaries_per_cell_max": 4
+  },
+  {
+   "chi0": 0.82,
+   "nodes_solved": 23,
+   "points_solved": 53,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      15.37109375,
+      15.375
+     ],
+     "median_dex": 1.2643909339013573,
+     "levels": 88,
+     "chi_range": [
+      0.6439690376569037,
+      0.3505897489539749
+     ]
+    },
+    {
+     "log10f": [
+      17.1796875,
+      17.18359375
+     ],
+     "median_dex": 0.43669068696783103,
+     "levels": 38,
+     "chi_range": [
+      0.6169916317991632,
+      0.49222112970711296
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 2,
+   "boundaries_per_cell_max": 1
+  },
+  {
+   "chi0": 0.9,
+   "nodes_solved": 23,
+   "points_solved": 59,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      14.8203125,
+      14.82421875
+     ],
+     "median_dex": -1.2780570353121765,
+     "levels": 79,
+     "chi_range": [
+      0.6398891213389122,
+      0.35088117154811727
+     ]
+    },
+    {
+     "log10f": [
+      15.3671875,
+      15.37109375
+     ],
+     "median_dex": 1.2665003618034287,
+     "levels": 79,
+     "chi_range": [
+      0.6398891213389122,
+      0.35088117154811727
+     ]
+    },
+    {
+     "log10f": [
+      17.21484375,
+      17.21875
+     ],
+     "median_dex": 0.4432135243995489,
+     "levels": 41,
+     "chi_range": [
+      0.602836820083682,
+      0.35088117154811727
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 3,
+   "boundaries_per_cell_max": 1
+  },
+  {
+   "chi0": 0.95,
+   "nodes_solved": 23,
+   "points_solved": 63,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      14.8203125,
+      14.82421875
+     ],
+     "median_dex": -1.2804299586613865,
+     "levels": 74,
+     "chi_range": [
+      0.6361422594142259,
+      0.3504648535564854
+     ]
+    },
+    {
+     "log10f": [
+      15.421875,
+      15.42578125
+     ],
+     "median_dex": 1.2640434158061469,
+     "levels": 75,
+     "chi_range": [
+      0.6400556485355648,
+      0.3504648535564854
+     ]
+    },
+    {
+     "log10f": [
+      17.2265625,
+      17.23046875
+     ],
+     "median_dex": 0.4843018472309472,
+     "levels": 40,
+     "chi_range": [
+      0.5930949790794979,
+      0.44047280334728034
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 3,
+   "boundaries_per_cell_max": 1
+  },
+  {
+   "chi0": 0.99,
+   "nodes_solved": 23,
+   "points_solved": 72,
+   "not_solved": 0,
+   "stopped_early": 5,
+   "boundaries": [
+    {
+     "log10f": [
+      14.80859375,
+      14.8125
+     ],
+     "median_dex": -1.2763906980009208,
+     "levels": 72,
+     "chi_range": [
+      0.6383071129707113,
+      0.3486330543933055
+     ]
+    },
+    {
+     "log10f": [
+      14.90234375,
+      14.90625
+     ],
+     "median_dex": 1.2555759278721925,
+     "levels": 72,
+     "chi_range": [
+      0.6383071129707113,
+      0.3486330543933055
+     ]
+    },
+    {
+     "log10f": [
+      14.96875,
+      14.97265625
+     ],
+     "median_dex": -1.277868854519623,
+     "levels": 72,
+     "chi_range": [
+      0.6383071129707113,
+      0.3486330543933055
+     ]
+    },
+    {
+     "log10f": [
+      15.4296875,
+      15.43359375
+     ],
+     "median_dex": 1.2670649356361825,
+     "levels": 72,
+     "chi_range": [
+      0.6383071129707113,
+      0.3486330543933055
+     ]
+    },
+    {
+     "log10f": [
+      17.23828125,
+      17.2421875
+     ],
+     "median_dex": 0.4709276195685041,
+     "levels": 40,
+     "chi_range": [
+      0.5852682008368202,
+      0.3486330543933055
+     ]
+    }
+   ],
+   "unresolved": [],
+   "node_cells_with_boundary": 3,
+   "boundaries_per_cell_max": 3
+  }
+ ],
+ "tests": [
+  {
+   "chi0": 0.69,
+   "log10f": 18.724527,
+   "status": "ok",
+   "err_all_points": 0.004878912039711469,
+   "map": {
+    "valid": 280,
+    "flag5": 19,
+    "flag3": 1,
+    "err_valid": 0.0016077446260336359,
+    "moved": 300,
+    "moved_flagged": 20
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.004878912039711469,
+   "err_with_boundaries": 0.004878912039711469,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 18.36152,
+   "status": "ok",
+   "err_all_points": 0.0003963226310262913,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.0015896096082146371,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0003963226310262913,
+   "err_with_boundaries": 0.0003963226310262913,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 14.54193,
+   "status": "ok",
+   "err_all_points": 2.2331194367120055e-05,
+   "map": {
+    "valid": 154,
+    "flag5": 145,
+    "flag3": 1,
+    "err_valid": 0.002851632902835799,
+    "moved": 300,
+    "moved_flagged": 146
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 2.2331194367120055e-05,
+   "err_with_boundaries": 2.2331194367120055e-05,
+   "ages": 27,
+   "segment": [
+    14.5,
+    14.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 14.993388,
+   "status": "ok",
+   "err_all_points": 0.00021578449102133135,
+   "map": {
+    "valid": 212,
+    "flag5": 87,
+    "flag3": 1,
+    "err_valid": 0.0011630219663599783,
+    "moved": 300,
+    "moved_flagged": 88
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00023522678522913676,
+   "err_with_boundaries": 0.00023522678522913676,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.87987,
+   "status": "ok",
+   "err_all_points": 0.0009892018979606454,
+   "map": {
+    "valid": 219,
+    "flag5": 80,
+    "flag3": 1,
+    "err_valid": 0.00016346482655282824,
+    "moved": 300,
+    "moved_flagged": 81
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2882254090701315,
+   "err_with_boundaries": 0.2882254090701315,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 16.690719,
+   "status": "ok",
+   "err_all_points": 0.004049662803852883,
+   "map": {
+    "valid": 161,
+    "flag5": 138,
+    "flag3": 1,
+    "err_valid": 0.0009807046742967285,
+    "moved": 300,
+    "moved_flagged": 139
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003906146536240551,
+   "err_with_boundaries": 0.003906146536240551,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.545276,
+   "status": "ok",
+   "err_all_points": 0.00071677040866025,
+   "map": {
+    "valid": 252,
+    "flag5": 47,
+    "flag3": 1,
+    "err_valid": 0.0012402252147513115,
+    "moved": 300,
+    "moved_flagged": 48
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0010558068986931124,
+   "err_with_boundaries": 0.0010558068986931124,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 13.76549,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 0,
+    "flag5": 82,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 0,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 15.495241,
+   "status": "ok",
+   "err_all_points": 4.185251293753467e-05,
+   "map": {
+    "valid": 174,
+    "flag5": 125,
+    "flag3": 1,
+    "err_valid": 0.0011294900470646407,
+    "moved": 300,
+    "moved_flagged": 126
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.004024449577263223,
+   "err_with_boundaries": 4.185251293753467e-05,
+   "ages": 300,
+   "segment": [
+    15.46875,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 15.103018,
+   "status": "ok",
+   "err_all_points": 6.561006271438297e-05,
+   "map": {
+    "valid": 221,
+    "flag5": 78,
+    "flag3": 1,
+    "err_valid": 0.0011608442743017422,
+    "moved": 300,
+    "moved_flagged": 79
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 6.561006271438297e-05,
+   "err_with_boundaries": 6.561006271438297e-05,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 15.562811,
+   "status": "ok",
+   "err_all_points": 0.0035673588130040734,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0011075726415068488,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0035673588130040734,
+   "err_with_boundaries": 0.0035673588130040734,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.315153,
+   "status": "ok",
+   "err_all_points": 0.02324517737462861,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.02324517737462861,
+   "err_with_boundaries": 0.02324517737462861,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 14.519352,
+   "status": "ok",
+   "err_all_points": 2.486035087989613e-05,
+   "map": {
+    "valid": 19,
+    "flag5": 145,
+    "flag3": 1,
+    "err_valid": 0.00016727454506748618,
+    "moved": 29,
+    "moved_flagged": 10
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 2.486035087989613e-05,
+   "err_with_boundaries": 2.486035087989613e-05,
+   "ages": 29,
+   "segment": [
+    14.5,
+    14.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 16.348496,
+   "status": "ok",
+   "err_all_points": 0.0002755912525367332,
+   "map": {
+    "valid": 168,
+    "flag5": 131,
+    "flag3": 1,
+    "err_valid": 0.002335144267292699,
+    "moved": 300,
+    "moved_flagged": 132
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0002755912525367332,
+   "err_with_boundaries": 0.0002755912525367332,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.318253,
+   "status": "ok",
+   "err_all_points": 0.02376270545125131,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.02376270545125131,
+   "err_with_boundaries": 0.02376270545125131,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 18.535559,
+   "status": "ok",
+   "err_all_points": 0.00941615038490945,
+   "map": {
+    "valid": 280,
+    "flag5": 19,
+    "flag3": 1,
+    "err_valid": 0.001610489499797807,
+    "moved": 300,
+    "moved_flagged": 20
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00941615038490945,
+   "err_with_boundaries": 0.00941615038490945,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 18.411064,
+   "status": "ok",
+   "err_all_points": 0.0008433595741415001,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.0015809833833483333,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0008433595741415001,
+   "err_with_boundaries": 0.0008433595741415001,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.46243,
+   "status": "ok",
+   "err_all_points": 0.005661924686192477,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.005661924686192477,
+   "err_with_boundaries": 0.005661924686192477,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.274962,
+   "status": "ok",
+   "err_all_points": 0.012062576119122592,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.012062576119122592,
+   "err_with_boundaries": 0.012062576119122592,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 15.408702,
+   "status": "ok",
+   "err_all_points": 2.7870595965873157e-05,
+   "map": {
+    "valid": 174,
+    "flag5": 125,
+    "flag3": 1,
+    "err_valid": 0.008447300772762678,
+    "moved": 300,
+    "moved_flagged": 126
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.23042062047005885,
+   "err_with_boundaries": 0.00016469529057350218,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.46484375
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 18.120299,
+   "status": "ok",
+   "err_all_points": 0.004660850813228423,
+   "map": {
+    "valid": 255,
+    "flag5": 44,
+    "flag3": 1,
+    "err_valid": 0.0009413464851661946,
+    "moved": 300,
+    "moved_flagged": 45
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2972915430001936,
+   "err_with_boundaries": 0.2972915430001936,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 13.97397,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 14,
+    "flag5": 82,
+    "flag3": 1,
+    "err_valid": 0.0032311737408472485,
+    "moved": 0,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 15.49597,
+   "status": "ok",
+   "err_all_points": 3.7314219181516783e-05,
+   "map": {
+    "valid": 174,
+    "flag5": 125,
+    "flag3": 1,
+    "err_valid": 0.0011301312814306907,
+    "moved": 300,
+    "moved_flagged": 126
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003138882334359383,
+   "err_with_boundaries": 3.7314219181516783e-05,
+   "ages": 300,
+   "segment": [
+    15.46875,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 14.832837,
+   "status": "ok",
+   "err_all_points": 1.2029210309849603e-05,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.0011629630147190761,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 3.0314272152831556e-05,
+   "err_with_boundaries": 3.0314272152831556e-05,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.732043,
+   "status": "ok",
+   "err_all_points": 0.0005943121778446692,
+   "map": {
+    "valid": 252,
+    "flag5": 47,
+    "flag3": 1,
+    "err_valid": 0.001453430710687209,
+    "moved": 300,
+    "moved_flagged": 48
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0008447166093530356,
+   "err_with_boundaries": 0.0008447166093530356,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 16.984814,
+   "status": "ok",
+   "err_all_points": 0.005514668702748193,
+   "map": {
+    "valid": 183,
+    "flag5": 116,
+    "flag3": 1,
+    "err_valid": 0.0005079492605448155,
+    "moved": 300,
+    "moved_flagged": 117
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.010003555865087166,
+   "err_with_boundaries": 0.010003555865087166,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 16.834213,
+   "status": "ok",
+   "err_all_points": 0.004608951368697212,
+   "map": {
+    "valid": 183,
+    "flag5": 116,
+    "flag3": 1,
+    "err_valid": 0.0006810501882852926,
+    "moved": 300,
+    "moved_flagged": 117
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0064678668532902606,
+   "err_with_boundaries": 0.0064678668532902606,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 13.971093,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 14,
+    "flag5": 82,
+    "flag3": 1,
+    "err_valid": 0.0031898573172092215,
+    "moved": 0,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 17.480283,
+   "status": "ok",
+   "err_all_points": 0.005661924686192477,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.005661924686192477,
+   "err_with_boundaries": 0.005661924686192477,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.69,
+   "log10f": 16.391803,
+   "status": "ok",
+   "err_all_points": 0.00042364798033012185,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0021363194823078024,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00042364798033012185,
+   "err_with_boundaries": 0.00042364798033012185,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.686763,
+   "status": "ok",
+   "err_all_points": 0.0005598074899761385,
+   "map": {
+    "valid": 251,
+    "flag5": 48,
+    "flag3": 1,
+    "err_valid": 0.002011142321744208,
+    "moved": 300,
+    "moved_flagged": 49
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0005847689122956967,
+   "err_with_boundaries": 0.0005847689122956967,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 18.616625,
+   "status": "ok",
+   "err_all_points": 0.005041411799301065,
+   "map": {
+    "valid": 199,
+    "flag5": 100,
+    "flag3": 1,
+    "err_valid": 0.0017667717556268392,
+    "moved": 300,
+    "moved_flagged": 101
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.005041411799301065,
+   "err_with_boundaries": 0.005041411799301065,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 14.402397,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 8,
+    "flag5": 131,
+    "flag3": 1,
+    "err_valid": 6.126004225748272e-05,
+    "moved": 8,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.25,
+    14.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.045395,
+   "status": "ok",
+   "err_all_points": 1.9782604185669683e-05,
+   "map": {
+    "valid": 140,
+    "flag5": 159,
+    "flag3": 1,
+    "err_valid": 0.0017681498876220836,
+    "moved": 300,
+    "moved_flagged": 160
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 1.9782604185669683e-05,
+   "err_with_boundaries": 1.9782604185669683e-05,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 14.763969,
+   "status": "ok",
+   "err_all_points": 0.00014927751364424147,
+   "map": {
+    "valid": 147,
+    "flag5": 152,
+    "flag3": 1,
+    "err_valid": 0.0017744158116573816,
+    "moved": 300,
+    "moved_flagged": 153
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00023679454970204628,
+   "err_with_boundaries": 0.00024083443815514638,
+   "ages": 300,
+   "segment": [
+    14.75,
+    14.80859375
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.459194,
+   "status": "ok",
+   "err_all_points": 1.95703746689313e-05,
+   "map": {
+    "valid": 169,
+    "flag5": 130,
+    "flag3": 1,
+    "err_valid": 0.0015504047104691887,
+    "moved": 300,
+    "moved_flagged": 131
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.04944538402238119,
+   "err_with_boundaries": 0.00045118843548630494,
+   "ages": 300,
+   "segment": [
+    15.44140625,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.347459,
+   "status": "ok",
+   "err_all_points": 0.01820421696877561,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.008862228996535604,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.01820421696877561,
+   "err_with_boundaries": 0.01820421696877561,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.233916,
+   "status": "ok",
+   "err_all_points": 0.010816878516229533,
+   "map": {
+    "valid": 216,
+    "flag5": 83,
+    "flag3": 1,
+    "err_valid": 0.0006258841130677983,
+    "moved": 300,
+    "moved_flagged": 84
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.023730094530963752,
+   "err_with_boundaries": 0.016910740226459386,
+   "ages": 300,
+   "segment": [
+    17.1328125,
+    17.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.4404,
+   "status": "ok",
+   "err_all_points": 0.006161506276150586,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.00013824302199721972,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.006161506276150586,
+   "err_with_boundaries": 0.006161506276150586,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.570349,
+   "status": "ok",
+   "err_all_points": 0.00032848333102697413,
+   "map": {
+    "valid": 251,
+    "flag5": 48,
+    "flag3": 1,
+    "err_valid": 0.0016956455207339793,
+    "moved": 300,
+    "moved_flagged": 49
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00039668422030936235,
+   "err_with_boundaries": 0.00039668422030936235,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 18.220004,
+   "status": "ok",
+   "err_all_points": 0.2183974454443049,
+   "map": {
+    "valid": 202,
+    "flag5": 97,
+    "flag3": 1,
+    "err_valid": 0.0014909001063619365,
+    "moved": 300,
+    "moved_flagged": 98
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.28963166965755865,
+   "err_with_boundaries": 0.28963166965755865,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 14.059617,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 1,
+    "flag5": 111,
+    "flag3": 1,
+    "err_valid": 0.00013173015146328293,
+    "moved": 0,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.401757,
+   "status": "ok",
+   "err_all_points": 6.283656175543051e-05,
+   "map": {
+    "valid": 169,
+    "flag5": 130,
+    "flag3": 1,
+    "err_valid": 0.004390271091255671,
+    "moved": 300,
+    "moved_flagged": 131
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2265816501977223,
+   "err_with_boundaries": 0.00025225709197046475,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.4375
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 16.881782,
+   "status": "ok",
+   "err_all_points": 0.00039714296194315324,
+   "map": {
+    "valid": 183,
+    "flag5": 116,
+    "flag3": 1,
+    "err_valid": 0.0018778196039175299,
+    "moved": 300,
+    "moved_flagged": 117
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.016720209547321008,
+   "err_with_boundaries": 0.016720209547321008,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.389031,
+   "status": "ok",
+   "err_all_points": 0.010901218312361516,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.004635292731300311,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.010901218312361516,
+   "err_with_boundaries": 0.010901218312361516,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.877306,
+   "status": "ok",
+   "err_all_points": 0.00018070069614883888,
+   "map": {
+    "valid": 165,
+    "flag5": 134,
+    "flag3": 1,
+    "err_valid": 0.0017411374982190253,
+    "moved": 300,
+    "moved_flagged": 135
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00018070069614883888,
+   "err_with_boundaries": 0.00018070069614883888,
+   "ages": 300,
+   "segment": [
+    15.75,
+    16.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.354323,
+   "status": "ok",
+   "err_all_points": 0.014060792223784702,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.008672981402365776,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.014060792223784702,
+   "err_with_boundaries": 0.014060792223784702,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.678296,
+   "status": "ok",
+   "err_all_points": 0.011037786961672014,
+   "map": {
+    "valid": 162,
+    "flag5": 137,
+    "flag3": 1,
+    "err_valid": 0.0016054761637840365,
+    "moved": 300,
+    "moved_flagged": 138
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.011037786961672014,
+   "err_with_boundaries": 0.011037786961672014,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.394407,
+   "status": "ok",
+   "err_all_points": 0.010394937753372024,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.0014063177012877404,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.010394937753372024,
+   "err_with_boundaries": 0.010394937753372024,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.851995,
+   "status": "ok",
+   "err_all_points": 0.04219167748441466,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.000507888510266008,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.04219167748441466,
+   "err_with_boundaries": 0.04219167748441466,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.479723,
+   "status": "ok",
+   "err_all_points": 0.006161506276150586,
+   "map": {
+    "valid": 242,
+    "flag5": 57,
+    "flag3": 1,
+    "err_valid": 0.0009605917415423382,
+    "moved": 300,
+    "moved_flagged": 58
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.006161506276150586,
+   "err_with_boundaries": 0.006161506276150586,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.022286,
+   "status": "ok",
+   "err_all_points": 0.0033175921755778104,
+   "map": {
+    "valid": 216,
+    "flag5": 83,
+    "flag3": 1,
+    "err_valid": 0.0017612070073018682,
+    "moved": 300,
+    "moved_flagged": 84
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00903540814448145,
+   "err_with_boundaries": 0.004655285023828171,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.12890625
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 18.141626,
+   "status": "ok",
+   "err_all_points": 0.20848141682171478,
+   "map": {
+    "valid": 202,
+    "flag5": 97,
+    "flag3": 1,
+    "err_valid": 0.0007700690678849598,
+    "moved": 300,
+    "moved_flagged": 98
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.28979973869129033,
+   "err_with_boundaries": 0.28979973869129033,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.802966,
+   "status": "ok",
+   "err_all_points": 0.02170026971166661,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.002912720204490904,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.02170026971166661,
+   "err_with_boundaries": 0.02170026971166661,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 18.027935,
+   "status": "ok",
+   "err_all_points": 0.0030807531380753206,
+   "map": {
+    "valid": 202,
+    "flag5": 97,
+    "flag3": 1,
+    "err_valid": 0.000275530482951869,
+    "moved": 300,
+    "moved_flagged": 98
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.02350878317418198,
+   "err_with_boundaries": 0.02350878317418198,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.786815,
+   "status": "ok",
+   "err_all_points": 0.00013111651588981754,
+   "map": {
+    "valid": 165,
+    "flag5": 134,
+    "flag3": 1,
+    "err_valid": 0.001745163428799601,
+    "moved": 300,
+    "moved_flagged": 135
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00013111651588981754,
+   "err_with_boundaries": 0.00013111651588981754,
+   "ages": 300,
+   "segment": [
+    15.75,
+    16.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 15.728295,
+   "status": "ok",
+   "err_all_points": 0.00022429488468633796,
+   "map": {
+    "valid": 162,
+    "flag5": 137,
+    "flag3": 1,
+    "err_valid": 0.0017117643503804514,
+    "moved": 300,
+    "moved_flagged": 138
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00022429488468633796,
+   "err_with_boundaries": 0.00022429488468633796,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 17.924275,
+   "status": "ok",
+   "err_all_points": 0.05570630844928093,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.0015043518679015433,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.05570630844928093,
+   "err_with_boundaries": 0.05570630844928093,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 14.203465,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 2,
+    "flag5": 111,
+    "flag3": 1,
+    "err_valid": 3.646843396920563e-05,
+    "moved": 2,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.75,
+   "log10f": 14.3494,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 4,
+    "flag5": 131,
+    "flag3": 1,
+    "err_valid": 7.292495726018977e-05,
+    "moved": 4,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.25,
+    14.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 17.222926,
+   "status": "ok",
+   "err_all_points": 0.010916128057435914,
+   "map": {
+    "valid": 215,
+    "flag5": 84,
+    "flag3": 1,
+    "err_valid": 0.0009197736745578111,
+    "moved": 300,
+    "moved_flagged": 85
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0290488514570027,
+   "err_with_boundaries": 0.011707043822223373,
+   "ages": 300,
+   "segment": [
+    17.18359375,
+    17.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.483156,
+   "status": "ok",
+   "err_all_points": 0.0009082889631489288,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0013227562347477018,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.018915616647090683,
+   "err_with_boundaries": 0.0009082889631489288,
+   "ages": 300,
+   "segment": [
+    15.375,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.613301,
+   "status": "ok",
+   "err_all_points": 0.002587820294960186,
+   "map": {
+    "valid": 153,
+    "flag5": 146,
+    "flag3": 1,
+    "err_valid": 0.0011683798595648054,
+    "moved": 300,
+    "moved_flagged": 147
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.002587820294960186,
+   "err_with_boundaries": 0.002587820294960186,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 17.644558,
+   "status": "ok",
+   "err_all_points": 0.00015783088015941527,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.0017909650877644956,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00044753543395692486,
+   "err_with_boundaries": 0.00044753543395692486,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 16.033199,
+   "status": "ok",
+   "err_all_points": 0.00015821990452741241,
+   "map": {
+    "valid": 156,
+    "flag5": 143,
+    "flag3": 1,
+    "err_valid": 0.0011685881592607417,
+    "moved": 300,
+    "moved_flagged": 144
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00015821990452741241,
+   "err_with_boundaries": 0.00015821990452741241,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 14.932336,
+   "status": "ok",
+   "err_all_points": 0.2596348744036328,
+   "map": {
+    "valid": 206,
+    "flag5": 93,
+    "flag3": 1,
+    "err_valid": 0.14435114119882014,
+    "moved": 300,
+    "moved_flagged": 94
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2596364284480307,
+   "err_with_boundaries": 0.2596364284480307,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 14.070828,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 2,
+    "flag5": 150,
+    "flag3": 1,
+    "err_valid": 2.648796455262392e-05,
+    "moved": 1,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 17.763571,
+   "status": "ok",
+   "err_all_points": 0.00046241879190528357,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.002323737963219108,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00046241879190528357,
+   "err_with_boundaries": 0.00046241879190528357,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 17.853987,
+   "status": "ok",
+   "err_all_points": 0.010684642451702142,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 0.0035703065224830244,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.010684642451702142,
+   "err_with_boundaries": 0.010684642451702142,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.091062,
+   "status": "ok",
+   "err_all_points": 0.003372175732217597,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.23750085603552273,
+   "err_with_boundaries": 0.23750085603552273,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.618388,
+   "status": "ok",
+   "err_all_points": 0.028376315542628816,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.002132842074310748,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.028376315542628816,
+   "err_with_boundaries": 0.028376315542628816,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.120681,
+   "status": "ok",
+   "err_all_points": 0.0002848685567128362,
+   "map": {
+    "valid": 171,
+    "flag5": 128,
+    "flag3": 1,
+    "err_valid": 0.0012388914102599013,
+    "moved": 300,
+    "moved_flagged": 129
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0002848685567128362,
+   "err_with_boundaries": 0.0002848685567128362,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.09092,
+   "status": "ok",
+   "err_all_points": 0.00029057668776644174,
+   "map": {
+    "valid": 171,
+    "flag5": 128,
+    "flag3": 1,
+    "err_valid": 0.0012398449459434246,
+    "moved": 300,
+    "moved_flagged": 129
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00029057668776644174,
+   "err_with_boundaries": 0.00029057668776644174,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.386247,
+   "status": "ok",
+   "err_all_points": 0.25947565087858737,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0036145997800918206,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.21708277336764975,
+   "err_with_boundaries": 0.25947565087858737,
+   "ages": 300,
+   "segment": [
+    15.375,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.319846,
+   "status": "ok",
+   "err_all_points": 0.25550551985983405,
+   "map": {
+    "valid": 275,
+    "flag5": 24,
+    "flag3": 1,
+    "err_valid": 0.002129787465873667,
+    "moved": 300,
+    "moved_flagged": 25
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.25550551985983405,
+   "err_with_boundaries": 0.25550551985983405,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.379679,
+   "status": "ok",
+   "err_all_points": 0.01742441354641122,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.002272530605092138,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.15069709767651845,
+   "err_with_boundaries": 0.01742441354641122,
+   "ages": 300,
+   "segment": [
+    15.375,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 16.028359,
+   "status": "ok",
+   "err_all_points": 0.000197841113999786,
+   "map": {
+    "valid": 156,
+    "flag5": 143,
+    "flag3": 1,
+    "err_valid": 0.0011685979000388147,
+    "moved": 300,
+    "moved_flagged": 144
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.000197841113999786,
+   "err_with_boundaries": 0.000197841113999786,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.058006,
+   "status": "ok",
+   "err_all_points": 0.0033721757322175416,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.17935906085860326,
+   "err_with_boundaries": 0.17935906085860326,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.247609,
+   "status": "ok",
+   "err_all_points": 0.0028815786499746254,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.07532541919495594,
+   "err_with_boundaries": 0.07532541919495594,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 16.394414,
+   "status": "ok",
+   "err_all_points": 0.0009270886654978439,
+   "map": {
+    "valid": 157,
+    "flag5": 142,
+    "flag3": 1,
+    "err_valid": 0.0009780960362310576,
+    "moved": 300,
+    "moved_flagged": 143
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0009270886654978439,
+   "err_with_boundaries": 0.0009270886654978439,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 14.92093,
+   "status": "ok",
+   "err_all_points": 0.00014565734908844608,
+   "map": {
+    "valid": 206,
+    "flag5": 93,
+    "flag3": 1,
+    "err_valid": 0.001245100012878475,
+    "moved": 300,
+    "moved_flagged": 94
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.000158349975578842,
+   "err_with_boundaries": 0.000158349975578842,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 14.921985,
+   "status": "ok",
+   "err_all_points": 0.0001607761100048677,
+   "map": {
+    "valid": 206,
+    "flag5": 93,
+    "flag3": 1,
+    "err_valid": 0.0012459069849437565,
+    "moved": 300,
+    "moved_flagged": 94
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00017257894923528028,
+   "err_with_boundaries": 0.00017257894923528028,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.686177,
+   "status": "ok",
+   "err_all_points": 0.002865732181308256,
+   "map": {
+    "valid": 153,
+    "flag5": 146,
+    "flag3": 1,
+    "err_valid": 0.0011685265267014633,
+    "moved": 300,
+    "moved_flagged": 147
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.002865732181308256,
+   "err_with_boundaries": 0.002865732181308256,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.535848,
+   "status": "ok",
+   "err_all_points": 0.0010470650326924735,
+   "map": {
+    "valid": 153,
+    "flag5": 146,
+    "flag3": 1,
+    "err_valid": 0.0011682239809527317,
+    "moved": 300,
+    "moved_flagged": 147
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0010470650326924735,
+   "err_with_boundaries": 0.0010470650326924735,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 18.55312,
+   "status": "ok",
+   "err_all_points": 0.009812841555995322,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.002136986713176303,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.009812841555995322,
+   "err_with_boundaries": 0.009812841555995322,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 17.210233,
+   "status": "ok",
+   "err_all_points": 0.0073280769296036885,
+   "map": {
+    "valid": 215,
+    "flag5": 84,
+    "flag3": 1,
+    "err_valid": 0.0008030916055692394,
+    "moved": 300,
+    "moved_flagged": 85
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.03454859877054106,
+   "err_with_boundaries": 0.008618842146018824,
+   "ages": 300,
+   "segment": [
+    17.18359375,
+    17.25
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 14.751483,
+   "status": "ok",
+   "err_all_points": 0.00012366660853613265,
+   "map": {
+    "valid": 206,
+    "flag5": 93,
+    "flag3": 1,
+    "err_valid": 0.0012220903610014044,
+    "moved": 300,
+    "moved_flagged": 94
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00011871666184215535,
+   "err_with_boundaries": 0.00011871666184215535,
+   "ages": 300,
+   "segment": [
+    14.75,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 16.350993,
+   "status": "ok",
+   "err_all_points": 0.0003064679836263795,
+   "map": {
+    "valid": 158,
+    "flag5": 141,
+    "flag3": 1,
+    "err_valid": 0.0010352401692747537,
+    "moved": 300,
+    "moved_flagged": 142
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0003064679836263795,
+   "err_with_boundaries": 0.0003064679836263795,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 13.980073,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 3,
+    "flag5": 132,
+    "flag3": 1,
+    "err_valid": 3.2528760578687255e-05,
+    "moved": 0,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.82,
+   "log10f": 15.002254,
+   "status": "ok",
+   "err_all_points": 9.217687783447115e-06,
+   "map": {
+    "valid": 171,
+    "flag5": 128,
+    "flag3": 1,
+    "err_valid": 0.0012279348038184423,
+    "moved": 300,
+    "moved_flagged": 129
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 9.217687783447115e-06,
+   "err_with_boundaries": 9.217687783447115e-06,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.134747,
+   "status": "ok",
+   "err_all_points": 0.0026169407959505397,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.0028849401302776245,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.07033966691222915,
+   "err_with_boundaries": 0.027819399721608407,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.21484375
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.606618,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 0,
+    "flag5": 150,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 17,
+    "moved_flagged": 17
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.5,
+    14.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 15.417272,
+   "status": "ok",
+   "err_all_points": 0.004762677106692537,
+   "map": {
+    "valid": 170,
+    "flag5": 129,
+    "flag3": 1,
+    "err_valid": 0.003376535892482324,
+    "moved": 300,
+    "moved_flagged": 130
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.08531255857888487,
+   "err_with_boundaries": 0.005153333413174921,
+   "ages": 300,
+   "segment": [
+    15.37109375,
+    15.5
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.178041,
+   "status": "ok",
+   "err_all_points": 0.010364105687877934,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.0032150215763729895,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.10168327492714563,
+   "err_with_boundaries": 0.04165327942066133,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.21484375
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.292429,
+   "status": "ok",
+   "err_all_points": 0.000146113099633971,
+   "map": {
+    "valid": 0,
+    "flag5": 160,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 8,
+    "moved_flagged": 8
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.000146113099633971,
+   "err_with_boundaries": 0.000146113099633971,
+   "ages": 8,
+   "segment": [
+    14.25,
+    14.5
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.689175,
+   "status": "ok",
+   "err_all_points": 0.0007831263342983896,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.0009960408331429749,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0007831263342983896,
+   "err_with_boundaries": 0.0007831263342983896,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.087873,
+   "status": "ok",
+   "err_all_points": 0.007806117373813093,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.0025275641034777085,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0409655167064083,
+   "err_with_boundaries": 0.015779210625580187,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.21484375
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 16.300059,
+   "status": "ok",
+   "err_all_points": 0.003705230125522929,
+   "map": {
+    "valid": 165,
+    "flag5": 134,
+    "flag3": 1,
+    "err_valid": 0.000848293411259915,
+    "moved": 300,
+    "moved_flagged": 135
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003705230125522929,
+   "err_with_boundaries": 0.003705230125522929,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.384447,
+   "status": "ok",
+   "err_all_points": 0.28531399640611477,
+   "map": {
+    "valid": 270,
+    "flag5": 29,
+    "flag3": 1,
+    "err_valid": 0.0009519799835598919,
+    "moved": 300,
+    "moved_flagged": 30
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.28531399640611477,
+   "err_with_boundaries": 0.28531399640611477,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 16.948236,
+   "status": "ok",
+   "err_all_points": 0.0014437977555580295,
+   "map": {
+    "valid": 181,
+    "flag5": 118,
+    "flag3": 1,
+    "err_valid": 0.001857839606648759,
+    "moved": 300,
+    "moved_flagged": 119
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.007495473354785065,
+   "err_with_boundaries": 0.007495473354785065,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.76347,
+   "status": "ok",
+   "err_all_points": 0.0001700865464620005,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 9.675790533342221e-05,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0001700865464620005,
+   "err_with_boundaries": 0.0001700865464620005,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.735697,
+   "status": "ok",
+   "err_all_points": 0.0033838403926864102,
+   "map": {
+    "valid": 279,
+    "flag5": 20,
+    "flag3": 1,
+    "err_valid": 0.0009970045329443789,
+    "moved": 300,
+    "moved_flagged": 21
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0033838403926864102,
+   "err_with_boundaries": 0.0033838403926864102,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 16.31714,
+   "status": "ok",
+   "err_all_points": 0.003705230125522929,
+   "map": {
+    "valid": 163,
+    "flag5": 136,
+    "flag3": 1,
+    "err_valid": 0.0008461222249123157,
+    "moved": 300,
+    "moved_flagged": 137
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003705230125522929,
+   "err_with_boundaries": 0.003705230125522929,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 16.200704,
+   "status": "ok",
+   "err_all_points": 0.00013877602104073183,
+   "map": {
+    "valid": 168,
+    "flag5": 131,
+    "flag3": 1,
+    "err_valid": 0.0010119853715421234,
+    "moved": 300,
+    "moved_flagged": 132
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00013877602104073183,
+   "err_with_boundaries": 0.00013877602104073183,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 15.199619,
+   "status": "ok",
+   "err_all_points": 0.0004826369815367215,
+   "map": {
+    "valid": 173,
+    "flag5": 126,
+    "flag3": 1,
+    "err_valid": 0.001546016391566707,
+    "moved": 300,
+    "moved_flagged": 127
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0004826369815367215,
+   "err_with_boundaries": 0.0004826369815367215,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.103246,
+   "status": "ok",
+   "err_all_points": 0.007728528402378698,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.002644770692631526,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.04999571115749696,
+   "err_with_boundaries": 0.01923281864850157,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.21484375
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.178444,
+   "status": "ok",
+   "err_all_points": 0.010271773151337982,
+   "map": {
+    "valid": 214,
+    "flag5": 85,
+    "flag3": 1,
+    "err_valid": 0.003218094122748427,
+    "moved": 300,
+    "moved_flagged": 86
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.10199705117639646,
+   "err_with_boundaries": 0.04171562190485778,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.21484375
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 15.558238,
+   "status": "ok",
+   "err_all_points": 0.003705230125522929,
+   "map": {
+    "valid": 154,
+    "flag5": 145,
+    "flag3": 1,
+    "err_valid": 0.0013636872103859332,
+    "moved": 300,
+    "moved_flagged": 146
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003705230125522929,
+   "err_with_boundaries": 0.003705230125522929,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 16.810049,
+   "status": "ok",
+   "err_all_points": 9.009469764709177e-05,
+   "map": {
+    "valid": 181,
+    "flag5": 118,
+    "flag3": 1,
+    "err_valid": 0.001858474912759145,
+    "moved": 300,
+    "moved_flagged": 119
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.05618505585465561,
+   "err_with_boundaries": 0.05618505585465561,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.070652,
+   "status": "ok",
+   "err_all_points": 0.025360912462533525,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.21848265618273666,
+   "err_with_boundaries": 0.21848265618273666,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 15.311579,
+   "status": "ok",
+   "err_all_points": 1.7385508837008956e-05,
+   "map": {
+    "valid": 170,
+    "flag5": 129,
+    "flag3": 1,
+    "err_valid": 0.001952950694039779,
+    "moved": 300,
+    "moved_flagged": 130
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.13796661752716882,
+   "err_with_boundaries": 0.00031659486902524403,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.3671875
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.626108,
+   "status": "ok",
+   "err_all_points": null,
+   "map": {
+    "valid": 0,
+    "flag5": 150,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 10,
+    "moved_flagged": 10
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": null,
+   "err_with_boundaries": null,
+   "ages": 0,
+   "segment": [
+    14.5,
+    14.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.188587,
+   "status": "ok",
+   "err_all_points": 0.0008758966569195614,
+   "map": {
+    "valid": 10,
+    "flag5": 150,
+    "flag3": 1,
+    "err_valid": 0.0006015209166806423,
+    "moved": 12,
+    "moved_flagged": 2
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.0008758966569195614,
+   "err_with_boundaries": 0.0008758966569195614,
+   "ages": 8,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.021157,
+   "status": "ok",
+   "err_all_points": 0.008132042113851323,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.07139308533183847,
+   "err_with_boundaries": 0.07139308533183847,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.053174,
+   "status": "ok",
+   "err_all_points": 0.000112939260228484,
+   "map": {
+    "valid": 16,
+    "flag5": 144,
+    "flag3": 1,
+    "err_valid": 0.0002753514060112039,
+    "moved": 18,
+    "moved_flagged": 2
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.000112939260228484,
+   "err_with_boundaries": 0.000112939260228484,
+   "ages": 17,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.632366,
+   "status": "ok",
+   "err_all_points": 8.550142501706492e-05,
+   "map": {
+    "valid": 249,
+    "flag5": 50,
+    "flag3": 1,
+    "err_valid": 0.00025226697549124433,
+    "moved": 300,
+    "moved_flagged": 51
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0006007855259568817,
+   "err_with_boundaries": 0.0006007855259568817,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 15.366941,
+   "status": "ok",
+   "err_all_points": 4.844647607971098e-06,
+   "map": {
+    "valid": 170,
+    "flag5": 129,
+    "flag3": 1,
+    "err_valid": 0.004501699776762957,
+    "moved": 300,
+    "moved_flagged": 130
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.20297019018897794,
+   "err_with_boundaries": 7.828130384468501e-06,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.3671875
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 18.198065,
+   "status": "ok",
+   "err_all_points": 0.038855387143700126,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.07760193876480381,
+   "err_with_boundaries": 0.07760193876480381,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 17.753478,
+   "status": "ok",
+   "err_all_points": 0.00032800200413901637,
+   "map": {
+    "valid": 250,
+    "flag5": 49,
+    "flag3": 1,
+    "err_valid": 2.5283448503665706e-05,
+    "moved": 300,
+    "moved_flagged": 50
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00032800200413901637,
+   "err_with_boundaries": 0.00032800200413901637,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.9,
+   "log10f": 14.521924,
+   "status": "ok",
+   "err_all_points": 0.00018865822111913122,
+   "map": {
+    "valid": 0,
+    "flag5": 150,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 4,
+    "moved_flagged": 4
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.00018865822111913122,
+   "err_with_boundaries": 0.00018865822111913122,
+   "ages": 4,
+   "segment": [
+    14.5,
+    14.75
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.051073,
+   "status": "ok",
+   "err_all_points": 8.289190165511329e-05,
+   "map": {
+    "valid": 179,
+    "flag5": 120,
+    "flag3": 1,
+    "err_valid": 0.0007903707471619281,
+    "moved": 300,
+    "moved_flagged": 121
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 8.289190165511329e-05,
+   "err_with_boundaries": 8.289190165511329e-05,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.245174,
+   "status": "ok",
+   "err_all_points": 1.128785548504263e-05,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.0019501115227273935,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 1.128785548504263e-05,
+   "err_with_boundaries": 1.128785548504263e-05,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.321936,
+   "status": "ok",
+   "err_all_points": 0.0002893843113684902,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.0016053420741344304,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.15274217512571875,
+   "err_with_boundaries": 0.0002603950920783693,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.421875
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 13.87491,
+   "status": "ok",
+   "err_all_points": 4.2691635641411985e-05,
+   "map": {
+    "valid": 34,
+    "flag5": 122,
+    "flag3": 1,
+    "err_valid": 0.00018844944010998343,
+    "moved": 27,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 4.2691635641411985e-05,
+   "err_with_boundaries": 4.2691635641411985e-05,
+   "ages": 32,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.990949,
+   "status": "ok",
+   "err_all_points": 0.0003626592882344237,
+   "map": {
+    "valid": 180,
+    "flag5": 119,
+    "flag3": 1,
+    "err_valid": 0.00286452757464134,
+    "moved": 300,
+    "moved_flagged": 120
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00015982495960475962,
+   "err_with_boundaries": 0.00015982495960475962,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.598265,
+   "status": "ok",
+   "err_all_points": 0.0023219129374381087,
+   "map": {
+    "valid": 155,
+    "flag5": 144,
+    "flag3": 1,
+    "err_valid": 0.00045376380755146606,
+    "moved": 300,
+    "moved_flagged": 145
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0023219129374381087,
+   "err_with_boundaries": 0.0023219129374381087,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.971212,
+   "status": "ok",
+   "err_all_points": 0.0040851152697842785,
+   "map": {
+    "valid": 180,
+    "flag5": 119,
+    "flag3": 1,
+    "err_valid": 0.0028645979096726393,
+    "moved": 300,
+    "moved_flagged": 120
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.001518788785509706,
+   "err_with_boundaries": 0.001518788785509706,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.08667,
+   "status": "ok",
+   "err_all_points": 0.01253176810623624,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.24645644582969495,
+   "err_with_boundaries": 0.24645644582969495,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.638134,
+   "status": "ok",
+   "err_all_points": 0.003913389121338873,
+   "map": {
+    "valid": 177,
+    "flag5": 122,
+    "flag3": 1,
+    "err_valid": 0.0007855728208244206,
+    "moved": 300,
+    "moved_flagged": 123
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.003913389121338873,
+   "err_with_boundaries": 0.003913389121338873,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.256014,
+   "status": "ok",
+   "err_all_points": 0.037748811425805606,
+   "map": {
+    "valid": 261,
+    "flag5": 38,
+    "flag3": 1,
+    "err_valid": 0.0030453307293534237,
+    "moved": 300,
+    "moved_flagged": 39
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.08925837947532456,
+   "err_with_boundaries": 0.08925837947532456,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.245934,
+   "status": "ok",
+   "err_all_points": 9.386941744682353e-06,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.0019494072221550862,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 9.386941744682353e-06,
+   "err_with_boundaries": 9.386941744682353e-06,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 14.257257,
+   "status": "ok",
+   "err_all_points": 0.00018823462211681186,
+   "map": {
+    "valid": 3,
+    "flag5": 157,
+    "flag3": 1,
+    "err_valid": 8.824931012685333e-05,
+    "moved": 15,
+    "moved_flagged": 12
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.00018823462211681186,
+   "err_with_boundaries": 0.00018823462211681186,
+   "ages": 15,
+   "segment": [
+    14.25,
+    14.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.457395,
+   "status": "ok",
+   "err_all_points": 0.0005574990223333742,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.000772360850269771,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0005574990223333742,
+   "err_with_boundaries": 0.0005574990223333742,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 17.947662,
+   "status": "ok",
+   "err_all_points": 0.0019533302848233625,
+   "map": {
+    "valid": 249,
+    "flag5": 50,
+    "flag3": 1,
+    "err_valid": 0.002580744628743581,
+    "moved": 300,
+    "moved_flagged": 51
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0019533302848233625,
+   "err_with_boundaries": 0.0019533302848233625,
+   "ages": 300,
+   "segment": [
+    17.75,
+    18.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.255248,
+   "status": "ok",
+   "err_all_points": 0.017152385165460804,
+   "map": {
+    "valid": 261,
+    "flag5": 38,
+    "flag3": 1,
+    "err_valid": 0.0030453306958106996,
+    "moved": 300,
+    "moved_flagged": 39
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.07030849173563214,
+   "err_with_boundaries": 0.07030849173563214,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.044034,
+   "status": "ok",
+   "err_all_points": 0.00032330473679020866,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.002069975108325406,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00032330473679020866,
+   "err_with_boundaries": 0.00032330473679020866,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.33262,
+   "status": "ok",
+   "err_all_points": 0.0003780695455775085,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.0016171262583432044,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.1671042022553353,
+   "err_with_boundaries": 0.0003428674395646314,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.421875
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.425262,
+   "status": "ok",
+   "err_all_points": 0.012496322616112443,
+   "map": {
+    "valid": 266,
+    "flag5": 33,
+    "flag3": 1,
+    "err_valid": 0.0030453381406246316,
+    "moved": 300,
+    "moved_flagged": 34
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2817784823341569,
+   "err_with_boundaries": 0.2817784823341569,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.82967,
+   "status": "ok",
+   "err_all_points": 6.85366304199464e-05,
+   "map": {
+    "valid": 180,
+    "flag5": 119,
+    "flag3": 1,
+    "err_valid": 0.002865102310594614,
+    "moved": 300,
+    "moved_flagged": 120
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.06758864025199318,
+   "err_with_boundaries": 0.06758864025199318,
+   "ages": 300,
+   "segment": [
+    16.75,
+    17.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.817338,
+   "status": "ok",
+   "err_all_points": 0.007976639069800617,
+   "map": {
+    "valid": 163,
+    "flag5": 136,
+    "flag3": 1,
+    "err_valid": 0.0016532286825204912,
+    "moved": 300,
+    "moved_flagged": 137
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.007976639069800617,
+   "err_with_boundaries": 0.007976639069800617,
+   "ages": 300,
+   "segment": [
+    15.75,
+    16.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.197695,
+   "status": "ok",
+   "err_all_points": 0.00015695437890833608,
+   "map": {
+    "valid": 171,
+    "flag5": 128,
+    "flag3": 1,
+    "err_valid": 0.0007897501206884372,
+    "moved": 300,
+    "moved_flagged": 129
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00015695437890833608,
+   "err_with_boundaries": 0.00015695437890833608,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.102391,
+   "status": "ok",
+   "err_all_points": 0.0002144430732303193,
+   "map": {
+    "valid": 175,
+    "flag5": 124,
+    "flag3": 1,
+    "err_valid": 0.0007901535266263693,
+    "moved": 300,
+    "moved_flagged": 125
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0002144430732303193,
+   "err_with_boundaries": 0.0002144430732303193,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.423772,
+   "status": "ok",
+   "err_all_points": 0.0007146628409143707,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0007049428207662745,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0007146628409143707,
+   "err_with_boundaries": 0.0007146628409143707,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.00951,
+   "status": "ok",
+   "err_all_points": 4.471504680714222e-05,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.002079410033299034,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 4.471504680714222e-05,
+   "err_with_boundaries": 4.471504680714222e-05,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 16.723737,
+   "status": "ok",
+   "err_all_points": 0.0035494698396968394,
+   "map": {
+    "valid": 177,
+    "flag5": 122,
+    "flag3": 1,
+    "err_valid": 0.0029851528408045835,
+    "moved": 300,
+    "moved_flagged": 123
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0035494698396968394,
+   "err_with_boundaries": 0.0035494698396968394,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 15.555538,
+   "status": "ok",
+   "err_all_points": 0.0014893332792670355,
+   "map": {
+    "valid": 155,
+    "flag5": 144,
+    "flag3": 1,
+    "err_valid": 0.0005180174965168094,
+    "moved": 300,
+    "moved_flagged": 145
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0014893332792670355,
+   "err_with_boundaries": 0.0014893332792670355,
+   "ages": 300,
+   "segment": [
+    15.5,
+    15.75
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 13.780062,
+   "status": "ok",
+   "err_all_points": 7.645861394123266e-06,
+   "map": {
+    "valid": 41,
+    "flag5": 119,
+    "flag3": 1,
+    "err_valid": 0.001079079775211933,
+    "moved": 26,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 7.645861394123266e-06,
+   "err_with_boundaries": 7.645861394123266e-06,
+   "ages": 39,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.232449,
+   "status": "ok",
+   "err_all_points": 0.004585549024975655,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.05019276555623842,
+   "err_with_boundaries": 0.05019276555623842,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 18.425763,
+   "status": "ok",
+   "err_all_points": 0.011689017988487316,
+   "map": {
+    "valid": 266,
+    "flag5": 33,
+    "flag3": 1,
+    "err_valid": 0.0030453381625630827,
+    "moved": 300,
+    "moved_flagged": 34
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2817786616920457,
+   "err_with_boundaries": 0.2817786616920457,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.95,
+   "log10f": 14.797839,
+   "status": "ok",
+   "err_all_points": 0.2581384560206198,
+   "map": {
+    "valid": 158,
+    "flag5": 141,
+    "flag3": 1,
+    "err_valid": 0.0019694050096007443,
+    "moved": 300,
+    "moved_flagged": 142
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2447537029563308,
+   "err_with_boundaries": 0.25813588959395184,
+   "ages": 300,
+   "segment": [
+    14.75,
+    14.8203125
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 14.039695,
+   "status": "ok",
+   "err_all_points": 9.269240634701692e-05,
+   "map": {
+    "valid": 22,
+    "flag5": 136,
+    "flag3": 1,
+    "err_valid": 7.195135533966113e-05,
+    "moved": 29,
+    "moved_flagged": 7
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 9.269240634701692e-05,
+   "err_with_boundaries": 9.269240634701692e-05,
+   "ages": 28,
+   "segment": [
+    14.0,
+    14.25
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.486175,
+   "status": "ok",
+   "err_all_points": 0.00015366948120232315,
+   "map": {
+    "valid": 168,
+    "flag5": 131,
+    "flag3": 1,
+    "err_valid": 0.003102192932219805,
+    "moved": 300,
+    "moved_flagged": 132
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00015366948120232315,
+   "err_with_boundaries": 0.00015366948120232315,
+   "ages": 300,
+   "segment": [
+    16.25,
+    16.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.580771,
+   "status": "ok",
+   "err_all_points": 0.0018639166125354878,
+   "map": {
+    "valid": 179,
+    "flag5": 120,
+    "flag3": 1,
+    "err_valid": 0.0026675918580721936,
+    "moved": 300,
+    "moved_flagged": 121
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0018639166125354878,
+   "err_with_boundaries": 0.0018639166125354878,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 17.035761,
+   "status": "ok",
+   "err_all_points": 0.004036693867200403,
+   "map": {
+    "valid": 215,
+    "flag5": 84,
+    "flag3": 1,
+    "err_valid": 0.002218359375709078,
+    "moved": 300,
+    "moved_flagged": 85
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.014937072414294927,
+   "err_with_boundaries": 0.006536776402273237,
+   "ages": 300,
+   "segment": [
+    17.0,
+    17.23828125
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.616895,
+   "status": "ok",
+   "err_all_points": 0.0031476310820365283,
+   "map": {
+    "valid": 178,
+    "flag5": 121,
+    "flag3": 1,
+    "err_valid": 0.0025015236843707878,
+    "moved": 300,
+    "moved_flagged": 122
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0031476310820365283,
+   "err_with_boundaries": 0.0031476310820365283,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 14.846231,
+   "status": "ok",
+   "err_all_points": 0.0004682414304673088,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.006445492189274371,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.22259554314778868,
+   "err_with_boundaries": 0.0006428375781705187,
+   "ages": 300,
+   "segment": [
+    14.8125,
+    14.90234375
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.260314,
+   "status": "ok",
+   "err_all_points": 0.09062842817010697,
+   "map": {
+    "valid": 252,
+    "flag5": 47,
+    "flag3": 1,
+    "err_valid": 0.0032036907313892082,
+    "moved": 300,
+    "moved_flagged": 48
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.26933232598991685,
+   "err_with_boundaries": 0.26933232598991685,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 17.400703,
+   "status": "ok",
+   "err_all_points": 0.016136641418942443,
+   "map": {
+    "valid": 241,
+    "flag5": 58,
+    "flag3": 1,
+    "err_valid": 0.00022936301681930615,
+    "moved": 300,
+    "moved_flagged": 59
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.016136641418942443,
+   "err_with_boundaries": 0.016136641418942443,
+   "ages": 300,
+   "segment": [
+    17.25,
+    17.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 13.867038,
+   "status": "ok",
+   "err_all_points": 2.874617224579712e-05,
+   "map": {
+    "valid": 40,
+    "flag5": 119,
+    "flag3": 1,
+    "err_valid": 8.443526928714196e-05,
+    "moved": 33,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 2.874617224579712e-05,
+   "err_with_boundaries": 2.874617224579712e-05,
+   "ages": 38,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 13.844499,
+   "status": "ok",
+   "err_all_points": 5.394281364157205e-05,
+   "map": {
+    "valid": 40,
+    "flag5": 117,
+    "flag3": 1,
+    "err_valid": 0.00014378864390740542,
+    "moved": 31,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 5.394281364157205e-05,
+   "err_with_boundaries": 5.394281364157205e-05,
+   "ages": 40,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.366767,
+   "status": "ok",
+   "err_all_points": 0.0013295124795886792,
+   "map": {
+    "valid": 260,
+    "flag5": 39,
+    "flag3": 1,
+    "err_valid": 0.003203692704972616,
+    "moved": 300,
+    "moved_flagged": 40
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.27752331937582264,
+   "err_with_boundaries": 0.27752331937582264,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 17.52141,
+   "status": "ok",
+   "err_all_points": 0.00034047216942600933,
+   "map": {
+    "valid": 248,
+    "flag5": 51,
+    "flag3": 1,
+    "err_valid": 0.002920717626736513,
+    "moved": 300,
+    "moved_flagged": 52
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0007276946976080279,
+   "err_with_boundaries": 0.0007276946976080279,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.681596,
+   "status": "ok",
+   "err_all_points": 0.004840296769140107,
+   "map": {
+    "valid": 178,
+    "flag5": 121,
+    "flag3": 1,
+    "err_valid": 0.0022040821799234056,
+    "moved": 300,
+    "moved_flagged": 122
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.004840296769140107,
+   "err_with_boundaries": 0.004840296769140107,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 17.692214,
+   "status": "ok",
+   "err_all_points": 0.00048259704884612287,
+   "map": {
+    "valid": 248,
+    "flag5": 51,
+    "flag3": 1,
+    "err_valid": 0.0029207202962596157,
+    "moved": 300,
+    "moved_flagged": 52
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.00041512831415047025,
+   "err_with_boundaries": 0.00041512831415047025,
+   "ages": 300,
+   "segment": [
+    17.5,
+    17.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.675026,
+   "status": "ok",
+   "err_all_points": 0.0044669897794237245,
+   "map": {
+    "valid": 178,
+    "flag5": 121,
+    "flag3": 1,
+    "err_valid": 0.00223428558766392,
+    "moved": 300,
+    "moved_flagged": 122
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0044669897794237245,
+   "err_with_boundaries": 0.0044669897794237245,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.008301,
+   "status": "ok",
+   "err_all_points": 8.597398897863817e-05,
+   "map": {
+    "valid": 186,
+    "flag5": 113,
+    "flag3": 1,
+    "err_valid": 0.0011491810377107226,
+    "moved": 300,
+    "moved_flagged": 114
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 8.597398897863817e-05,
+   "err_with_boundaries": 8.597398897863817e-05,
+   "ages": 300,
+   "segment": [
+    16.0,
+    16.25
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.336246,
+   "status": "ok",
+   "err_all_points": 0.008317312487727158,
+   "map": {
+    "valid": 258,
+    "flag5": 41,
+    "flag3": 1,
+    "err_valid": 0.0032036921391290774,
+    "moved": 300,
+    "moved_flagged": 42
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.27752796023991233,
+   "err_with_boundaries": 0.27752796023991233,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 13.903285,
+   "status": "ok",
+   "err_all_points": 2.0899694134990376e-05,
+   "map": {
+    "valid": 37,
+    "flag5": 122,
+    "flag3": 1,
+    "err_valid": 9.432349228566395e-05,
+    "moved": 33,
+    "moved_flagged": 1
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 2.0899694134990376e-05,
+   "err_with_boundaries": 2.0899694134990376e-05,
+   "ages": 35,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.492998,
+   "status": "ok",
+   "err_all_points": 0.00014927146426885196,
+   "map": {
+    "valid": 261,
+    "flag5": 38,
+    "flag3": 1,
+    "err_valid": 0.003203695045229882,
+    "moved": 300,
+    "moved_flagged": 39
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.016056451590380716,
+   "err_with_boundaries": 0.016056451590380716,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 14.983317,
+   "status": "ok",
+   "err_all_points": 6.712426082078338e-06,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.02540936347582856,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.039244881754097904,
+   "err_with_boundaries": 0.00017246644234103492,
+   "ages": 300,
+   "segment": [
+    14.97265625,
+    15.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.050561,
+   "status": "ok",
+   "err_all_points": 0.00807532872426836,
+   "map": {
+    "valid": 0,
+    "flag5": 299,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 300,
+    "moved_flagged": 300
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.15842497620241625,
+   "err_with_boundaries": 0.15842497620241625,
+   "ages": 300,
+   "segment": [
+    18.0,
+    18.25
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 14.869297,
+   "status": "ok",
+   "err_all_points": 0.00010470450892191563,
+   "map": {
+    "valid": 164,
+    "flag5": 135,
+    "flag3": 1,
+    "err_valid": 0.0080059306421002,
+    "moved": 300,
+    "moved_flagged": 136
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.2075217335036425,
+   "err_with_boundaries": 0.00027866606397047855,
+   "ages": 300,
+   "segment": [
+    14.8125,
+    14.90234375
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 14.395937,
+   "status": "ok",
+   "err_all_points": 0.0001768936337698257,
+   "map": {
+    "valid": 0,
+    "flag5": 160,
+    "flag3": 1,
+    "err_valid": null,
+    "moved": 19,
+    "moved_flagged": 19
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 0.0001768936337698257,
+   "err_with_boundaries": 0.0001768936337698257,
+   "ages": 7,
+   "segment": [
+    14.25,
+    14.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 13.879561,
+   "status": "ok",
+   "err_all_points": 2.0927888333188704e-05,
+   "map": {
+    "valid": 39,
+    "flag5": 120,
+    "flag3": 1,
+    "err_valid": 9.293603076099277e-05,
+    "moved": 32,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 2.0927888333188704e-05,
+   "err_with_boundaries": 2.0927888333188704e-05,
+   "ages": 37,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.438183,
+   "status": "ok",
+   "err_all_points": 0.006427707230834301,
+   "map": {
+    "valid": 261,
+    "flag5": 38,
+    "flag3": 1,
+    "err_valid": 0.00320369402898818,
+    "moved": 300,
+    "moved_flagged": 39
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.27747268054655627,
+   "err_with_boundaries": 0.27747268054655627,
+   "ages": 300,
+   "segment": [
+    18.25,
+    18.5
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 15.224676,
+   "status": "ok",
+   "err_all_points": 0.000518386507973978,
+   "map": {
+    "valid": 172,
+    "flag5": 127,
+    "flag3": 1,
+    "err_valid": 0.0018462561769128083,
+    "moved": 300,
+    "moved_flagged": 128
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.000518386507973978,
+   "err_with_boundaries": 0.000518386507973978,
+   "ages": 300,
+   "segment": [
+    15.0,
+    15.25
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 15.301655,
+   "status": "ok",
+   "err_all_points": 0.00023818469458691816,
+   "map": {
+    "valid": 175,
+    "flag5": 124,
+    "flag3": 1,
+    "err_valid": 0.0028244836588379174,
+    "moved": 300,
+    "moved_flagged": 125
+   },
+   "cell_has_boundary": true,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.11960809316079068,
+   "err_with_boundaries": 0.00043742788045253445,
+   "ages": 300,
+   "segment": [
+    15.25,
+    15.4296875
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 18.595271,
+   "status": "ok",
+   "err_all_points": 5.9656795430185205e-05,
+   "map": {
+    "valid": 269,
+    "flag5": 30,
+    "flag3": 1,
+    "err_valid": 0.0032036949604812293,
+    "moved": 300,
+    "moved_flagged": 31
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.01038951119408893,
+   "err_with_boundaries": 0.01038951119408893,
+   "ages": 300,
+   "segment": [
+    18.5,
+    18.75
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 13.855071,
+   "status": "ok",
+   "err_all_points": 3.708084506237608e-05,
+   "map": {
+    "valid": 41,
+    "flag5": 118,
+    "flag3": 1,
+    "err_valid": 8.03011976125978e-05,
+    "moved": 33,
+    "moved_flagged": 0
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": true,
+   "err_nodes_only": 3.708084506237608e-05,
+   "err_with_boundaries": 3.708084506237608e-05,
+   "ages": 39,
+   "segment": [
+    13.75,
+    14.0
+   ]
+  },
+  {
+   "chi0": 0.99,
+   "log10f": 16.625032,
+   "status": "ok",
+   "err_all_points": 0.0031781983043164264,
+   "map": {
+    "valid": 178,
+    "flag5": 121,
+    "flag3": 1,
+    "err_valid": 0.0024641165110397822,
+    "moved": 300,
+    "moved_flagged": 122
+   },
+   "cell_has_boundary": false,
+   "cell_unresolved": false,
+   "in_bracket": false,
+   "stopped_early": false,
+   "err_nodes_only": 0.0031781983043164264,
+   "err_with_boundaries": 0.0031781983043164264,
+   "ages": 300,
+   "segment": [
+    16.5,
+    16.75
+   ]
+  }
+ ],
+ "summary": {
+  "all": {
+   "points": 169,
+   "all_points": {
+    "max": 0.28531399640611477,
+    "median": 0.0009892018979606454,
+    "over_0p03": 12,
+    "over_0p01": 34
+   },
+   "shipped_map": {
+    "ages_moved": 46549,
+    "ages_moved_flagged": 17840,
+    "share_flagged": 0.3832520569722228,
+    "max_err_valid": 0.14435114119882014,
+    "points_valid_over_0p03": 1,
+    "points_any_flag": 169
+   },
+   "nodes_only": {
+    "max": 0.2972915430001936,
+    "median": 0.004024449577263223,
+    "over_0p03": 49,
+    "over_0p01": 70
+   },
+   "with_boundaries": {
+    "max": 0.2972915430001936,
+    "median": 0.0023219129374381087,
+    "over_0p03": 32,
+    "over_0p01": 55
+   }
+  },
+  "cells_with_boundary": {
+   "points": 29,
+   "all_points": {
+    "max": 0.25947565087858737,
+    "median": 0.0009082889631489288,
+    "over_0p03": 2,
+    "over_0p01": 7
+   },
+   "shipped_map": {
+    "ages_moved": 8700,
+    "ages_moved_flagged": 3375,
+    "share_flagged": 0.3879310344827586,
+    "max_err_valid": 0.02540936347582856,
+    "points_valid_over_0p03": 0,
+    "points_any_flag": 29
+   },
+   "nodes_only": {
+    "max": 0.2447537029563308,
+    "median": 0.08531255857888487,
+    "over_0p03": 21,
+    "over_0p01": 25
+   },
+   "with_boundaries": {
+    "max": 0.25947565087858737,
+    "median": 0.0009082889631489288,
+    "over_0p03": 4,
+    "over_0p01": 10
+   }
+  },
+  "cells_without_boundary": {
+   "points": 140,
+   "all_points": {
+    "max": 0.28531399640611477,
+    "median": 0.0010181334653265595,
+    "over_0p03": 10,
+    "over_0p01": 27
+   },
+   "shipped_map": {
+    "ages_moved": 37849,
+    "ages_moved_flagged": 14465,
+    "share_flagged": 0.38217654363391373,
+    "max_err_valid": 0.14435114119882014,
+    "points_valid_over_0p03": 1,
+    "points_any_flag": 140
+   },
+   "nodes_only": {
+    "max": 0.2972915430001936,
+    "median": 0.0024548666161991473,
+    "over_0p03": 28,
+    "over_0p01": 45
+   },
+   "with_boundaries": {
+    "max": 0.2972915430001936,
+    "median": 0.0024548666161991473,
+    "over_0p03": 28,
+    "over_0p01": 45
+   }
+  },
+  "tests_total": 180,
+  "tests_not_usable": 11,
+  "by_log10f": {
+   "13.75-14.75": {
+    "points": 16,
+    "all_points": {
+     "max": 0.0008758966569195614,
+     "median": 4.831722464149202e-05,
+     "over_0p03": 0,
+     "over_0p01": 0
+    },
+    "shipped_map": {
+     "ages_moved": 649,
+     "ages_moved_flagged": 211,
+     "share_flagged": 0.325115562403698,
+     "max_err_valid": 0.002851632902835799,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 16
+    },
+    "nodes_only": {
+     "max": 0.0008758966569195614,
+     "median": 4.831722464149202e-05,
+     "over_0p03": 0,
+     "over_0p01": 0
+    },
+    "with_boundaries": {
+     "max": 0.0008758966569195614,
+     "median": 4.831722464149202e-05,
+     "over_0p03": 0,
+     "over_0p01": 0
+    }
+   },
+   "14.75-15.5": {
+    "points": 36,
+    "all_points": {
+     "max": 0.2596348744036328,
+     "median": 0.00014746743136634377,
+     "over_0p03": 3,
+     "over_0p01": 4
+    },
+    "shipped_map": {
+     "ages_moved": 10800,
+     "ages_moved_flagged": 4465,
+     "share_flagged": 0.4134259259259259,
+     "max_err_valid": 0.14435114119882014,
+     "points_valid_over_0p03": 1,
+     "points_any_flag": 36
+    },
+    "nodes_only": {
+     "max": 0.2596364284480307,
+     "median": 0.003581665955811303,
+     "over_0p03": 16,
+     "over_0p01": 17
+    },
+    "with_boundaries": {
+     "max": 0.2596364284480307,
+     "median": 0.00025632609202441703,
+     "over_0p03": 3,
+     "over_0p01": 4
+    }
+   },
+   "15.5-17": {
+    "points": 44,
+    "all_points": {
+     "max": 0.011037786961672014,
+     "median": 0.0012454313941252515,
+     "over_0p03": 0,
+     "over_0p01": 1
+    },
+    "shipped_map": {
+     "ages_moved": 13200,
+     "ages_moved_flagged": 5777,
+     "share_flagged": 0.4376515151515151,
+     "max_err_valid": 0.003102192932219805,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 44
+    },
+    "nodes_only": {
+     "max": 0.06758864025199318,
+     "median": 0.0020929147749867982,
+     "over_0p03": 2,
+     "over_0p01": 5
+    },
+    "with_boundaries": {
+     "max": 0.06758864025199318,
+     "median": 0.0020929147749867982,
+     "over_0p03": 2,
+     "over_0p01": 5
+    }
+   },
+   "17-18": {
+    "points": 39,
+    "all_points": {
+     "max": 0.05570630844928093,
+     "median": 0.006161506276150586,
+     "over_0p03": 2,
+     "over_0p01": 16
+    },
+    "shipped_map": {
+     "ages_moved": 11700,
+     "ages_moved_flagged": 3641,
+     "share_flagged": 0.3111965811965812,
+     "max_err_valid": 0.008862228996535604,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 39
+    },
+    "nodes_only": {
+     "max": 0.2882254090701315,
+     "median": 0.010901218312361516,
+     "over_0p03": 9,
+     "over_0p01": 22
+    },
+    "with_boundaries": {
+     "max": 0.2882254090701315,
+     "median": 0.010394937753372024,
+     "over_0p03": 5,
+     "over_0p01": 20
+    }
+   },
+   "18-18.75": {
+    "points": 34,
+    "all_points": {
+     "max": 0.28531399640611477,
+     "median": 0.008103685419059842,
+     "over_0p03": 7,
+     "over_0p01": 13
+    },
+    "shipped_map": {
+     "ages_moved": 10200,
+     "ages_moved_flagged": 3746,
+     "share_flagged": 0.3672549019607843,
+     "max_err_valid": 0.003203695045229882,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 34
+    },
+    "nodes_only": {
+     "max": 0.2972915430001936,
+     "median": 0.08343015912006418,
+     "over_0p03": 22,
+     "over_0p01": 26
+    },
+    "with_boundaries": {
+     "max": 0.2972915430001936,
+     "median": 0.08343015912006418,
+     "over_0p03": 22,
+     "over_0p01": 26
+    }
+   }
+  },
+  "by_chi0": {
+   "0.69": {
+    "points": 27,
+    "all_points": {
+     "max": 0.02376270545125131,
+     "median": 0.0008433595741415001,
+     "over_0p03": 0,
+     "over_0p01": 3
+    },
+    "shipped_map": {
+     "ages_moved": 7829,
+     "ages_moved_flagged": 3368,
+     "share_flagged": 0.4301954272576319,
+     "max_err_valid": 0.008447300772762678,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 27
+    },
+    "nodes_only": {
+     "max": 0.2972915430001936,
+     "median": 0.003906146536240551,
+     "over_0p03": 3,
+     "over_0p01": 7
+    },
+    "with_boundaries": {
+     "max": 0.2972915430001936,
+     "median": 0.0010558068986931124,
+     "over_0p03": 2,
+     "over_0p01": 6
+    }
+   },
+   "0.75": {
+    "points": 26,
+    "all_points": {
+     "max": 0.2183974454443049,
+     "median": 0.0056014590377258255,
+     "over_0p03": 4,
+     "over_0p01": 11
+    },
+    "shipped_map": {
+     "ages_moved": 7800,
+     "ages_moved_flagged": 2397,
+     "share_flagged": 0.3073076923076923,
+     "max_err_valid": 0.008862228996535604,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 26
+    },
+    "nodes_only": {
+     "max": 0.28979973869129033,
+     "median": 0.010969502637016765,
+     "over_0p03": 6,
+     "over_0p01": 15
+    },
+    "with_boundaries": {
+     "max": 0.28979973869129033,
+     "median": 0.008278222014761305,
+     "over_0p03": 4,
+     "over_0p01": 13
+    }
+   },
+   "0.82": {
+    "points": 28,
+    "all_points": {
+     "max": 0.2596348744036328,
+     "median": 0.0018174426638263297,
+     "over_0p03": 3,
+     "over_0p01": 7
+    },
+    "shipped_map": {
+     "ages_moved": 8400,
+     "ages_moved_flagged": 3472,
+     "share_flagged": 0.41333333333333333,
+     "max_err_valid": 0.14435114119882014,
+     "points_valid_over_0p03": 1,
+     "points_any_flag": 28
+    },
+    "nodes_only": {
+     "max": 0.2596364284480307,
+     "median": 0.002726776238134221,
+     "over_0p03": 8,
+     "over_0p01": 12
+    },
+    "with_boundaries": {
+     "max": 0.2596364284480307,
+     "median": 0.0018174426638263297,
+     "over_0p03": 6,
+     "over_0p01": 10
+    }
+   },
+   "0.90": {
+    "points": 28,
+    "all_points": {
+     "max": 0.28531399640611477,
+     "median": 0.0020303692757542846,
+     "over_0p03": 2,
+     "over_0p01": 5
+    },
+    "shipped_map": {
+     "ages_moved": 7242,
+     "ages_moved_flagged": 2874,
+     "share_flagged": 0.3968516984258492,
+     "max_err_valid": 0.004501699776762957,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 28
+    },
+    "nodes_only": {
+     "max": 0.28531399640611477,
+     "median": 0.005600351740153997,
+     "over_0p03": 13,
+     "over_0p01": 13
+    },
+    "with_boundaries": {
+     "max": 0.28531399640611477,
+     "median": 0.003705230125522929,
+     "over_0p03": 7,
+     "over_0p01": 10
+    }
+   },
+   "0.95": {
+    "points": 30,
+    "all_points": {
+     "max": 0.2581384560206198,
+     "median": 0.0006360809316238725,
+     "over_0p03": 2,
+     "over_0p01": 6
+    },
+    "shipped_map": {
+     "ages_moved": 8168,
+     "ages_moved_flagged": 3399,
+     "share_flagged": 0.41613614103819785,
+     "max_err_valid": 0.0030453381625630827,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 30
+    },
+    "nodes_only": {
+     "max": 0.2817786616920457,
+     "median": 0.0017360595351665342,
+     "over_0p03": 10,
+     "over_0p01": 10
+    },
+    "with_boundaries": {
+     "max": 0.2817786616920457,
+     "median": 0.0011019980600907031,
+     "over_0p03": 8,
+     "over_0p01": 8
+    }
+   },
+   "0.99": {
+    "points": 30,
+    "all_points": {
+     "max": 0.09062842817010697,
+     "median": 0.0004043567999466591,
+     "over_0p03": 1,
+     "over_0p01": 2
+    },
+    "shipped_map": {
+     "ages_moved": 7110,
+     "ages_moved_flagged": 2330,
+     "share_flagged": 0.32770745428973275,
+     "max_err_valid": 0.02540936347582856,
+     "points_valid_over_0p03": 0,
+     "points_any_flag": 30
+    },
+    "nodes_only": {
+     "max": 0.27752796023991233,
+     "median": 0.0038225940418700755,
+     "over_0p03": 9,
+     "over_0p01": 13
+    },
+    "with_boundaries": {
+     "max": 0.27752796023991233,
+     "median": 0.0006852661378892733,
+     "over_0p03": 5,
+     "over_0p01": 8
+    }
+   }
+  }
+ }
+}
