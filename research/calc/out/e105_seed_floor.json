@@ -1,0 +1,52 @@
+{
+ "chi0": 0.99,
+ "log10f": [
+  14.76367188,
+  14.77539062,
+  14.77929688,
+  14.78125,
+  14.78320312,
+  14.78710938,
+  14.79101562,
+  14.8125,
+  14.81445312,
+  14.83007812
+ ],
+ "pattern": {
+  "s1_f1": "ssfsffsfsf",
+  "s0.5_f0.5": "sssssffssf",
+  "s2_f2": "fffssssfsf",
+  "s4_f4": "sssssssfsf",
+  "s10_f10": "sssfssssff",
+  "s100_f100": "ssssfffssf",
+  "s2_f1": "sffsfssfsf",
+  "s4_f1": "ffsssssfsf",
+  "s10_f1": "sssssssfsf",
+  "s100_f1": "sssfsssssf",
+  "s1_f0.5": "ssssffsssf",
+  "s1_f2": "fffssssfsf"
+ },
+ "changed_from_base": {
+  "s1_f1": 0,
+  "s0.5_f0.5": 4,
+  "s2_f2": 4,
+  "s4_f4": 3,
+  "s10_f10": 6,
+  "s100_f100": 3,
+  "s2_f1": 2,
+  "s4_f1": 5,
+  "s10_f1": 3,
+  "s100_f1": 5,
+  "s1_f0.5": 2,
+  "s1_f2": 4
+ },
+ "seed_only_same_as_both": {
+  "2": 8,
+  "4": 8,
+  "10": 7,
+  "100": 6
+ },
+ "floor2_same_as_both2": 10,
+ "floor05_same_as_both05": 8,
+ "floor05_same_as_base": 8
+}
