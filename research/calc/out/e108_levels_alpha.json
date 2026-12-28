@@ -1,0 +1,841 @@
+{
+ "threshold_log10": 30.0,
+ "rows": [
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.0,
+    14.25
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    88,
+    96,
+    118
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     32,
+     43
+    ],
+    "733": [
+     31,
+     42
+    ],
+    "933": [
+     5,
+     30
+    ],
+    "833": [
+     2,
+     14
+    ],
+    "633": [
+     4,
+     4
+    ]
+   },
+   "spin_end": [
+    0.9624749703909201,
+    0.9813782345752414
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.25,
+    14.5
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    93,
+    107,
+    144
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     30,
+     42
+    ],
+    "733": [
+     28,
+     41
+    ],
+    "833": [
+     12,
+     27
+    ],
+    "522": [
+     3,
+     26
+    ],
+    "633": [
+     4,
+     5
+    ],
+    "933": [
+     3,
+     4
+    ]
+   },
+   "spin_end": [
+    0.9018536959535896,
+    0.9611927877256567
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    14.75,
+    15.0
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    48,
+    61,
+    74
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     27,
+     38
+    ],
+    "833": [
+     2,
+     13
+    ],
+    "733": [
+     4,
+     9
+    ],
+    "522": [
+     2,
+     7
+    ],
+    "633": [
+     3,
+     4
+    ]
+   },
+   "spin_end": [
+    0.6985522043856458,
+    0.8186627551061261
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    15.0,
+    15.25
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    42,
+    48,
+    60
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     28,
+     39
+    ],
+    "822": [
+     0,
+     5
+    ],
+    "733": [
+     3,
+     4
+    ],
+    "922": [
+     0,
+     4
+    ],
+    "633": [
+     2,
+     3
+    ]
+   },
+   "spin_end": [
+    0.2938887969357941,
+    0.7335690834794691
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.15539559192134972,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    24,
+    36,
+    53
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     8,
+     26
+    ],
+    "733": [
+     1,
+     3
+    ],
+    "922": [
+     0,
+     3
+    ],
+    "633": [
+     2,
+     3
+    ]
+   },
+   "spin_end": [
+    0.2938015931096433,
+    0.2955211606790896
+   ],
+   "pairs_branch_change": 6,
+   "same_events_before_change": [
+    5,
+    22,
+    56,
+    54,
+    4,
+    46
+   ],
+   "t_first_different_yr": [
+    32.21357921651776,
+    78.12596700744807,
+    1233.0407713848915,
+    2188.8936052000104,
+    28.836240680489468,
+    1028.6503782773093
+   ],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.1700119955574153,
+   "cell": [
+    14.0,
+    14.25
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    143,
+    156,
+    197
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     24,
+     32
+    ],
+    "733": [
+     23,
+     32
+    ],
+    "633": [
+     23,
+     32
+    ],
+    "833": [
+     23,
+     32
+    ],
+    "533": [
+     23,
+     32
+    ],
+    "933": [
+     22,
+     32
+    ]
+   },
+   "spin_end": [
+    0.9540745925807979,
+    0.9769227962561317
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.1700119955574153,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    21,
+    30,
+    37
+   ],
+   "levels_rising_3_or_more": {
+    "322": [
+     6,
+     19
+    ],
+    "733": [
+     1,
+     3
+    ],
+    "633": [
+     1,
+     3
+    ],
+    "544": [
+     0,
+     3
+    ]
+   },
+   "spin_end": [
+    0.3193804746226735,
+    0.32149872771895355
+   ],
+   "pairs_branch_change": 5,
+   "same_events_before_change": [
+    33,
+    4,
+    34,
+    34,
+    35
+   ],
+   "t_first_different_yr": [
+    135.84210142785145,
+    27.444240381642345,
+    441.9014984182378,
+    1019.2067673192323,
+    2081713.9225800948
+   ],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2034985433672342,
+   "cell": [
+    14.75,
+    15.0
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    12,
+    15,
+    31
+   ],
+   "levels_rising_3_or_more": {
+    "766": [
+     1,
+     3
+    ],
+    "544": [
+     0,
+     3
+    ],
+    "755": [
+     0,
+     3
+    ],
+    "533": [
+     1,
+     3
+    ]
+   },
+   "spin_end": [
+    0.3760437567008962,
+    0.3794704854295369
+   ],
+   "pairs_branch_change": 1,
+   "same_events_before_change": [
+    12
+   ],
+   "t_first_different_yr": [
+    2458722.25888438
+   ],
+   "pairs_same_order_whole_run": 5,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2034985433672342,
+   "cell": [
+    15.5,
+    15.75
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    13,
+    17,
+    22
+   ],
+   "levels_rising_3_or_more": {
+    "644": [
+     1,
+     3
+    ],
+    "844": [
+     0,
+     3
+    ]
+   },
+   "spin_end": [
+    0.37449915042973764,
+    0.378309210048042
+   ],
+   "pairs_branch_change": 3,
+   "same_events_before_change": [
+    11,
+    13,
+    5
+   ],
+   "t_first_different_yr": [
+    96656.43311115688,
+    89264.34664163907,
+    67948.87144968874
+   ],
+   "pairs_same_order_whole_run": 4,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2226394778842977,
+   "cell": [
+    15.25,
+    15.5
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    21,
+    24,
+    25
+   ],
+   "levels_rising_3_or_more": {
+    "433": [
+     2,
+     3
+    ]
+   },
+   "spin_end": [
+    0.4096529752600805,
+    0.4099138442195597
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2226394778842977,
+   "cell": [
+    15.5,
+    15.75
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    15,
+    21,
+    22
+   ],
+   "levels_rising_3_or_more": {
+    "844": [
+     0,
+     3
+    ]
+   },
+   "spin_end": [
+    0.4054402522930549,
+    0.40980470892616544
+   ],
+   "pairs_branch_change": 2,
+   "same_events_before_change": [
+    6,
+    6
+   ],
+   "t_first_different_yr": [
+    13172.938785680799,
+    4308.216266345602
+   ],
+   "pairs_same_order_whole_run": 1,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.24358079567744856,
+   "cell": [
+    17.0,
+    17.25
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    7,
+    7,
+    7
+   ],
+   "levels_rising_3_or_more": {},
+   "spin_end": [
+    0.44789291583831947,
+    0.4488896839100316
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 15,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.24358079567744856,
+   "cell": [
+    18.0,
+    18.25
+   ],
+   "runs": 16,
+   "finished": 16,
+   "n_rises": [
+    2,
+    2,
+    3
+   ],
+   "levels_rising_3_or_more": {},
+   "spin_end": [
+    0.4045565164937666,
+    0.4211196689646062
+   ],
+   "pairs_branch_change": 2,
+   "same_events_before_change": [
+    3,
+    3
+   ],
+   "t_first_different_yr": [
+    null,
+    null
+   ],
+   "pairs_same_order_whole_run": 14,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.0,
+    16.25
+   ],
+   "runs": 16,
+   "finished": 10,
+   "n_rises": [
+    20,
+    21,
+    39
+   ],
+   "levels_rising_3_or_more": {
+    "766": [
+     1,
+     9
+    ],
+    "966": [
+     1,
+     6
+    ],
+    "866": [
+     1,
+     4
+    ],
+    "433": [
+     1,
+     3
+    ]
+   },
+   "spin_end": [
+    0.42603020043217893,
+    0.4811014953627683
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 2,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.25,
+    16.5
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    25,
+    51,
+    148
+   ],
+   "levels_rising_3_or_more": {
+    "966": [
+     2,
+     65
+    ],
+    "866": [
+     1,
+     64
+    ],
+    "766": [
+     1,
+     55
+    ],
+    "644": [
+     2,
+     5
+    ]
+   },
+   "spin_end": [
+    0.47781411708645344,
+    0.48071243325645135
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.2664918395725519,
+   "cell": [
+    16.75,
+    17.0
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    189,
+    207,
+    261
+   ],
+   "levels_rising_3_or_more": {
+    "866": [
+     58,
+     82
+    ],
+    "966": [
+     58,
+     82
+    ],
+    "766": [
+     58,
+     82
+    ]
+   },
+   "spin_end": [
+    0.4482635269569847,
+    0.47133713317529297
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.3189816165292557,
+   "cell": [
+    16.0,
+    16.25
+   ],
+   "runs": 16,
+   "finished": 5,
+   "n_rises": [
+    29,
+    30,
+    40
+   ],
+   "levels_rising_3_or_more": {
+    "644": [
+     2,
+     6
+    ],
+    "866": [
+     1,
+     6
+    ],
+    "988": [
+     0,
+     5
+    ],
+    "744": [
+     2,
+     3
+    ],
+    "544": [
+     2,
+     3
+    ]
+   },
+   "spin_end": [
+    0.39308397846413606,
+    0.3986911517899653
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.3189816165292557,
+   "cell": [
+    16.5,
+    16.75
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    25,
+    35,
+    197
+   ],
+   "levels_rising_3_or_more": {
+    "866": [
+     1,
+     83
+    ],
+    "766": [
+     2,
+     81
+    ],
+    "966": [
+     1,
+     31
+    ],
+    "644": [
+     1,
+     6
+    ],
+    "422": [
+     2,
+     3
+    ]
+   },
+   "spin_end": [
+    0.5304909458606534,
+    0.5521188110188396
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 1,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.3489848103266449,
+   "cell": [
+    16.25,
+    16.5
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    24,
+    26,
+    36
+   ],
+   "levels_rising_3_or_more": {
+    "866": [
+     1,
+     7
+    ],
+    "744": [
+     2,
+     3
+    ],
+    "544": [
+     2,
+     3
+    ],
+    "966": [
+     1,
+     3
+    ],
+    "766": [
+     1,
+     3
+    ]
+   },
+   "spin_end": [
+    0.4276359607927365,
+    0.5971771236710376
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 1,
+   "pairs": 15
+  },
+  {
+   "alpha": 0.3489848103266449,
+   "cell": [
+    16.5,
+    16.75
+   ],
+   "runs": 16,
+   "finished": 0,
+   "n_rises": [
+    23,
+    26,
+    90
+   ],
+   "levels_rising_3_or_more": {
+    "866": [
+     1,
+     69
+    ],
+    "644": [
+     1,
+     5
+    ],
+    "766": [
+     1,
+     3
+    ]
+   },
+   "spin_end": [
+    0.549333417566878,
+    0.5945113230465267
+   ],
+   "pairs_branch_change": 0,
+   "same_events_before_change": [],
+   "t_first_different_yr": [],
+   "pairs_same_order_whole_run": 0,
+   "pairs": 15
+  }
+ ]
+}
