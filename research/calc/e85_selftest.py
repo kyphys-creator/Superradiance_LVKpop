@@ -23,7 +23,8 @@ ROWS = ((0.71, 11.25, 13, "1g"), (0.71, 11.25, 13, "fast"), (0.71, 13, 16, "1g")
         (0.3, 11.25, 13, "1g"), (0.4, 11.25, 13, "fast"), (1.5, 11.25, 13, "1g"), (1.5, 11.25, 13, "fast"))
 
 
-def main():
+def main(cand=CAND, report="out/e85_cand_readme.json"):
+    CAND = cand
     spec = importlib.util.spec_from_file_location("chi_sr8_cand", os.path.join(CAND, "chi_sr8.py")); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     model = mod.ChiSR8(os.path.join(CAND, "chi_sr8_tables.npz")); rep = {}
     rng = np.random.default_rng(86)
@@ -50,7 +51,7 @@ def main():
     for i in range(0, 1000000, 100000):
         model(*[x[i:i + 100000] for x in args])
     rep["sec_per_1e6_population"] = round(time.time() - t0, 1)
-    json.dump(rep, open("out/e85_cand_readme.json", "w"), indent=1); print(json.dumps(rep, indent=1))
+    json.dump(rep, open(report, "w"), indent=1); print(json.dumps(rep, indent=1))
 
 
 if __name__ == "__main__":

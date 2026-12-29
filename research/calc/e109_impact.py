@@ -89,10 +89,11 @@ def datasets():
     return out
 
 
-def main():
+def main(tables=os.path.join(E.HERE, "..", "..", "share", "chi_sr8", "chi_sr8_tables.npz"), out=os.path.join(E.HERE, "out", "e109_impact.json")):
+    """tables と out を渡すと、別の表(E110 の候補)で同じ数え方をする。"""
     from chi_sr8 import ChiSR8
     from ages import AgeModel
-    m = ChiSR8(os.path.join(E.HERE, "..", "..", "share", "chi_sr8", "chi_sr8_tables.npz"))
+    m = ChiSR8(tables)
     am = AgeModel()
     ages = {g: np.asarray(am.nodes(g, np.array([Z]), K=K))[0] for g in (1, 2)}
     res = dict(z=Z, K=K, masses=MASSES, tol=TOL, close_dex=CLOSE, ages_yr={str(g): [float(a[0]), float(np.median(a)), float(a[-1])] for g, a in ages.items()}, sets=[])
@@ -190,7 +191,8 @@ def main():
     res["geometry"] = dict(alpha_range=[a_lo, a_hi], mass_range_at_mu_ref=[a_lo / (wmtab.GNEW * MU_REF), a_hi / (wmtab.GNEW * MU_REF)], mu_ref=MU_REF,
                            mu_range_by_mass={"%g" % M: [a_lo / (wmtab.GNEW * M), a_hi / (wmtab.GNEW * M)] for M in MASSES}, width_dex_in_mu=float(np.log10(a_hi / a_lo)))
     print(res["geometry"])
-    json.dump(res, open(os.path.join(E.HERE, "out", "e109_impact.json"), "w"), indent=1)
+    json.dump(res, open(out, "w"), indent=1)
+    return res
 
 
 if __name__ == "__main__":

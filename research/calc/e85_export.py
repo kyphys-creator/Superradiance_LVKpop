@@ -29,8 +29,13 @@ LF_MIN = 11.25
 EARLY5 = (0.006, 0.3, 0.03, 0.05)   # 印 5 を早く始める規則の定数(THETA_V2, THETA_K2 [dex], CLIFF_DT, THETA_C)。chisr8._flags
 
 
-def main():
+def main(cand=CAND, report="out/e85_export.json", extra_und=None):
+    """extra_und = {区分の札: 束ねた表の節の形の bool 配列} を渡すと、未確定の印に足す(E110)。既定の引数なら E85 と同じ。"""
+    CAND = cand
     arrs = chisr8.pack(TAB, lf_min=LF_MIN, early5=EARLY5)
+    for tg, mk in (extra_und or {}).items():
+        a0 = int(np.flatnonzero(np.isin(R8.A_NODES, arrs[f"A_NODES_{tg}"]))[0])
+        arrs[f"und_{tg}"] = arrs[f"und_{tg}"] | mk[a0:a0 + arrs[f"und_{tg}"].shape[0]]
     path = os.path.join(CAND, "chi_sr8_tables.npz")
     np.savez_compressed(path, **arrs)
     spec = importlib.util.spec_from_file_location("chi_sr8_cand", os.path.join(CAND, "chi_sr8.py")); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
@@ -82,7 +87,7 @@ def main():
     assert set(np.unique(r[touch])) <= {0, 3, 5}
     rep["undetermined"] = dict(n=n, piece1=int(p1.sum()), touching_und=int(touch.sum()), regime_of_touching={str(k): int((r[touch] == k).sum()) for k in (0, 3, 5)},
                                regime_share_piece1=X.shares(r[p1]), flag5_width_median=float(np.median((hi - lo)[touch & (r == 5)])), flag5_width_max=float((hi - lo)[touch & (r == 5)].max()))
-    json.dump(rep, open("out/e85_export.json", "w"), indent=1)
+    json.dump(rep, open(report, "w"), indent=1)
     print(json.dumps(rep, indent=1))
 
 
